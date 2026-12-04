@@ -1,6 +1,17 @@
 import type { FlashcardItem } from '../types';
 
 /**
+ * Resolve public asset URLs cleanly for both root (/) and GitHub Pages subpath (/fangmei-hsk79/)
+ */
+export function assetUrl(path: string): string {
+  if (!path) return path;
+  if (/^https?:\/\//i.test(path)) return path;
+  const base = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');
+  const clean = path.replace(/^\/+/, '');
+  return `${base}/${clean}`;
+}
+
+/**
  * SM-2 Spaced Repetition Scheduler
  * quality: 1 (Quên), 3 (Khó), 4 (Tốt), 5 (Dễ)
  */

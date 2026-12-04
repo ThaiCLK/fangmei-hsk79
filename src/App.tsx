@@ -9,6 +9,7 @@ import type {
   StudyPreferences,
 } from './types';
 import { db, DEFAULT_PREFS, initDatabaseIfNeeded, savePrefs } from './db/database';
+import { assetUrl } from './utils/study';
 import { AppShell } from './components/AppShell';
 import { DashboardView } from './components/DashboardView';
 import { ExamRoomView } from './components/ExamRoomView';
@@ -49,11 +50,27 @@ export function App() {
     let mounted = true;
     Promise.all([
       reloadLocalData(),
-      fetch('/data/exams.json').then((r) => r.json() as Promise<MockExam[]>),
+      fetch(assetUrl('data/exams.json')).then((r) => r.json() as Promise<MockExam[]>),
     ])
       .then(([, loadedExams]) => {
         if (!mounted) return;
-        setExams(loadedExams);
+        const normalized = loadedExams.map((ex) => ({
+          ...ex,
+          listeningAudio: ex.listeningAudio ? assetUrl(ex.listeningAudio) : undefined,
+          speakingAudio: ex.speakingAudio ? assetUrl(ex.speakingAudio) : undefined,
+          writing: ex.writing.map((w) => ({
+            ...w,
+            image: w.image ? assetUrl(w.image) : undefined,
+          })),
+          speaking: {
+            ...ex.speaking,
+            q94: {
+              ...ex.speaking.q94,
+              image: ex.speaking.q94.image ? assetUrl(ex.speaking.q94.image) : undefined,
+            },
+          },
+        }));
+        setExams(normalized);
         setReady(true);
       })
       .catch(() => {

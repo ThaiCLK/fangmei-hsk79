@@ -22,6 +22,7 @@ import type {
   BookProgressRecord,
 } from '../types';
 import { BOOKS_CATALOG } from '../data/catalog';
+import { assetUrl } from '../utils/study';
 
 interface DashboardViewProps {
   prefs: StudyPreferences;
@@ -237,7 +238,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
           <div className="sakura-card p-5 flex-1 flex flex-col justify-between gap-4">
             <div className="flex items-start gap-3.5">
               <img
-                src={latestBookMeta.coverUrl}
+                src={assetUrl(latestBookMeta.coverUrl)}
                 alt={latestBookMeta.title}
                 className="w-14 h-20 object-cover rounded-[10px] shrink-0 ring-1 ring-black/10"
               />

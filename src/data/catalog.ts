@@ -8,8 +8,8 @@ export const BOOKS_CATALOG: BookItem[] = [
     subtitle: 'BLCUP · 300 trang · 60 từ/bài · Chuẩn GF 0025–2021',
     category: 'vocabulary',
     pages: 300,
-    pdfUrl: '/media/books/hsk79-tap1.pdf',
-    coverUrl: '/media/books/cover-tap1.png',
+    pdfUrl: 'media/books/hsk79-tap1.pdf',
+    coverUrl: 'media/books/cover-tap1.png',
     description:
       'Sổ tay ghi nhớ và luyện nhanh nửa đầu kho 5.636 từ vựng cao cấp HSK 7–9, sắp xếp theo bảng chữ cái kèm từ loại, giải nghĩa, cụm từ kết hợp và bài tập chọn vị trí từ.',
     quickJumps: [
@@ -27,8 +27,8 @@ export const BOOKS_CATALOG: BookItem[] = [
     subtitle: 'BLCUP · 322 trang · 60 từ/bài · Trọng điểm phân biệt từ',
     category: 'vocabulary',
     pages: 322,
-    pdfUrl: '/media/books/hsk79-tap2.pdf',
-    coverUrl: '/media/books/cover-tap2.png',
+    pdfUrl: 'media/books/hsk79-tap2.pdf',
+    coverUrl: 'media/books/cover-tap2.png',
     description:
       'Tập 2 hoàn thiện toàn bộ 5.636 từ vựng cấp cao HSK 7–9, bổ sung mục “重点词语” phân tích sâu các từ khó và phân biệt từ cận nghĩa hay xuất hiện trong đề đọc hiểu.',
     quickJumps: [
@@ -46,8 +46,8 @@ export const BOOKS_CATALOG: BookItem[] = [
     subtitle: 'CTI / BLCUP · 232 trang · Chuẩn Đề cương Ngữ pháp mới',
     category: 'grammar',
     pages: 232,
-    pdfUrl: '/media/books/hsk79-nguphap.pdf',
-    coverUrl: '/media/books/cover-nguphap.png',
+    pdfUrl: 'media/books/hsk79-nguphap.pdf',
+    coverUrl: 'media/books/cover-nguphap.png',
     description:
       'Giáo trình ngữ pháp cao cấp chính thống do CTI biên soạn theo “Đề cương cấp độ ngữ pháp” mới, kết hợp cấu trúc văn viết học thuật, câu phức và thực hành giao tiếp chuyên sâu.',
     quickJumps: [

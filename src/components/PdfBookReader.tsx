@@ -14,6 +14,7 @@ import {
   Layers,
 } from 'lucide-react';
 import type { BookItem, BookProgressRecord } from '../types';
+import { assetUrl } from '../utils/study';
 
 pdfjsLib.GlobalWorkerOptions.workerSrc = pdfWorkerUrl;
 
@@ -70,7 +71,7 @@ export const PdfBookReader: React.FC<PdfBookReaderProps> = ({
     setError(null);
 
     const loadingTask = pdfjsLib.getDocument({
-      url: book.pdfUrl,
+      url: assetUrl(book.pdfUrl),
       disableAutoFetch: true,
       disableStream: false,
     });

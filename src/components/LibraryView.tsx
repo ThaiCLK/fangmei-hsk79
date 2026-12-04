@@ -3,7 +3,7 @@ import { BookOpen, Search, Volume2, Plus, Sparkles, ArrowUpRight } from 'lucide-
 import type { BookProgressRecord } from '../types';
 import { BOOKS_CATALOG, GRAMMAR_HIGHLIGHTS } from '../data/catalog';
 import { PdfBookReader } from './PdfBookReader';
-import { speakChinese } from '../utils/study';
+import { assetUrl, speakChinese } from '../utils/study';
 
 interface LibraryViewProps {
   selectedBookId: string | null;
@@ -121,7 +121,7 @@ export const LibraryView: React.FC<LibraryViewProps> = ({
                 <div className="space-y-4">
                   <div className="flex gap-4">
                     <img
-                      src={book.coverUrl}
+                      src={assetUrl(book.coverUrl)}
                       alt={book.title}
                       className="w-20 h-28 object-cover rounded-[12px] shrink-0 ring-1 ring-black/10 shadow-sm"
                     />
