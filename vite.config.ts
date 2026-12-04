@@ -41,18 +41,29 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,json,woff2}'],
+        globIgnores: ['**/pdfjs/**'],
         maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
         runtimeCaching: [
           {
-            urlPattern: /\/media\/(audio|books|exams)\/.*/i,
+            urlPattern: /\/pdfjs\/.*/i,
             handler: 'CacheFirst',
             options: {
-              cacheName: 'hsk79-media-cache',
+              cacheName: 'hsk79-pdfjs-decoders',
+              expiration: {
+                maxEntries: 120,
+                maxAgeSeconds: 60 * 60 * 24 * 60,
+              },
+            },
+          },
+          {
+            urlPattern: /\/media\/exams\/.*/i,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'hsk79-exam-images',
               expiration: {
                 maxEntries: 30,
                 maxAgeSeconds: 60 * 60 * 24 * 30,
               },
-              rangeRequests: true,
             },
           },
         ],

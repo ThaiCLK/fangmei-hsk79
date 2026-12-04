@@ -12,6 +12,7 @@ import {
   Trash2,
   Loader2,
   Layers,
+  ExternalLink,
 } from 'lucide-react';
 import type { BookItem, BookProgressRecord } from '../types';
 import { assetUrl } from '../utils/study';
@@ -72,6 +73,10 @@ export const PdfBookReader: React.FC<PdfBookReaderProps> = ({
 
     const loadingTask = pdfjsLib.getDocument({
       url: assetUrl(book.pdfUrl),
+      wasmUrl: assetUrl('pdfjs/wasm/'),
+      cMapUrl: assetUrl('pdfjs/cmaps/'),
+      cMapPacked: true,
+      standardFontDataUrl: assetUrl('pdfjs/standard_fonts/'),
       disableAutoFetch: true,
       disableStream: false,
     });
@@ -305,6 +310,17 @@ export const PdfBookReader: React.FC<PdfBookReaderProps> = ({
           >
             <ZoomIn className="w-4 h-4" />
           </button>
+
+          <a
+            href={assetUrl(book.pdfUrl)}
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Mở file PDF gốc trong tab mới"
+            className="h-9 px-2.5 rounded-[10px] bg-[var(--surface-blush)] text-[var(--sakura)] text-[12px] font-semibold inline-flex items-center gap-1"
+          >
+            <ExternalLink className="w-3.5 h-3.5" />
+            <span className="hidden sm:inline">PDF gốc</span>
+          </a>
         </div>
       </div>
 
