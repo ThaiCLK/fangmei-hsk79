@@ -1,0 +1,235 @@
+import { useCallback, useEffect, useState } from 'react';
+import type {
+  NavTab,
+  MockExam,
+  FlashcardItem,
+  ExamAttemptRecord,
+  MistakeRecord,
+  BookProgressRecord,
+  StudyPreferences,
+} from './types';
+import { db, DEFAULT_PREFS, initDatabaseIfNeeded, savePrefs } from './db/database';
+import { AppShell } from './components/AppShell';
+import { DashboardView } from './components/DashboardView';
+import { ExamRoomView } from './components/ExamRoomView';
+import { LibraryView } from './components/LibraryView';
+import { FlashcardsView } from './components/FlashcardsView';
+import { SettingsView } from './components/SettingsView';
+
+export function App() {
+  const [activeTab, setActiveTab] = useState<NavTab>('dashboard');
+  const [prefs, setPrefs] = useState<StudyPreferences>(DEFAULT_PREFS);
+  const [exams, setExams] = useState<MockExam[]>([]);
+  const [flashcards, setFlashcards] = useState<FlashcardItem[]>([]);
+  const [attempts, setAttempts] = useState<ExamAttemptRecord[]>([]);
+  const [mistakes, setMistakes] = useState<MistakeRecord[]>([]);
+  const [bookProgress, setBookProgress] = useState<BookProgressRecord[]>([]);
+
+  const [selectedExamId, setSelectedExamId] = useState<string | null>(null);
+  const [selectedBookId, setSelectedBookId] = useState<string | null>(null);
+  const [ready, setReady] = useState(false);
+
+  const reloadLocalData = useCallback(async () => {
+    // Seed initial HSK 7-9 flashcards & preferences BEFORE reading tables
+    const p = await initDatabaseIfNeeded();
+    const [fc, att, mis, bp] = await Promise.all([
+      db.flashcards.toArray(),
+      db.examAttempts.toArray(),
+      db.mistakes.orderBy('createdAt').reverse().toArray(),
+      db.bookProgress.toArray(),
+    ]);
+    setPrefs(p);
+    setFlashcards(fc);
+    setAttempts(att);
+    setMistakes(mis);
+    setBookProgress(bp);
+  }, []);
+
+  useEffect(() => {
+    let mounted = true;
+    Promise.all([
+      reloadLocalData(),
+      fetch('/data/exams.json').then((r) => r.json() as Promise<MockExam[]>),
+    ])
+      .then(([, loadedExams]) => {
+        if (!mounted) return;
+        setExams(loadedExams);
+        setReady(true);
+      })
+      .catch(() => {
+        if (mounted) setReady(true);
+      });
+    return () => {
+      mounted = false;
+    };
+  }, [reloadLocalData]);
+
+  // Apply theme, hanzi font, and hanzi scale cleanly on document root
+  useEffect(() => {
+    const root = document.documentElement;
+    root.setAttribute('data-theme', prefs.theme);
+    root.setAttribute('data-hanzi-font', prefs.hanziFont);
+    root.style.setProperty('--hanzi-scale', String(prefs.hanziScale));
+  }, [prefs.theme, prefs.hanziFont, prefs.hanziScale]);
+
+  const handleUpdatePrefs = async (partial: Partial<StudyPreferences>) => {
+    const next = await savePrefs(partial);
+    setPrefs(next);
+  };
+
+  const handleSaveAttempt = async (attempt: ExamAttemptRecord) => {
+    await db.examAttempts.put(attempt);
+    setAttempts(await db.examAttempts.toArray());
+  };
+
+  const handleRecordMistakes = async (newMistakes: MistakeRecord[]) => {
+    await db.mistakes.bulkPut(newMistakes);
+    setMistakes(await db.mistakes.orderBy('createdAt').reverse().toArray());
+  };
+
+  const handleToggleMistakeMastered = async (id: string, mastered: boolean) => {
+    await db.mistakes.update(id, { mastered });
+    setMistakes(await db.mistakes.orderBy('createdAt').reverse().toArray());
+  };
+
+  const handleSaveBookProgress = async (next: BookProgressRecord) => {
+    await db.bookProgress.put(next);
+    setBookProgress(await db.bookProgress.toArray());
+  };
+
+  const handleReviewCard = async (updated: FlashcardItem) => {
+    await db.flashcards.put(updated);
+    setFlashcards(await db.flashcards.toArray());
+  };
+
+  const handleCreateFlashcard = async (data: {
+    hanzi: string;
+    pinyin: string;
+    meaningVi: string;
+    exampleZh?: string;
+    exampleVi?: string;
+    deck: string;
+  }) => {
+    const now = Date.now();
+    const card: FlashcardItem = {
+      id: `fc-${now}-${Math.random().toString(36).slice(2, 6)}`,
+      hanzi: data.hanzi,
+      pinyin: data.pinyin,
+      meaningVi: data.meaningVi,
+      exampleZh: data.exampleZh || '',
+      exampleVi: data.exampleVi || '',
+      deck: data.deck,
+      interval: 0,
+      repetition: 0,
+      easeFactor: 2.5,
+      dueDate: now,
+      createdAt: now,
+      updatedAt: now,
+    };
+    await db.flashcards.put(card);
+    setFlashcards(await db.flashcards.toArray());
+  };
+
+  const handleDeleteFlashcard = async (id: string) => {
+    await db.flashcards.delete(id);
+    setFlashcards(await db.flashcards.toArray());
+  };
+
+  const dueCardsCount = flashcards.filter((c) => c.dueDate <= Date.now()).length;
+  const activeMistakesCount = mistakes.filter((m) => !m.mastered).length;
+
+  if (!ready) {
+    return (
+      <div className="min-h-dvh flex items-center justify-center bg-[var(--canvas)] text-[var(--ink-secondary)]">
+        <div className="text-center space-y-2">
+          <div className="w-12 h-12 rounded-[16px] bg-[var(--surface-blush)] flex items-center justify-center mx-auto">
+            <span className="font-serif font-bold text-2xl text-[var(--sakura)]">梅</span>
+          </div>
+          <div className="text-[13.5px] font-medium">Đang tải dữ liệu HSK 7–9…</div>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <AppShell
+      activeTab={activeTab}
+      onTabChange={(tab) => {
+        setActiveTab(tab);
+        if (tab !== 'exams') setSelectedExamId(null);
+        if (tab !== 'library') setSelectedBookId(null);
+      }}
+      prefs={prefs}
+      onUpdatePrefs={handleUpdatePrefs}
+      dueCardsCount={dueCardsCount}
+      mistakesCount={activeMistakesCount}
+    >
+      {activeTab === 'dashboard' && (
+        <DashboardView
+          prefs={prefs}
+          exams={exams}
+          attempts={attempts}
+          flashcards={flashcards}
+          mistakes={mistakes}
+          bookProgress={bookProgress}
+          onNavigate={setActiveTab}
+          onStartExam={(examId) => {
+            setSelectedExamId(examId);
+            setActiveTab('exams');
+          }}
+          onOpenBook={(bookId) => {
+            setSelectedBookId(bookId);
+            setActiveTab('library');
+          }}
+        />
+      )}
+
+      {activeTab === 'exams' && (
+        <ExamRoomView
+          exams={exams}
+          selectedExamId={selectedExamId}
+          attempts={attempts}
+          mistakes={mistakes}
+          onSelectExam={setSelectedExamId}
+          onSaveAttempt={handleSaveAttempt}
+          onRecordMistakes={handleRecordMistakes}
+          onToggleMistakeMastered={handleToggleMistakeMastered}
+          onAddQuickFlashcard={(hanzi, meaningVi, deck) =>
+            handleCreateFlashcard({ hanzi, pinyin: '', meaningVi, deck })
+          }
+        />
+      )}
+
+      {activeTab === 'library' && (
+        <LibraryView
+          selectedBookId={selectedBookId}
+          bookProgressList={bookProgress}
+          onSelectBook={setSelectedBookId}
+          onSaveBookProgress={handleSaveBookProgress}
+          onCreateFlashcard={handleCreateFlashcard}
+        />
+      )}
+
+      {activeTab === 'flashcards' && (
+        <FlashcardsView
+          cards={flashcards}
+          showPinyin={prefs.showPinyin}
+          onTogglePinyin={() => handleUpdatePrefs({ showPinyin: !prefs.showPinyin })}
+          onReviewCard={handleReviewCard}
+          onAddCard={handleCreateFlashcard}
+          onDeleteCard={handleDeleteFlashcard}
+        />
+      )}
+
+      {activeTab === 'settings' && (
+        <SettingsView
+          prefs={prefs}
+          onUpdatePrefs={handleUpdatePrefs}
+          onDataReloaded={reloadLocalData}
+        />
+      )}
+    </AppShell>
+  );
+}
+
+export default App;

@@ -1,0 +1,63 @@
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+import tailwindcss from '@tailwindcss/vite';
+import { VitePWA } from 'vite-plugin-pwa';
+
+export default defineConfig({
+  plugins: [
+    react(),
+    tailwindcss(),
+    VitePWA({
+      registerType: 'autoUpdate',
+      includeAssets: ['favicon.svg', 'icons/apple-touch-icon.png', 'icons/icon-192.png', 'icons/icon-512.png'],
+      manifest: {
+        name: '芳梅 HSK 7–9 · Học Tiếng Trung Cao Cấp',
+        short_name: '芳梅 HSK',
+        description: 'Ứng dụng luyện thi và học tiếng Trung cao cấp HSK 7–9 toàn diện (Nghe, Đọc, Viết, Dịch, Nói, Giáo trình & Flashcard SRS) chuẩn iOS & PC.',
+        theme_color: '#FFF8FA',
+        background_color: '#FFF8FA',
+        display: 'standalone',
+        orientation: 'any',
+        start_url: '/',
+        scope: '/',
+        lang: 'vi',
+        icons: [
+          {
+            src: '/icons/icon-192.png',
+            sizes: '192x192',
+            type: 'image/png',
+            purpose: 'any maskable',
+          },
+          {
+            src: '/icons/icon-512.png',
+            sizes: '512x512',
+            type: 'image/png',
+            purpose: 'any maskable',
+          },
+        ],
+      },
+      workbox: {
+        globPatterns: ['**/*.{js,css,html,svg,png,json,woff2}'],
+        maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
+        runtimeCaching: [
+          {
+            urlPattern: /\/media\/(audio|books|exams)\/.*/i,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'hsk79-media-cache',
+              expiration: {
+                maxEntries: 30,
+                maxAgeSeconds: 60 * 60 * 24 * 30,
+              },
+              rangeRequests: true,
+            },
+          },
+        ],
+      },
+    }),
+  ],
+  server: {
+    host: true,
+    port: 5173,
+  },
+});

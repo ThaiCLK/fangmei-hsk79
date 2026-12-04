@@ -1,0 +1,167 @@
+@import "tailwindcss";
+
+:root {
+  /* Sakura Paper & Rose-Blush Token System (Light Mode) */
+  --canvas: #FFF8FA;
+  --surface: #FFFFFF;
+  --surface-tinted: #FDF0F4;
+  --surface-blush: #FCE2EB;
+  --surface-hover: #FAEBF0;
+
+  --ink-primary: #362028;
+  --ink-secondary: #6E4B57;
+  --ink-tertiary: #8C6673;
+  --ink-muted: #A6838F;
+
+  --sakura: #D95F8B;
+  --sakura-hover: #C24A76;
+  --sakura-soft: rgba(217, 95, 139, 0.12);
+  --sakura-ring: rgba(217, 95, 139, 0.34);
+
+  --border-subtle: rgba(182, 92, 125, 0.12);
+  --border-strong: rgba(182, 92, 125, 0.24);
+
+  --shadow-card: 0 0 0 1px rgba(182, 92, 125, 0.10), 0 1px 2px rgba(182, 92, 125, 0.05), 0 4px 12px -2px rgba(182, 92, 125, 0.06);
+  --shadow-lift: 0 0 0 1px rgba(182, 92, 125, 0.14), 0 6px 20px -4px rgba(182, 92, 125, 0.14);
+
+  --correct: #3A966C;
+  --correct-bg: #EBF8F2;
+  --wrong: #D64F67;
+  --wrong-bg: #FDEEEF;
+  --review: #D48E34;
+  --review-bg: #FEF6E9;
+
+  --font-ui: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif;
+  --font-hanzi-serif: 'Noto Serif SC', 'Songti SC', 'STSong', serif;
+  --font-hanzi-sans: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', sans-serif;
+  --hanzi-scale: 1;
+}
+
+[data-theme="dark"] {
+  --canvas: #1B1216;
+  --surface: #25191F;
+  --surface-tinted: #2E1F26;
+  --surface-blush: #3E2733;
+  --surface-hover: #35222C;
+
+  --ink-primary: #FAF0F3;
+  --ink-secondary: #D4B5C0;
+  --ink-tertiary: #B3909D;
+  --ink-muted: #8C6D78;
+
+  --sakura: #EB7CA4;
+  --sakura-hover: #F293B5;
+  --sakura-soft: rgba(235, 124, 164, 0.16);
+  --sakura-ring: rgba(235, 124, 164, 0.42);
+
+  --border-subtle: rgba(255, 200, 222, 0.09);
+  --border-strong: rgba(255, 200, 222, 0.18);
+
+  --shadow-card: 0 0 0 1px rgba(255, 200, 222, 0.09);
+  --shadow-lift: 0 0 0 1px rgba(255, 200, 222, 0.16), 0 10px 24px -6px rgba(0, 0, 0, 0.45);
+
+  --correct: #5CC293;
+  --correct-bg: rgba(92, 194, 147, 0.15);
+  --wrong: #F07388;
+  --wrong-bg: rgba(240, 115, 136, 0.16);
+  --review: #EDB05E;
+  --review-bg: rgba(237, 176, 94, 0.16);
+}
+
+@layer base {
+  html, body {
+    background-color: var(--canvas);
+    color: var(--ink-primary);
+    font-family: var(--font-ui);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    overscroll-behavior-y: none;
+  }
+
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button, a, input, textarea, select {
+    transition: background-color 150ms cubic-bezier(0.23, 1, 0.32, 1),
+                border-color 150ms cubic-bezier(0.23, 1, 0.32, 1),
+                color 150ms cubic-bezier(0.23, 1, 0.32, 1),
+                transform 120ms cubic-bezier(0.23, 1, 0.32, 1),
+                opacity 150ms cubic-bezier(0.23, 1, 0.32, 1);
+  }
+
+  button:active:not(:disabled) {
+    transform: scale(0.97);
+  }
+}
+
+.sakura-card {
+  background-color: var(--surface);
+  box-shadow: var(--shadow-card);
+  border-radius: 18px;
+}
+
+.sakura-card-lift {
+  background-color: var(--surface);
+  box-shadow: var(--shadow-card);
+  border-radius: 18px;
+}
+.sakura-card-lift:hover {
+  box-shadow: var(--shadow-lift);
+}
+
+.sakura-input {
+  background-color: var(--surface-tinted);
+  border: 1px solid var(--border-subtle);
+  color: var(--ink-primary);
+  border-radius: 12px;
+}
+.sakura-input:focus {
+  outline: none;
+  border-color: var(--sakura);
+  box-shadow: 0 0 0 3px var(--sakura-ring);
+}
+
+.hanzi {
+  font-family: var(--font-hanzi-serif);
+  font-size: calc(1.06rem * var(--hanzi-scale));
+  line-height: 1.92;
+  letter-spacing: 0.015em;
+}
+
+[data-hanzi-font="sans"] .hanzi {
+  font-family: var(--font-hanzi-sans);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* iOS Safe Area Support */
+.safe-top {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
