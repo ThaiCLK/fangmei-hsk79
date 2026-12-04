@@ -20,6 +20,8 @@ import {
 import type { MockExam, ExamAttemptRecord, MistakeRecord, SkillKey } from '../types';
 import { AudioPlayer } from './AudioPlayer';
 import { VoiceRecorder } from './VoiceRecorder';
+import { MochiMascot } from './MochiMascot';
+import { triggerBlossomShower } from './BlossomFX';
 import { countChineseChars, formatDuration, isShortAnswerCorrect } from '../utils/study';
 
 interface ExamRoomViewProps {
@@ -249,6 +251,7 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
     if (newMistakes.length > 0) {
       await onRecordMistakes(newMistakes);
     }
+    triggerBlossomShower(28);
     setSavedNotice(
       activeExam.hasAnswerKey
         ? `Đã chấm điểm: Nghe ${scoreL}/${totalL} · Đọc ${scoreR}/${totalR}${newMistakes.length ? ` (đã lưu ${newMistakes.length} câu sai vào Sổ lỗi sai)` : ''}`
@@ -517,9 +520,12 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
       </div>
 
       {savedNotice && (
-        <div className="rounded-[14px] bg-[var(--correct-bg)] border border-[var(--correct)]/25 px-4 py-3 text-[13px] font-medium text-[var(--correct)] flex items-center justify-between gap-3">
-          <span>{savedNotice}</span>
-          <button onClick={() => setSavedNotice(null)} className="text-xs underline cursor-pointer">
+        <div className="rounded-[16px] bg-[var(--correct-bg)] border border-[var(--correct)]/25 px-4 py-3 text-[13px] font-medium text-[var(--correct)] flex items-center justify-between gap-3">
+          <div className="flex items-center gap-3">
+            <MochiMascot mood="celebrate" size="sm" />
+            <span>{savedNotice}</span>
+          </div>
+          <button onClick={() => setSavedNotice(null)} className="text-xs underline shrink-0 cursor-pointer">
             Đóng
           </button>
         </div>

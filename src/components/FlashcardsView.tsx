@@ -12,10 +12,13 @@ import {
 } from 'lucide-react';
 import type { FlashcardItem } from '../types';
 import { scheduleSM2, speakChinese } from '../utils/study';
+import { MochiMascot, type MascotMood } from './MochiMascot';
+import { triggerBlossomShower } from './BlossomFX';
 
 interface FlashcardsViewProps {
   cards: FlashcardItem[];
   showPinyin: boolean;
+  cuteEffects: boolean;
   onTogglePinyin: () => void;
   onReviewCard: (updated: FlashcardItem) => Promise<void>;
   onAddCard: (data: {
@@ -32,6 +35,7 @@ interface FlashcardsViewProps {
 export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
   cards,
   showPinyin,
+  cuteEffects,
   onTogglePinyin,
   onReviewCard,
   onAddCard,
@@ -40,6 +44,9 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
   const [tab, setTab] = useState<'study' | 'manage'>('study');
   const [selectedDeck, setSelectedDeck] = useState<string>('ALL');
   const [flipped, setFlipped] = useState(false);
+  const [wiggling, setWiggling] = useState(false);
+  const [mascotMood, setMascotMood] = useState<MascotMood>('happy');
+  const [mascotMsg, setMascotMsg] = useState<string>('Chạm thẻ để lật 3D và ôn từ nhé!');
   const [search, setSearch] = useState('');
   const [showAddForm, setShowAddForm] = useState(false);
 
@@ -89,9 +96,30 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
 
   const handleRate = async (quality: 1 | 3 | 4 | 5) => {
     if (!activeCard) return;
+    if (quality === 1) {
+      setWiggling(true);
+      setMascotMood('encouraging');
+      setMascotMsg('Không sao đâu! 10 phút nữa gặp lại là nhớ ngay thôi 💪');
+      window.setTimeout(() => setWiggling(false), 400);
+    } else if (quality === 3) {
+      setMascotMood('encouraging');
+      setMascotMsg('Khó một chút mới tiến bộ nhanh — cố lên nhé!');
+    } else if (quality === 4) {
+      setMascotMood('cheering');
+      setMascotMsg('Giỏi lắm! Nhớ rất chắc rồi đó 🌸');
+    } else {
+      setMascotMood('celebrate');
+      setMascotMsg('Xuất sắc quá! Từ này nằm lòng luôn rồi ✨');
+      if (cuteEffects) triggerBlossomShower(12);
+    }
+
+    const wasLast = dueQueue.length === 1;
     const updated = scheduleSM2(activeCard, quality);
     setFlipped(false);
     await onReviewCard(updated);
+    if (wasLast && cuteEffects) {
+      triggerBlossomShower(30);
+    }
   };
 
   const handleCreate = async (e: React.FormEvent) => {
@@ -200,9 +228,15 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
         <div className="max-w-2xl mx-auto space-y-4">
           {!activeCard ? (
             <div className="sakura-card p-10 text-center space-y-3">
-              <div className="w-14 h-14 rounded-full bg-[var(--correct-bg)] text-[var(--correct)] flex items-center justify-center mx-auto">
-                <CheckCircle2 className="w-8 h-8" />
-              </div>
+              {cuteEffects ? (
+                <div className="flex justify-center">
+                  <MochiMascot mood="celebrate" size="lg" />
+                </div>
+              ) : (
+                <div className="w-14 h-14 rounded-full bg-[var(--correct-bg)] text-[var(--correct)] flex items-center justify-center mx-auto">
+                  <CheckCircle2 className="w-8 h-8" />
+                </div>
+              )}
               <h2 className="text-[18px] font-bold text-[var(--ink-primary)]">
                 Tuyệt vời! Bạn đã hoàn thành hết thẻ cần ôn hôm nay
               </h2>
@@ -238,81 +272,115 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                 </div>
               </div>
 
-              {/* Flashcard Surface */}
-              <div
-                onClick={() => setFlipped((f) => !f)}
-                role="button"
-                tabIndex={0}
-                onKeyDown={(e) => {
-                  if (e.key === 'Enter') setFlipped((f) => !f);
-                }}
-                className="sakura-card-lift min-h-[310px] sm:min-h-[340px] p-6 sm:p-8 flex flex-col items-center justify-center text-center cursor-pointer relative select-none"
-              >
-                <button
-                  type="button"
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    speakChinese(activeCard.hanzi);
-                  }}
-                  aria-label="Phát âm tiếng Trung"
-                  className="absolute top-4 right-4 w-10 h-10 rounded-full bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] text-[var(--sakura)] flex items-center justify-center cursor-pointer"
-                >
-                  <Volume2 className="w-5 h-5" />
-                </button>
-
-                {activeCard.partOfSpeech && (
-                  <span className="px-2.5 py-0.5 rounded-full bg-[var(--surface-tinted)] text-[var(--ink-secondary)] text-[11.5px] font-medium mb-3">
-                    {activeCard.partOfSpeech}
-                  </span>
-                )}
-
-                <div className="font-serif font-bold text-[44px] sm:text-[54px] tracking-wide text-[var(--ink-primary)] leading-tight">
-                  {activeCard.hanzi}
+              {/* Live Chibi Mochi Companion */}
+              {cuteEffects && (
+                <div className="flex justify-center pb-1">
+                  <MochiMascot mood={mascotMood} message={mascotMsg} size="sm" />
                 </div>
+              )}
 
-                {(showPinyin || flipped) && activeCard.pinyin && (
-                  <div className="text-[16px] text-[var(--sakura)] font-medium mt-2">
-                    {activeCard.pinyin}
-                  </div>
-                )}
+              {/* True 3D Flip Flashcard Surface */}
+              <div className={`flip-scene ${wiggling ? 'mochi-wiggle' : ''}`}>
+                <div
+                  onClick={() => setFlipped((f) => !f)}
+                  role="button"
+                  tabIndex={0}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter') setFlipped((f) => !f);
+                  }}
+                  className={`flip-card cursor-pointer select-none ${flipped ? 'is-flipped' : ''}`}
+                >
+                  {/* FRONT FACE */}
+                  <div className="flip-face sakura-card-lift min-h-[320px] sm:min-h-[340px] p-6 sm:p-8 flex flex-col items-center justify-center text-center relative">
+                    <button
+                      type="button"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        speakChinese(activeCard.hanzi);
+                      }}
+                      aria-label="Phát âm tiếng Trung"
+                      className="absolute top-4 right-4 w-10 h-10 rounded-full bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] text-[var(--sakura)] flex items-center justify-center cursor-pointer"
+                    >
+                      <Volume2 className="w-5 h-5" />
+                    </button>
 
-                {flipped ? (
-                  <div className="mt-6 pt-5 border-t border-[var(--border-subtle)] w-full max-w-lg space-y-3">
-                    <div className="text-[16px] font-semibold text-[var(--ink-primary)] leading-snug">
-                      {activeCard.meaningVi}
+                    {activeCard.partOfSpeech && (
+                      <span className="px-2.5 py-0.5 rounded-full bg-[var(--surface-tinted)] text-[var(--ink-secondary)] text-[11.5px] font-medium mb-3">
+                        {activeCard.partOfSpeech}
+                      </span>
+                    )}
+
+                    <div className="font-serif font-bold text-[44px] sm:text-[54px] tracking-wide text-[var(--ink-primary)] leading-tight">
+                      {activeCard.hanzi}
                     </div>
-                    {activeCard.exampleZh && (
-                      <div className="rounded-[12px] bg-[var(--surface-tinted)] p-3.5 text-left space-y-1">
-                        <div className="flex items-start justify-between gap-2">
-                          <p className="hanzi text-[14.5px] text-[var(--ink-primary)]">
-                            {activeCard.exampleZh}
-                          </p>
-                          <button
-                            type="button"
-                            onClick={(e) => {
-                              e.stopPropagation();
-                              speakChinese(activeCard.exampleZh || '');
-                            }}
-                            className="text-[var(--sakura)] shrink-0 p-1 cursor-pointer"
-                            aria-label="Nghe câu ví dụ"
-                          >
-                            <Volume2 className="w-4 h-4" />
-                          </button>
-                        </div>
-                        {activeCard.exampleVi && (
-                          <p className="text-[12.5px] text-[var(--ink-secondary)]">
-                            {activeCard.exampleVi}
-                          </p>
-                        )}
+
+                    {showPinyin && activeCard.pinyin && (
+                      <div className="text-[16px] text-[var(--sakura)] font-medium mt-2">
+                        {activeCard.pinyin}
                       </div>
                     )}
+
+                    <div className="mt-8 text-[12.5px] text-[var(--ink-muted)] inline-flex items-center gap-1.5">
+                      <RotateCcw className="w-3.5 h-3.5" />
+                      <span>Chạm vào thẻ (hoặc nhấn Space) để lật xem nghĩa & ví dụ</span>
+                    </div>
                   </div>
-                ) : (
-                  <div className="mt-8 text-[12.5px] text-[var(--ink-muted)] inline-flex items-center gap-1.5">
-                    <RotateCcw className="w-3.5 h-3.5" />
-                    <span>Chạm vào thẻ (hoặc nhấn Space) để xem nghĩa & ví dụ</span>
+
+                  {/* BACK FACE */}
+                  <div className="flip-face flip-face-back absolute inset-0 sakura-card min-h-[320px] sm:min-h-[340px] p-6 sm:p-8 flex flex-col items-center justify-center text-center">
+                    <button
+                      type="button"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        speakChinese(activeCard.hanzi);
+                      }}
+                      aria-label="Phát âm tiếng Trung"
+                      className="absolute top-4 right-4 w-10 h-10 rounded-full bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] text-[var(--sakura)] flex items-center justify-center cursor-pointer"
+                    >
+                      <Volume2 className="w-5 h-5" />
+                    </button>
+
+                    <div className="font-serif font-bold text-[34px] sm:text-[40px] text-[var(--ink-primary)] leading-tight">
+                      {activeCard.hanzi}
+                    </div>
+                    {activeCard.pinyin && (
+                      <div className="text-[15px] text-[var(--sakura)] font-medium mt-1">
+                        {activeCard.pinyin}
+                      </div>
+                    )}
+
+                    <div className="mt-5 pt-4 border-t border-[var(--border-subtle)] w-full max-w-lg space-y-3">
+                      <div className="text-[16px] font-semibold text-[var(--ink-primary)] leading-snug">
+                        {activeCard.meaningVi}
+                      </div>
+                      {activeCard.exampleZh && (
+                        <div className="rounded-[12px] bg-[var(--surface-tinted)] p-3.5 text-left space-y-1">
+                          <div className="flex items-start justify-between gap-2">
+                            <p className="hanzi text-[14.5px] text-[var(--ink-primary)]">
+                              {activeCard.exampleZh}
+                            </p>
+                            <button
+                              type="button"
+                              onClick={(e) => {
+                                e.stopPropagation();
+                                speakChinese(activeCard.exampleZh || '');
+                              }}
+                              className="text-[var(--sakura)] shrink-0 p-1 cursor-pointer"
+                              aria-label="Nghe câu ví dụ"
+                            >
+                              <Volume2 className="w-4 h-4" />
+                            </button>
+                          </div>
+                          {activeCard.exampleVi && (
+                            <p className="text-[12.5px] text-[var(--ink-secondary)]">
+                              {activeCard.exampleVi}
+                            </p>
+                          )}
+                        </div>
+                      )}
+                    </div>
                   </div>
-                )}
+                </div>
               </div>
 
               {/* SRS Rating Controls */}

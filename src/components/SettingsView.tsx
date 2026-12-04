@@ -15,6 +15,7 @@ import {
 import type { StudyPreferences } from '../types';
 import { exportAllData, importAllData } from '../db/database';
 import { pushToSupabase, pullFromSupabase, SUPABASE_SQL_SCHEMA } from '../services/supabaseSync';
+import { triggerBlossomShower } from './BlossomFX';
 
 interface SettingsViewProps {
   prefs: StudyPreferences;
@@ -56,6 +57,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
     const res = await pushToSupabase(nextPrefs);
     if (res.ok && res.timestamp) {
       await onUpdatePrefs({ lastSyncedAt: res.timestamp });
+      triggerBlossomShower(16);
     }
     setStatusMsg({ ok: res.ok, text: res.message });
     setSyncing(false);
@@ -74,6 +76,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
     const res = await pullFromSupabase(nextPrefs);
     if (res.ok) {
       await onDataReloaded();
+      triggerBlossomShower(16);
     }
     setStatusMsg({ ok: res.ok, text: res.message });
     setSyncing(false);
@@ -184,6 +187,32 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
               </button>
             </div>
           </div>
+        </div>
+
+        <div className="flex items-center justify-between gap-4 rounded-[14px] bg-[var(--surface-tinted)] px-4 py-3">
+          <div>
+            <div className="text-[13.5px] font-semibold text-[var(--ink-primary)]">
+              Hiệu ứng dễ thương (Hoa mai · Nút Mochi · Mèo chibi)
+            </div>
+            <div className="text-[12px] text-[var(--ink-muted)] mt-0.5">
+              Bắn cánh hoa mai khi chạm nút, lật thẻ 3D mềm và mưa hoa chúc mừng khi nộp bài
+            </div>
+          </div>
+          <button
+            type="button"
+            onClick={() => {
+              const next = !prefs.cuteEffects;
+              onUpdatePrefs({ cuteEffects: next });
+              if (next) triggerBlossomShower(18);
+            }}
+            className={`h-9 px-4 rounded-full text-[12.5px] font-semibold shrink-0 cursor-pointer ${
+              prefs.cuteEffects
+                ? 'bg-[var(--sakura)] text-white'
+                : 'bg-[var(--surface)] text-[var(--ink-secondary)] shadow-[var(--shadow-card)]'
+            }`}
+          >
+            {prefs.cuteEffects ? 'Đang bật 🌸' : 'Đang tắt'}
+          </button>
         </div>
 
         <div className="space-y-2">

@@ -195,6 +195,7 @@ export interface BookProgressRecord {
 
 export interface StudyPreferences {
   theme: 'light' | 'dark';
+  cuteEffects: boolean;
   hanziScale: number; // 0.9 | 1 | 1.15 | 1.3
   hanziFont: 'serif' | 'sans';
   showPinyin: boolean;

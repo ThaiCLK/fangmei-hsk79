@@ -165,3 +165,142 @@
     animation-duration: 0.01ms !important;
   }
 }
+
+/* ==================== CUTE MOCHI & BLOSSOM INTERACTIONS ==================== */
+[data-cute="on"] button:not(:disabled) {
+  transition: background-color 180ms cubic-bezier(0.23, 1, 0.32, 1),
+              border-color 180ms cubic-bezier(0.23, 1, 0.32, 1),
+              color 180ms cubic-bezier(0.23, 1, 0.32, 1),
+              box-shadow 220ms cubic-bezier(0.23, 1, 0.32, 1),
+              transform 320ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+[data-cute="on"] button:hover:not(:disabled) {
+  transform: translateY(-1.5px);
+}
+
+[data-cute="on"] button:active:not(:disabled) {
+  transform: scale(0.93, 0.96) translateY(0px);
+}
+
+[data-cute="on"] .sakura-card-lift {
+  transition: transform 320ms cubic-bezier(0.34, 1.56, 0.64, 1),
+              box-shadow 220ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+[data-cute="on"] .sakura-card-lift:hover {
+  transform: translateY(-2.5px);
+}
+
+/* 3D Flashcard Flip */
+.flip-scene {
+  perspective: 1200px;
+}
+
+.flip-card {
+  position: relative;
+  width: 100%;
+  min-height: 320px;
+  transform-style: preserve-3d;
+  transition: transform 520ms cubic-bezier(0.34, 1.4, 0.64, 1);
+}
+
+.flip-card.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.flip-face {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.flip-face-back {
+  transform: rotateY(180deg);
+}
+
+/* Tap Blossom Burst */
+@keyframes blossomBurst {
+  0% {
+    opacity: 0.95;
+    transform: translate(-50%, -50%) translate(0, 0) scale(0.45) rotate(0deg);
+  }
+  65% {
+    opacity: 0.9;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) translate(var(--dx), var(--dy)) scale(var(--sc)) rotate(var(--rot));
+  }
+}
+
+.blossom-burst-particle {
+  animation: blossomBurst 640ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  will-change: transform, opacity;
+}
+
+/* Celebration Blossom Shower */
+@keyframes blossomShower {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, -10px, 0) rotate(0deg);
+  }
+  12% {
+    opacity: 0.95;
+  }
+  85% {
+    opacity: 0.85;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--drift), 105dvh, 0) rotate(var(--rot-end));
+  }
+}
+
+.blossom-shower-petal {
+  animation-name: blossomShower;
+  animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  animation-fill-mode: forwards;
+  will-change: transform, opacity;
+}
+
+/* Mochi Mascot Idle Float & Celebrate Bounce */
+@keyframes mascotFloat {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-4px) rotate(1.5deg);
+  }
+}
+
+@keyframes mascotBounce {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+  }
+  40% {
+    transform: translateY(-9px) scale(1.04, 0.97);
+  }
+  70% {
+    transform: translateY(-2px) scale(0.98, 1.03);
+  }
+}
+
+@keyframes mochiWiggle {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px) rotate(-1deg); }
+  45% { transform: translateX(6px) rotate(1deg); }
+  70% { transform: translateX(-4px); }
+}
+
+.mascot-float {
+  animation: mascotFloat 3.4s ease-in-out infinite;
+}
+
+.mascot-bounce {
+  animation: mascotBounce 1.15s cubic-bezier(0.34, 1.56, 0.64, 1) infinite;
+}
+
+.mochi-wiggle {
+  animation: mochiWiggle 380ms ease-in-out;
+}
+

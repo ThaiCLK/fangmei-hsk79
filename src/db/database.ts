@@ -37,6 +37,7 @@ export const DEFAULT_CLOUD_CONFIG = {
 
 export const DEFAULT_PREFS: StudyPreferences = {
   theme: 'light',
+  cuteEffects: true,
   hanziScale: 1,
   hanziFont: 'serif',
   showPinyin: true,

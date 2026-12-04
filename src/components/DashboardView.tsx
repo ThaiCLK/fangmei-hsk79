@@ -23,6 +23,7 @@ import type {
 } from '../types';
 import { BOOKS_CATALOG } from '../data/catalog';
 import { assetUrl } from '../utils/study';
+import { MochiMascot } from './MochiMascot';
 
 interface DashboardViewProps {
   prefs: StudyPreferences;
@@ -105,23 +106,30 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
           }}
         />
         <div className="relative flex flex-col md:flex-row md:items-end justify-between gap-6">
-          <div className="space-y-2.5 max-w-2xl">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[var(--surface-blush)] text-[var(--sakura)] text-[12px] font-semibold">
-              <Flame className="w-3.5 h-3.5" />
-              <span className="tabular-nums">Chuỗi {prefs.streakDays} ngày học liên tiếp</span>
-              <span className="opacity-45">·</span>
-              <span>HSK 7–9 高等</span>
+          <div className="flex items-start gap-4 max-w-2xl">
+            {prefs.cuteEffects && (
+              <div className="hidden sm:block pt-1">
+                <MochiMascot mood={dueCards.length === 0 ? 'celebrate' : 'happy'} size="lg" />
+              </div>
+            )}
+            <div className="space-y-2.5">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[var(--surface-blush)] text-[var(--sakura)] text-[12px] font-semibold">
+                <Flame className="w-3.5 h-3.5" />
+                <span className="tabular-nums">Chuỗi {prefs.streakDays} ngày học liên tiếp</span>
+                <span className="opacity-45">·</span>
+                <span>HSK 7–9 高等</span>
+              </div>
+              <h1 className="text-[24px] sm:text-[28px] font-bold tracking-tight leading-snug text-[var(--ink-primary)]">
+                Chào buổi học mới! Hôm nay chinh phục kỹ năng nào?
+              </h1>
+              <p className="text-[14px] text-[var(--ink-secondary)] leading-relaxed">
+                Bạn có{' '}
+                <strong className="text-[var(--sakura)] tabular-nums">{dueCards.length} thẻ từ vựng</strong>{' '}
+                đến hạn ôn tập SRS,{' '}
+                <strong className="text-[var(--ink-primary)] tabular-nums">{exams.length} bộ đề thi thử</strong>{' '}
+                đầy đủ 98 câu và <strong className="text-[var(--ink-primary)]">3 cuốn giáo trình gốc</strong> sẵn sàng offline.
+              </p>
             </div>
-            <h1 className="text-[24px] sm:text-[28px] font-bold tracking-tight leading-snug text-[var(--ink-primary)]">
-              Chào buổi học mới! Hôm nay chinh phục kỹ năng nào?
-            </h1>
-            <p className="text-[14px] text-[var(--ink-secondary)] leading-relaxed">
-              Bạn có{' '}
-              <strong className="text-[var(--sakura)] tabular-nums">{dueCards.length} thẻ từ vựng</strong>{' '}
-              đến hạn ôn tập SRS,{' '}
-              <strong className="text-[var(--ink-primary)] tabular-nums">{exams.length} bộ đề thi thử</strong>{' '}
-              đầy đủ 98 câu và <strong className="text-[var(--ink-primary)]">3 cuốn giáo trình gốc</strong> sẵn sàng offline.
-            </p>
           </div>
 
           <div className="flex flex-wrap gap-2.5 shrink-0">

@@ -16,6 +16,9 @@ create policy "Allow read/write by sync_code"
   for all
   using (true)
   with check (true);
+
+grant usage on schema public to anon, authenticated;
+grant select, insert, update, delete on table public.sakura_hsk_sync to anon, authenticated;
 `;
 
 function normalizeSupabaseUrl(raw: string): string {

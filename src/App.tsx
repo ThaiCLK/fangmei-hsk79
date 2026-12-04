@@ -16,6 +16,7 @@ import { ExamRoomView } from './components/ExamRoomView';
 import { LibraryView } from './components/LibraryView';
 import { FlashcardsView } from './components/FlashcardsView';
 import { SettingsView } from './components/SettingsView';
+import { BlossomFX } from './components/BlossomFX';
 
 export function App() {
   const [activeTab, setActiveTab] = useState<NavTab>('dashboard');
@@ -81,13 +82,14 @@ export function App() {
     };
   }, [reloadLocalData]);
 
-  // Apply theme, hanzi font, and hanzi scale cleanly on document root
+  // Apply theme, cute effects, hanzi font, and hanzi scale cleanly on document root
   useEffect(() => {
     const root = document.documentElement;
     root.setAttribute('data-theme', prefs.theme);
+    root.setAttribute('data-cute', prefs.cuteEffects ? 'on' : 'off');
     root.setAttribute('data-hanzi-font', prefs.hanziFont);
     root.style.setProperty('--hanzi-scale', String(prefs.hanziScale));
-  }, [prefs.theme, prefs.hanziFont, prefs.hanziScale]);
+  }, [prefs.theme, prefs.cuteEffects, prefs.hanziFont, prefs.hanziScale]);
 
   const handleUpdatePrefs = async (partial: Partial<StudyPreferences>) => {
     const next = await savePrefs(partial);
@@ -169,7 +171,9 @@ export function App() {
   }
 
   return (
-    <AppShell
+    <>
+      <BlossomFX enabled={prefs.cuteEffects} />
+      <AppShell
       activeTab={activeTab}
       onTabChange={(tab) => {
         setActiveTab(tab);
@@ -231,6 +235,7 @@ export function App() {
         <FlashcardsView
           cards={flashcards}
           showPinyin={prefs.showPinyin}
+          cuteEffects={prefs.cuteEffects}
           onTogglePinyin={() => handleUpdatePrefs({ showPinyin: !prefs.showPinyin })}
           onReviewCard={handleReviewCard}
           onAddCard={handleCreateFlashcard}
@@ -246,6 +251,7 @@ export function App() {
         />
       )}
     </AppShell>
+    </>
   );
 }
 
