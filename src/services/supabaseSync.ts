@@ -18,12 +18,17 @@ create policy "Allow read/write by sync_code"
   with check (true);
 `;
 
+function normalizeSupabaseUrl(raw: string): string {
+  return raw.trim().replace(/\/rest\/v1\/?$/i, '').replace(/\/+$/, '');
+}
+
 export async function pushToSupabase(prefs: StudyPreferences): Promise<{ ok: boolean; message: string; timestamp?: number }> {
-  if (!prefs.supabaseUrl.trim() || !prefs.supabaseAnonKey.trim() || !prefs.syncCode.trim()) {
+  const cleanUrl = normalizeSupabaseUrl(prefs.supabaseUrl);
+  if (!cleanUrl || !prefs.supabaseAnonKey.trim() || !prefs.syncCode.trim()) {
     return { ok: false, message: 'Vui lòng nhập đầy đủ Supabase URL, Anon Key và Mã đồng bộ cá nhân.' };
   }
   try {
-    const client = createClient(prefs.supabaseUrl.trim(), prefs.supabaseAnonKey.trim());
+    const client = createClient(cleanUrl, prefs.supabaseAnonKey.trim());
     const data = await exportAllData();
     // Do not push sensitive keys inside payload
     const sanitizedPayload = {
@@ -49,11 +54,12 @@ export async function pushToSupabase(prefs: StudyPreferences): Promise<{ ok: boo
 }
 
 export async function pullFromSupabase(prefs: StudyPreferences): Promise<{ ok: boolean; message: string; timestamp?: number }> {
-  if (!prefs.supabaseUrl.trim() || !prefs.supabaseAnonKey.trim() || !prefs.syncCode.trim()) {
+  const cleanUrl = normalizeSupabaseUrl(prefs.supabaseUrl);
+  if (!cleanUrl || !prefs.supabaseAnonKey.trim() || !prefs.syncCode.trim()) {
     return { ok: false, message: 'Vui lòng nhập đầy đủ Supabase URL, Anon Key và Mã đồng bộ cá nhân.' };
   }
   try {
-    const client = createClient(prefs.supabaseUrl.trim(), prefs.supabaseAnonKey.trim());
+    const client = createClient(cleanUrl, prefs.supabaseAnonKey.trim());
     const { data, error } = await client
       .from('sakura_hsk_sync')
       .select('payload, updated_at')

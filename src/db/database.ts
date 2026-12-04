@@ -29,6 +29,12 @@ export class SakuraHSKDatabase extends Dexie {
 
 export const db = new SakuraHSKDatabase();
 
+export const DEFAULT_CLOUD_CONFIG = {
+  supabaseUrl: 'https://mevqlrthtbbqvgduyrad.supabase.co',
+  supabaseAnonKey: 'sb_publishable_vBvf6PTTosp7Vy5teftZ9g_I5AOsYOu',
+  syncCode: 'fangmei-hsk79',
+};
+
 export const DEFAULT_PREFS: StudyPreferences = {
   theme: 'light',
   hanziScale: 1,
@@ -38,9 +44,9 @@ export const DEFAULT_PREFS: StudyPreferences = {
   streakDays: 1,
   lastStudyDate: new Date().toISOString().slice(0, 10),
   todayMinutes: 0,
-  supabaseUrl: '',
-  supabaseAnonKey: '',
-  syncCode: '',
+  supabaseUrl: DEFAULT_CLOUD_CONFIG.supabaseUrl,
+  supabaseAnonKey: DEFAULT_CLOUD_CONFIG.supabaseAnonKey,
+  syncCode: DEFAULT_CLOUD_CONFIG.syncCode,
 };
 
 export async function initDatabaseIfNeeded(): Promise<StudyPreferences> {
@@ -67,7 +73,17 @@ export async function initDatabaseIfNeeded(): Promise<StudyPreferences> {
     return DEFAULT_PREFS;
   }
 
-  const prefs = { ...DEFAULT_PREFS, ...stored.value };
+  const prefs = {
+    ...DEFAULT_PREFS,
+    ...stored.value,
+    supabaseUrl: stored.value.supabaseUrl || DEFAULT_CLOUD_CONFIG.supabaseUrl,
+    supabaseAnonKey: stored.value.supabaseAnonKey || DEFAULT_CLOUD_CONFIG.supabaseAnonKey,
+    syncCode: stored.value.syncCode || DEFAULT_CLOUD_CONFIG.syncCode,
+  };
+  let changed =
+    prefs.supabaseUrl !== stored.value.supabaseUrl ||
+    prefs.supabaseAnonKey !== stored.value.supabaseAnonKey ||
+    prefs.syncCode !== stored.value.syncCode;
   if (prefs.lastStudyDate !== today) {
     const prev = new Date(prefs.lastStudyDate);
     const curr = new Date(today);
@@ -75,6 +91,9 @@ export async function initDatabaseIfNeeded(): Promise<StudyPreferences> {
     prefs.streakDays = diffDays === 1 ? prefs.streakDays + 1 : 1;
     prefs.lastStudyDate = today;
     prefs.todayMinutes = 0;
+    changed = true;
+  }
+  if (changed) {
     await db.kv.put({ key: 'prefs', value: prefs });
   }
   return prefs;

@@ -216,78 +216,42 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
 
       {/* Supabase Cloud Sync */}
       <section className="sakura-card p-5 sm:p-6 space-y-4">
-        <div className="flex items-center justify-between gap-2">
+        <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-2 font-semibold text-[15.5px]">
             <Cloud className="w-4 h-4 text-[var(--sakura)]" />
-            <span>Đồng bộ Cloud giữa PC · iPad · iPhone (Supabase miễn phí)</span>
+            <span>Đồng bộ tiến độ giữa PC · iPad · iPhone</span>
           </div>
-          {prefs.lastSyncedAt && (
-            <span className="text-[11.5px] text-[var(--ink-muted)] tabular-nums">
-              Lần cuối: {new Date(prefs.lastSyncedAt).toLocaleString('vi-VN')}
-            </span>
-          )}
+          <span className="text-[11.5px] font-semibold px-2.5 py-0.5 rounded-full bg-[var(--correct-bg)] text-[var(--correct)]">
+            {url && anonKey ? 'Cloud đã kết nối sẵn ✓' : 'Chưa kết nối'}
+          </span>
         </div>
 
         <p className="text-[13px] text-[var(--ink-secondary)] leading-relaxed">
-          Ứng dụng mặc định lưu toàn bộ tiến độ offline ngay trên thiết bị. Khi muốn đồng bộ giữa Máy tính, iPad và iPhone, bạn tạo 1 dự án miễn phí tại Supabase, chạy đoạn SQL bên dưới và nhập thông tin kết nối:
+          Học xong trên máy này bấm <strong>Lưu lên Cloud</strong>; khi chuyển sang iPhone, iPad hoặc máy tính khác chỉ cần bấm <strong>Tải từ Cloud về</strong> để giữ nguyên toàn bộ Flashcard, ghi chú giáo trình và bài làm đề.
         </p>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <div className="space-y-1">
-            <label className="text-[12px] font-semibold text-[var(--ink-secondary)]">Supabase Project URL</label>
-            <input
-              type="url"
-              value={url}
-              onChange={(e) => setUrl(e.target.value)}
-              placeholder="https://xxxxx.supabase.co"
-              className="sakura-input w-full h-10 px-3 text-[13px]"
-            />
+        {prefs.lastSyncedAt && (
+          <div className="text-[12px] text-[var(--ink-muted)] tabular-nums">
+            Đồng bộ gần nhất: {new Date(prefs.lastSyncedAt).toLocaleString('vi-VN')} · Mã: <strong>{syncCode || 'fangmei-hsk79'}</strong>
           </div>
-          <div className="space-y-1">
-            <label className="text-[12px] font-semibold text-[var(--ink-secondary)]">Mã đồng bộ cá nhân (tự đặt)</label>
-            <input
-              type="text"
-              value={syncCode}
-              onChange={(e) => setSyncCode(e.target.value)}
-              placeholder="vd: hsk79-cua-anh-2026"
-              className="sakura-input w-full h-10 px-3 text-[13px]"
-            />
-          </div>
-        </div>
+        )}
 
-        <div className="space-y-1">
-          <label className="text-[12px] font-semibold text-[var(--ink-secondary)]">Supabase Anon Public Key</label>
-          <input
-            type="password"
-            value={anonKey}
-            onChange={(e) => setAnonKey(e.target.value)}
-            placeholder="eyJhbGciOiJIUzI1NiIsInR5cCI6..."
-            className="sakura-input w-full h-10 px-3 text-[13px]"
-          />
-        </div>
-
-        <div className="flex flex-wrap gap-2 pt-1">
-          <button
-            onClick={handleSaveCloudConfig}
-            className="h-10 px-4 rounded-[11px] bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] text-[13px] font-semibold text-[var(--ink-primary)] cursor-pointer"
-          >
-            Lưu cấu hình
-          </button>
+        <div className="flex flex-wrap gap-2.5 pt-1">
           <button
             onClick={handlePush}
             disabled={syncing}
-            className="h-10 px-4 rounded-[11px] bg-[var(--sakura)] hover:bg-[var(--sakura-hover)] disabled:opacity-50 text-white text-[13px] font-semibold inline-flex items-center gap-1.5 cursor-pointer"
+            className="h-11 px-5 rounded-[12px] bg-[var(--sakura)] hover:bg-[var(--sakura-hover)] disabled:opacity-50 text-white text-[13.5px] font-semibold inline-flex items-center gap-2 cursor-pointer"
           >
             <CloudUpload className="w-4 h-4" />
-            <span>Đẩy dữ liệu lên Cloud</span>
+            <span>{syncing ? 'Đang đồng bộ…' : 'Lưu tiến độ lên Cloud'}</span>
           </button>
           <button
             onClick={handlePull}
             disabled={syncing}
-            className="h-10 px-4 rounded-[11px] bg-[var(--surface-blush)] text-[var(--sakura)] disabled:opacity-50 text-[13px] font-semibold inline-flex items-center gap-1.5 cursor-pointer"
+            className="h-11 px-5 rounded-[12px] bg-[var(--surface-blush)] text-[var(--sakura)] disabled:opacity-50 text-[13.5px] font-semibold inline-flex items-center gap-2 cursor-pointer"
           >
             <CloudDownload className="w-4 h-4" />
-            <span>Tải dữ liệu từ Cloud về</span>
+            <span>Tải tiến độ từ Cloud về</span>
           </button>
         </div>
 
@@ -303,21 +267,68 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
           </div>
         )}
 
-        <details className="rounded-[12px] bg-[var(--surface-tinted)] p-3.5">
+        <details className="rounded-[12px] bg-[var(--surface-tinted)] p-3.5 space-y-3">
           <summary className="text-[12.5px] font-semibold text-[var(--sakura)] cursor-pointer select-none">
-            Xem đoạn SQL tạo bảng Supabase (chạy 1 lần duy nhất)
+            Cấu hình nâng cao & SQL Supabase (đã điền sẵn mặc định)
           </summary>
-          <div className="mt-3 space-y-2">
-            <pre className="text-[11.5px] bg-[var(--surface)] p-3 rounded-[10px] overflow-x-auto text-[var(--ink-primary)] border border-[var(--border-subtle)]">
-              {SUPABASE_SQL_SCHEMA}
-            </pre>
+
+          <div className="pt-3 space-y-3">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div className="space-y-1">
+                <label className="text-[12px] font-semibold text-[var(--ink-secondary)]">Supabase Project URL</label>
+                <input
+                  type="url"
+                  value={url}
+                  onChange={(e) => setUrl(e.target.value)}
+                  placeholder="https://xxxxx.supabase.co"
+                  className="sakura-input w-full h-10 px-3 text-[13px]"
+                />
+              </div>
+              <div className="space-y-1">
+                <label className="text-[12px] font-semibold text-[var(--ink-secondary)]">Mã đồng bộ cá nhân</label>
+                <input
+                  type="text"
+                  value={syncCode}
+                  onChange={(e) => setSyncCode(e.target.value)}
+                  placeholder="vd: fangmei-hsk79"
+                  className="sakura-input w-full h-10 px-3 text-[13px]"
+                />
+              </div>
+            </div>
+
+            <div className="space-y-1">
+              <label className="text-[12px] font-semibold text-[var(--ink-secondary)]">Supabase Publishable / Anon Key</label>
+              <input
+                type="password"
+                value={anonKey}
+                onChange={(e) => setAnonKey(e.target.value)}
+                placeholder="sb_publishable_..."
+                className="sakura-input w-full h-10 px-3 text-[13px]"
+              />
+            </div>
+
             <button
-              onClick={copySql}
-              className="h-8 px-3 rounded-[9px] bg-[var(--surface)] text-[12px] font-semibold text-[var(--sakura)] inline-flex items-center gap-1.5 shadow-[var(--shadow-card)] cursor-pointer"
+              onClick={handleSaveCloudConfig}
+              className="h-9 px-4 rounded-[10px] bg-[var(--surface)] shadow-[var(--shadow-card)] text-[12.5px] font-semibold text-[var(--ink-primary)] cursor-pointer"
             >
-              {copiedSql ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
-              <span>{copiedSql ? 'Đã sao chép SQL' : 'Sao chép SQL'}</span>
+              Lưu thay đổi cấu hình
             </button>
+
+            <div className="pt-2 border-t border-[var(--border-subtle)] space-y-2">
+              <div className="text-[12px] font-semibold text-[var(--ink-secondary)]">
+                Đoạn SQL tạo bảng Supabase (chạy 1 lần trong SQL Editor):
+              </div>
+              <pre className="text-[11.5px] bg-[var(--surface)] p-3 rounded-[10px] overflow-x-auto text-[var(--ink-primary)] border border-[var(--border-subtle)]">
+                {SUPABASE_SQL_SCHEMA}
+              </pre>
+              <button
+                onClick={copySql}
+                className="h-8 px-3 rounded-[9px] bg-[var(--surface)] text-[12px] font-semibold text-[var(--sakura)] inline-flex items-center gap-1.5 shadow-[var(--shadow-card)] cursor-pointer"
+              >
+                {copiedSql ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
+                <span>{copiedSql ? 'Đã sao chép SQL' : 'Sao chép SQL'}</span>
+              </button>
+            </div>
           </div>
         </details>
       </section>
