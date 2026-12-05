@@ -115,6 +115,22 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
     window.setTimeout(() => setCopiedSql(false), 2000);
   };
 
+  const handleForceRefreshApp = async () => {
+    try {
+      if ('serviceWorker' in navigator) {
+        const regs = await navigator.serviceWorker.getRegistrations();
+        await Promise.all(regs.map((r) => r.unregister()));
+      }
+      if ('caches' in window) {
+        const keys = await caches.keys();
+        await Promise.all(keys.map((k) => caches.delete(k)));
+      }
+    } catch {
+      // Ignore cache clear error
+    }
+    window.location.reload();
+  };
+
   return (
     <div className="space-y-6 max-w-4xl">
       <div>
@@ -396,6 +412,16 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             <li>Chọn <strong>Thêm vào MH chính (Add to Home Screen)</strong> → bấm <strong>Thêm</strong>.</li>
             <li>Mở icon <strong>芳梅 HSK màu hồng pastel</strong> trực tiếp từ màn hình chính — full màn hình như app gốc!</li>
           </ol>
+          <div className="pt-2 border-t border-[var(--border-subtle)] flex items-center justify-between gap-2">
+            <span className="text-[11.5px] text-[var(--ink-muted)]">Phiên bản v1.3 · Hoa mai & PDF WASM</span>
+            <button
+              type="button"
+              onClick={handleForceRefreshApp}
+              className="h-8 px-3 rounded-[9px] bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] text-[12px] font-semibold text-[var(--sakura)] cursor-pointer"
+            >
+              Tải bản cập nhật mới
+            </button>
+          </div>
         </section>
       </div>
     </div>

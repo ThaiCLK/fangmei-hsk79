@@ -105,11 +105,24 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
             background: 'radial-gradient(circle, var(--surface-blush) 0%, transparent 72%)',
           }}
         />
-        <div className="relative flex flex-col md:flex-row md:items-end justify-between gap-6">
-          <div className="flex items-start gap-4 max-w-2xl">
+        <div className="relative flex flex-col md:flex-row md:items-end justify-between gap-5">
+          <div className="flex flex-col sm:flex-row items-start gap-3.5 sm:gap-4 max-w-2xl">
             {prefs.cuteEffects && (
-              <div className="hidden sm:block pt-1">
-                <MochiMascot mood={dueCards.length === 0 ? 'celebrate' : 'happy'} size="lg" />
+              <div className="flex items-center gap-3 sm:block pt-0.5">
+                <div className="sm:hidden">
+                  <MochiMascot
+                    mood={dueCards.length === 0 ? 'celebrate' : 'happy'}
+                    size="md"
+                    message={
+                      dueCards.length === 0
+                        ? 'Hôm nay học giỏi quá đi 🌸'
+                        : `Còn ${dueCards.length} thẻ ôn hôm nay nè!`
+                    }
+                  />
+                </div>
+                <div className="hidden sm:block">
+                  <MochiMascot mood={dueCards.length === 0 ? 'celebrate' : 'happy'} size="lg" />
+                </div>
               </div>
             )}
             <div className="space-y-2.5">

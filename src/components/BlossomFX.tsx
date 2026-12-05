@@ -12,6 +12,12 @@ interface BurstParticle {
   color: string;
 }
 
+interface TapRipple {
+  id: number;
+  x: number;
+  y: number;
+}
+
 interface ShowerPetal {
   id: number;
   leftPct: number;
@@ -23,12 +29,10 @@ interface ShowerPetal {
   color: string;
 }
 
-const PASTEL_COLORS = ['#F48FB1', '#F8BBD0', '#E26D96', '#FFCDD2', '#FFD5E5', '#F06292'];
-
-// Lightweight custom event bus for celebration showers
+const PASTEL_COLORS = ['#F06292', '#F48FB1', '#E26D96', '#FF80AB', '#F8BBD0', '#EC407A'];
 const SHOWER_EVENT = 'fangmei:blossom-shower';
 
-export function triggerBlossomShower(count = 26) {
+export function triggerBlossomShower(count = 28) {
   if (typeof window === 'undefined') return;
   window.dispatchEvent(new CustomEvent(SHOWER_EVENT, { detail: { count } }));
 }
@@ -37,43 +41,58 @@ let nextId = 1;
 
 export const BlossomFX: React.FC<{ enabled: boolean }> = ({ enabled }) => {
   const [bursts, setBursts] = useState<BurstParticle[]>([]);
+  const [ripples, setRipples] = useState<TapRipple[]>([]);
   const [shower, setShower] = useState<ShowerPetal[]>([]);
 
-  // Tap/click burst on buttons & interactive cards
+  // Touch & click burst — works smoothly on both iPhone/Android touchscreens and desktop mouse
   useEffect(() => {
     if (!enabled) return;
 
-    const handlePointerDown = (e: PointerEvent) => {
-      const target = e.target as HTMLElement | null;
-      if (!target) return;
-      const interactive = target.closest('button, [role="button"], a');
-      if (!interactive) return;
-      if ((interactive as HTMLButtonElement).disabled) return;
+    const spawnAt = (x: number, y: number, strong: boolean) => {
+      const rippleId = nextId++;
+      setRipples((prev) => [...prev.slice(-6), { id: rippleId, x, y }]);
+      window.setTimeout(() => {
+        setRipples((prev) => prev.filter((r) => r.id !== rippleId));
+      }, 520);
 
-      const x = e.clientX;
-      const y = e.clientY;
-      const kinds: BurstParticle['kind'][] = ['petal', 'sparkle', 'petal', 'heart', 'sparkle'];
+      const kinds: BurstParticle['kind'][] = strong
+        ? ['petal', 'heart', 'sparkle', 'petal', 'sparkle', 'heart']
+        : ['petal', 'sparkle', 'petal', 'heart'];
+
       const batch: BurstParticle[] = kinds.map((kind, i) => {
-        const angle = (Math.PI * 2 * i) / kinds.length + (Math.random() - 0.5) * 0.55;
-        const dist = 26 + Math.random() * 26;
+        const angle = (Math.PI * 2 * i) / kinds.length + (Math.random() - 0.5) * 0.5;
+        // Larger spread on touch so petals fly clearly outside thumb area
+        const dist = (strong ? 42 : 30) + Math.random() * 28;
         return {
           id: nextId++,
           x,
           y,
           dx: Math.cos(angle) * dist,
-          dy: Math.sin(angle) * dist - 14,
-          rot: Math.round((Math.random() - 0.5) * 140),
-          scale: 0.78 + Math.random() * 0.42,
+          dy: Math.sin(angle) * dist - 22,
+          rot: Math.round((Math.random() - 0.5) * 160),
+          scale: (strong ? 0.95 : 0.8) + Math.random() * 0.45,
           kind,
           color: PASTEL_COLORS[Math.floor(Math.random() * PASTEL_COLORS.length)],
         };
       });
 
-      setBursts((prev) => [...prev.slice(-24), ...batch]);
+      setBursts((prev) => [...prev.slice(-30), ...batch]);
       const ids = new Set(batch.map((b) => b.id));
       window.setTimeout(() => {
         setBursts((prev) => prev.filter((p) => !ids.has(p.id)));
-      }, 680);
+      }, 760);
+    };
+
+    const handlePointerDown = (e: PointerEvent) => {
+      const target = e.target as HTMLElement | null;
+      if (!target) return;
+      // Skip dragging sliders / typing inside text fields
+      if (target.closest('input[type="range"], input[type="text"], input[type="url"], input[type="password"], textarea')) {
+        return;
+      }
+      const interactive = target.closest('button, [role="button"], a, label, summary, .sakura-card-lift');
+      if (interactive && (interactive as HTMLButtonElement).disabled) return;
+      spawnAt(e.clientX, e.clientY, Boolean(interactive));
     };
 
     window.addEventListener('pointerdown', handlePointerDown, { passive: true });
@@ -85,13 +104,13 @@ export const BlossomFX: React.FC<{ enabled: boolean }> = ({ enabled }) => {
     if (!enabled) return;
 
     const handleShower = (e: Event) => {
-      const count = (e as CustomEvent<{ count?: number }>).detail?.count ?? 26;
+      const count = (e as CustomEvent<{ count?: number }>).detail?.count ?? 28;
       const batch: ShowerPetal[] = Array.from({ length: count }).map(() => ({
         id: nextId++,
-        leftPct: Math.random() * 96 + 2,
+        leftPct: Math.random() * 94 + 3,
         delayMs: Math.round(Math.random() * 550),
         durationMs: 1850 + Math.round(Math.random() * 1100),
-        size: 13 + Math.round(Math.random() * 11),
+        size: 16 + Math.round(Math.random() * 11),
         driftX: Math.round((Math.random() - 0.5) * 120),
         rotEnd: Math.round(180 + Math.random() * 360),
         color: PASTEL_COLORS[Math.floor(Math.random() * PASTEL_COLORS.length)],
@@ -112,6 +131,15 @@ export const BlossomFX: React.FC<{ enabled: boolean }> = ({ enabled }) => {
 
   return (
     <div className="pointer-events-none fixed inset-0 z-[90] overflow-hidden" aria-hidden="true">
+      {/* Soft Pastel Pink Finger Ripple */}
+      {ripples.map((r) => (
+        <span
+          key={r.id}
+          className="blossom-tap-ripple fixed"
+          style={{ left: `${r.x}px`, top: `${r.y}px` }}
+        />
+      ))}
+
       {/* Tap Burst Particles */}
       {bursts.map((p) => (
         <span
@@ -129,17 +157,17 @@ export const BlossomFX: React.FC<{ enabled: boolean }> = ({ enabled }) => {
           }
         >
           {p.kind === 'petal' && (
-            <svg width="14" height="14" viewBox="0 0 24 24" fill={p.color}>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill={p.color}>
               <path d="M12 2C14.5 6 19 8.5 19 14C19 18.2 15.8 21 12 21C8.2 21 5 18.2 5 14C5 8.5 9.5 6 12 2Z" />
             </svg>
           )}
           {p.kind === 'heart' && (
-            <svg width="12" height="12" viewBox="0 0 24 24" fill={p.color}>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill={p.color}>
               <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
             </svg>
           )}
           {p.kind === 'sparkle' && (
-            <svg width="13" height="13" viewBox="0 0 24 24" fill={p.color}>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill={p.color}>
               <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" />
             </svg>
           )}
