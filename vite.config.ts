@@ -56,12 +56,12 @@ export default defineConfig({
             },
           },
           {
-            urlPattern: /\/media\/exams\/.*/i,
+            urlPattern: /\/media\/(exams|mascot)\/.*/i,
             handler: 'CacheFirst',
             options: {
               cacheName: 'hsk79-exam-images',
               expiration: {
-                maxEntries: 30,
+                maxEntries: 40,
                 maxAgeSeconds: 60 * 60 * 24 * 30,
               },
             },
