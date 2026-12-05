@@ -208,10 +208,10 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
         <div className="flex items-center justify-between gap-4 rounded-[14px] bg-[var(--surface-tinted)] px-4 py-3">
           <div>
             <div className="text-[13.5px] font-semibold text-[var(--ink-primary)]">
-              Hiệu ứng dễ thương (Hoa mai · Nút Mochi · Mèo chibi)
+              Hiệu ứng dễ thương (Hoa mai · Mochi · Gấu Bubu & Dudu)
             </div>
             <div className="text-[12px] text-[var(--ink-muted)] mt-0.5">
-              Bắn cánh hoa mai khi chạm nút, lật thẻ 3D mềm và mưa hoa chúc mừng khi nộp bài
+              Bắn cánh hoa mai khi chạm, lật thẻ 3D mềm và cặp gấu Bubu & Dudu đồng hành học tập
             </div>
           </div>
           <button
@@ -413,7 +413,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             <li>Mở icon <strong>芳梅 HSK màu hồng pastel</strong> trực tiếp từ màn hình chính — full màn hình như app gốc!</li>
           </ol>
           <div className="pt-2 border-t border-[var(--border-subtle)] flex items-center justify-between gap-2">
-            <span className="text-[11.5px] text-[var(--ink-muted)]">Phiên bản v1.3 · Hoa mai & PDF WASM</span>
+            <span className="text-[11.5px] text-[var(--ink-muted)]">Phiên bản v1.4 · Bubu & Dudu 🐼🐻</span>
             <button
               type="button"
               onClick={handleForceRefreshApp}
