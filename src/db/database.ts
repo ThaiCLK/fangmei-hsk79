@@ -48,6 +48,7 @@ export const DEFAULT_PREFS: StudyPreferences = {
   supabaseUrl: DEFAULT_CLOUD_CONFIG.supabaseUrl,
   supabaseAnonKey: DEFAULT_CLOUD_CONFIG.supabaseAnonKey,
   syncCode: DEFAULT_CLOUD_CONFIG.syncCode,
+  masteredIds: [],
 };
 
 export async function initDatabaseIfNeeded(): Promise<StudyPreferences> {

@@ -7,32 +7,44 @@ import type {
   MistakeRecord,
   BookProgressRecord,
   StudyPreferences,
+  VocabTopicLesson,
+  VocabBookUnit,
+  GrammarChapterGroup,
+  GrammarLessonPoint,
 } from './types';
 import { db, DEFAULT_PREFS, initDatabaseIfNeeded, savePrefs } from './db/database';
 import { assetUrl } from './utils/study';
 import { AppShell } from './components/AppShell';
 import { DashboardView } from './components/DashboardView';
+import { VocabView } from './components/VocabView';
+import { GrammarView } from './components/GrammarView';
 import { ExamRoomView } from './components/ExamRoomView';
-import { LibraryView } from './components/LibraryView';
 import { FlashcardsView } from './components/FlashcardsView';
 import { SettingsView } from './components/SettingsView';
 import { BlossomFX } from './components/BlossomFX';
+
+interface GrammarDataset {
+  chapters: GrammarChapterGroup[];
+  points: GrammarLessonPoint[];
+}
 
 export function App() {
   const [activeTab, setActiveTab] = useState<NavTab>('dashboard');
   const [prefs, setPrefs] = useState<StudyPreferences>(DEFAULT_PREFS);
   const [exams, setExams] = useState<MockExam[]>([]);
+  const [vocabTopics, setVocabTopics] = useState<VocabTopicLesson[]>([]);
+  const [vocabUnits, setVocabUnits] = useState<VocabBookUnit[]>([]);
+  const [grammarData, setGrammarData] = useState<GrammarDataset>({ chapters: [], points: [] });
+
   const [flashcards, setFlashcards] = useState<FlashcardItem[]>([]);
   const [attempts, setAttempts] = useState<ExamAttemptRecord[]>([]);
   const [mistakes, setMistakes] = useState<MistakeRecord[]>([]);
   const [bookProgress, setBookProgress] = useState<BookProgressRecord[]>([]);
 
   const [selectedExamId, setSelectedExamId] = useState<string | null>(null);
-  const [selectedBookId, setSelectedBookId] = useState<string | null>(null);
   const [ready, setReady] = useState(false);
 
   const reloadLocalData = useCallback(async () => {
-    // Seed initial HSK 7-9 flashcards & preferences BEFORE reading tables
     const p = await initDatabaseIfNeeded();
     const [fc, att, mis, bp] = await Promise.all([
       db.flashcards.toArray(),
@@ -49,11 +61,19 @@ export function App() {
 
   useEffect(() => {
     let mounted = true;
+    const safeFetchJson = <T,>(path: string, fallback: T): Promise<T> =>
+      fetch(assetUrl(path))
+        .then((r) => (r.ok ? (r.json() as Promise<T>) : fallback))
+        .catch(() => fallback);
+
     Promise.all([
       reloadLocalData(),
-      fetch(assetUrl('data/exams.json')).then((r) => r.json() as Promise<MockExam[]>),
+      safeFetchJson<MockExam[]>('data/exams.json', []),
+      safeFetchJson<VocabTopicLesson[]>('data/vocab-topics.json', []),
+      safeFetchJson<VocabBookUnit[]>('data/vocab-units.json', []),
+      safeFetchJson<GrammarDataset>('data/grammar-lessons.json', { chapters: [], points: [] }),
     ])
-      .then(([, loadedExams]) => {
+      .then(([, loadedExams, loadedTopics, loadedUnits, loadedGrammar]) => {
         if (!mounted) return;
         const normalized = loadedExams.map((ex) => ({
           ...ex,
@@ -72,6 +92,9 @@ export function App() {
           },
         }));
         setExams(normalized);
+        setVocabTopics(loadedTopics);
+        setVocabUnits(loadedUnits);
+        setGrammarData(loadedGrammar);
         setReady(true);
       })
       .catch(() => {
@@ -94,6 +117,13 @@ export function App() {
   const handleUpdatePrefs = async (partial: Partial<StudyPreferences>) => {
     const next = await savePrefs(partial);
     setPrefs(next);
+  };
+
+  const handleToggleMastered = async (id: string) => {
+    const current = prefs.masteredIds ?? [];
+    const exists = current.includes(id);
+    const nextIds = exists ? current.filter((x) => x !== id) : [...current, id];
+    await handleUpdatePrefs({ masteredIds: nextIds });
   };
 
   const handleSaveAttempt = async (attempt: ExamAttemptRecord) => {
@@ -156,6 +186,7 @@ export function App() {
 
   const dueCardsCount = flashcards.filter((c) => c.dueDate <= Date.now()).length;
   const activeMistakesCount = mistakes.filter((m) => !m.mastered).length;
+  const masteredIds = prefs.masteredIds ?? [];
 
   if (!ready) {
     return (
@@ -174,83 +205,98 @@ export function App() {
     <>
       <BlossomFX enabled={prefs.cuteEffects} />
       <AppShell
-      activeTab={activeTab}
-      onTabChange={(tab) => {
-        setActiveTab(tab);
-        if (tab !== 'exams') setSelectedExamId(null);
-        if (tab !== 'library') setSelectedBookId(null);
-      }}
-      prefs={prefs}
-      onUpdatePrefs={handleUpdatePrefs}
-      dueCardsCount={dueCardsCount}
-      mistakesCount={activeMistakesCount}
-    >
-      {activeTab === 'dashboard' && (
-        <DashboardView
-          prefs={prefs}
-          exams={exams}
-          attempts={attempts}
-          flashcards={flashcards}
-          mistakes={mistakes}
-          bookProgress={bookProgress}
-          onNavigate={setActiveTab}
-          onStartExam={(examId) => {
-            setSelectedExamId(examId);
-            setActiveTab('exams');
-          }}
-          onOpenBook={(bookId) => {
-            setSelectedBookId(bookId);
-            setActiveTab('library');
-          }}
-        />
-      )}
+        activeTab={activeTab}
+        onTabChange={(tab) => {
+          setActiveTab(tab);
+          if (tab !== 'exams') setSelectedExamId(null);
+        }}
+        prefs={prefs}
+        onUpdatePrefs={handleUpdatePrefs}
+        dueCardsCount={dueCardsCount}
+        mistakesCount={activeMistakesCount}
+      >
+        {activeTab === 'dashboard' && (
+          <DashboardView
+            prefs={prefs}
+            exams={exams}
+            attempts={attempts}
+            flashcards={flashcards}
+            mistakes={mistakes}
+            vocabTopicsCount={vocabTopics.length}
+            vocabWordsTotal={vocabTopics.reduce((acc, t) => acc + t.words.length, 0)}
+            vocabUnitsCount={vocabUnits.length}
+            grammarPointsTotal={grammarData.points.length}
+            masteredIds={masteredIds}
+            onNavigate={setActiveTab}
+            onStartExam={(examId) => {
+              setSelectedExamId(examId);
+              setActiveTab('exams');
+            }}
+          />
+        )}
 
-      {activeTab === 'exams' && (
-        <ExamRoomView
-          exams={exams}
-          selectedExamId={selectedExamId}
-          attempts={attempts}
-          mistakes={mistakes}
-          onSelectExam={setSelectedExamId}
-          onSaveAttempt={handleSaveAttempt}
-          onRecordMistakes={handleRecordMistakes}
-          onToggleMistakeMastered={handleToggleMistakeMastered}
-          onAddQuickFlashcard={(hanzi, meaningVi, deck) =>
-            handleCreateFlashcard({ hanzi, pinyin: '', meaningVi, deck })
-          }
-        />
-      )}
+        {activeTab === 'vocab' && (
+          <VocabView
+            topics={vocabTopics}
+            units={vocabUnits}
+            masteredIds={masteredIds}
+            cuteEffects={prefs.cuteEffects}
+            bookProgressList={bookProgress}
+            onToggleMastered={handleToggleMastered}
+            onSaveBookProgress={handleSaveBookProgress}
+            onCreateFlashcard={handleCreateFlashcard}
+          />
+        )}
 
-      {activeTab === 'library' && (
-        <LibraryView
-          selectedBookId={selectedBookId}
-          bookProgressList={bookProgress}
-          onSelectBook={setSelectedBookId}
-          onSaveBookProgress={handleSaveBookProgress}
-          onCreateFlashcard={handleCreateFlashcard}
-        />
-      )}
+        {activeTab === 'grammar' && (
+          <GrammarView
+            chapters={grammarData.chapters}
+            points={grammarData.points}
+            masteredIds={masteredIds}
+            cuteEffects={prefs.cuteEffects}
+            bookProgressList={bookProgress}
+            onToggleMastered={handleToggleMastered}
+            onSaveBookProgress={handleSaveBookProgress}
+            onCreateFlashcard={handleCreateFlashcard}
+          />
+        )}
 
-      {activeTab === 'flashcards' && (
-        <FlashcardsView
-          cards={flashcards}
-          showPinyin={prefs.showPinyin}
-          cuteEffects={prefs.cuteEffects}
-          onTogglePinyin={() => handleUpdatePrefs({ showPinyin: !prefs.showPinyin })}
-          onReviewCard={handleReviewCard}
-          onAddCard={handleCreateFlashcard}
-          onDeleteCard={handleDeleteFlashcard}
-        />
-      )}
+        {activeTab === 'exams' && (
+          <ExamRoomView
+            exams={exams}
+            selectedExamId={selectedExamId}
+            attempts={attempts}
+            mistakes={mistakes}
+            onSelectExam={setSelectedExamId}
+            onSaveAttempt={handleSaveAttempt}
+            onRecordMistakes={handleRecordMistakes}
+            onToggleMistakeMastered={handleToggleMistakeMastered}
+            onAddQuickFlashcard={(hanzi, meaningVi, deck) =>
+              handleCreateFlashcard({ hanzi, pinyin: '', meaningVi, deck })
+            }
+          />
+        )}
 
-      {activeTab === 'settings' && (
-        <SettingsView
-          prefs={prefs}
-          onUpdatePrefs={handleUpdatePrefs}
-          onDataReloaded={reloadLocalData}
-        />
-      )}
-    </AppShell>
+        {activeTab === 'flashcards' && (
+          <FlashcardsView
+            cards={flashcards}
+            showPinyin={prefs.showPinyin}
+            cuteEffects={prefs.cuteEffects}
+            onTogglePinyin={() => handleUpdatePrefs({ showPinyin: !prefs.showPinyin })}
+            onReviewCard={handleReviewCard}
+            onAddCard={handleCreateFlashcard}
+            onDeleteCard={handleDeleteFlashcard}
+          />
+        )}
+
+        {activeTab === 'settings' && (
+          <SettingsView
+            prefs={prefs}
+            onUpdatePrefs={handleUpdatePrefs}
+            onDataReloaded={reloadLocalData}
+          />
+        )}
+      </AppShell>
     </>
   );
 }

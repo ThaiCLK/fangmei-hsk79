@@ -1,0 +1,4114 @@
+[
+  {
+    "id": "unit-hsk79-tap1-u1",
+    "bookId": "hsk79-tap1",
+    "unitNumber": 1,
+    "title": "Tập 1 (上) · Unit 1 (第1单元)",
+    "pageStart": 10,
+    "words": [
+      {
+        "no": 1,
+        "hanzi": "阿拉伯语",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "Alaboyun.Arabic(language）",
+        "collocations": "说阿拉伯语；学阿拉伯语"
+      },
+      {
+        "no": 2,
+        "hanzi": "哎",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "aiint.",
+        "collocations": ""
+      },
+      {
+        "no": 3,
+        "hanzi": "哎呀",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "aiya",
+        "collocations": ""
+      },
+      {
+        "no": 4,
+        "hanzi": "哀求",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "aiqiuvimplore",
+        "collocations": "哀求着说；苦苦哀求"
+      },
+      {
+        "no": 5,
+        "hanzi": "挨家挨户",
+        "pinyin": "aijia-aihufrom",
+        "pos": "",
+        "meaning": "doortodoor",
+        "collocations": "挨家挨户询问；挨家挨户了解情况"
+      },
+      {
+        "no": 6,
+        "hanzi": "癌",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "áin.cancer",
+        "collocations": "胃癌；肺癌；致癌"
+      },
+      {
+        "no": 7,
+        "hanzi": "癌症",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "áizhengn.cancer",
+        "collocations": "治疗癌症；得（了）癌症"
+      },
+      {
+        "no": 8,
+        "hanzi": "喉",
+        "pinyin": "ai",
+        "pos": "int.",
+        "meaning": "expressing sadness or regret",
+        "collocations": "医，今天真倒霉！"
+      },
+      {
+        "no": 9,
+        "hanzi": "爱不释手",
+        "pinyin": "aibushishoube",
+        "pos": "",
+        "meaning": "so fond of sth.that one can hardly put it down",
+        "collocations": "对/让...."
+      },
+      {
+        "no": 11,
+        "hanzi": "爱理不理",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "Từ vựng trọng tâm HSK 7–9",
+        "collocations": "里aill-bulibe cool/standoffish对....爱理不理"
+      },
+      {
+        "no": 12,
+        "hanzi": "爱面子",
+        "pinyin": "di",
+        "pos": "",
+        "meaning": "mianzi have a strong sense of“face”",
+        "collocations": "他是一个很爱面子的人，做什么事"
+      },
+      {
+        "no": 13,
+        "hanzi": "爱惜",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "dixivcherish",
+        "collocations": "爱惜粮食；爱惜身体"
+      },
+      {
+        "no": 14,
+        "hanzi": "碍事",
+        "pinyin": "ail/shibeinthe",
+        "pos": "",
+        "meaning": "way",
+        "collocations": "谁把桌子放到楼道里了？走着真碍事！"
+      },
+      {
+        "no": 15,
+        "hanzi": "安定",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "andingadj.stable",
+        "collocations": "安定的生活；情绪安定"
+      },
+      {
+        "no": 16,
+        "hanzi": "安抚",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "anfu",
+        "collocations": ""
+      },
+      {
+        "no": 17,
+        "hanzi": "安眠药",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "anmianyaon.sleepingpill",
+        "collocations": "一片安眠药；不能随便吃安眠药"
+      },
+      {
+        "no": 18,
+        "hanzi": "安宁",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "anningadj.peaceful,calm",
+        "collocations": "世界安宁；安宁的村庄"
+      },
+      {
+        "no": 20,
+        "hanzi": "安心",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "anxinadj.at ease/peace",
+        "collocations": "让人安心；感到安心"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "u1-1",
+        "type": "wordbank",
+        "prompt": "我 ______ 早点儿下班回家休息。",
+        "options": {
+          "A": "挨家挨户",
+          "B": "爱不释手",
+          "C": "爱理不理",
+          "D": "按理说",
+          "E": "暗地里",
+          "F": "巴不得"
+        },
+        "answer": "F",
+        "explanation": "巴不得 (bābude): nóng lòng mong sao, rất mong muốn (làm gì đó)."
+      },
+      {
+        "id": "u1-2",
+        "type": "wordbank",
+        "prompt": "他对新买的玩具 ______ ，连睡觉都抱着。",
+        "options": {
+          "A": "挨家挨户",
+          "B": "爱不释手",
+          "C": "爱理不理",
+          "D": "按理说",
+          "E": "暗地里",
+          "F": "巴不得"
+        },
+        "answer": "B",
+        "explanation": "爱不释手 (àibúshìshǒu): thích mê, yêu thích đến mức không nỡ rời tay."
+      },
+      {
+        "id": "u1-3",
+        "type": "wordbank",
+        "prompt": "警察已经 ______ 观察那个小偷儿很久了，找到了不少证据。",
+        "options": {
+          "A": "挨家挨户",
+          "B": "爱不释手",
+          "C": "爱理不理",
+          "D": "按理说",
+          "E": "暗地里",
+          "F": "巴不得"
+        },
+        "answer": "E",
+        "explanation": "暗地里 (àndìli): âm thầm, bí mật theo dõi/hành động."
+      },
+      {
+        "id": "u1-4",
+        "type": "wordbank",
+        "prompt": "他对人总是 ______ 的，大家都跟他保持着距离。",
+        "options": {
+          "A": "挨家挨户",
+          "B": "爱不释手",
+          "C": "爱理不理",
+          "D": "按理说",
+          "E": "暗地里",
+          "F": "巴不得"
+        },
+        "answer": "C",
+        "explanation": "爱理不理 (àilǐ-bùlǐ): thái độ lạnh nhạt, không buồn để ý hay đáp lời."
+      },
+      {
+        "id": "u1-5",
+        "type": "wordbank",
+        "prompt": "她 ______ 通知大家及时交水电费。",
+        "options": {
+          "A": "挨家挨户",
+          "B": "爱不释手",
+          "C": "爱理不理",
+          "D": "按理说",
+          "E": "暗地里",
+          "F": "巴不得"
+        },
+        "answer": "A",
+        "explanation": "挨家挨户 (āijiā-āihù): đi từng nhà một, không bỏ sót hộ nào."
+      },
+      {
+        "id": "u1-6",
+        "type": "wordbank",
+        "prompt": "他非常 ______ 自己的摩托车。",
+        "options": {
+          "A": "爱面子",
+          "B": "爱惜",
+          "C": "按键",
+          "D": "熬",
+          "E": "把柄",
+          "F": "罢免"
+        },
+        "answer": "B",
+        "explanation": "爱惜 (àixī): quý trọng, nâng niu, giữ gìn cẩn thận."
+      },
+      {
+        "id": "u1-7",
+        "type": "wordbank",
+        "prompt": "我手机上的这个 ______ 总是没反应，我打算去修一下儿。",
+        "options": {
+          "A": "爱面子",
+          "B": "爱惜",
+          "C": "按键",
+          "D": "熬",
+          "E": "把柄",
+          "F": "罢免"
+        },
+        "answer": "C",
+        "explanation": "按键 (ànjiàn): phím bấm, nút bấm trên điện thoại/thiết bị."
+      },
+      {
+        "id": "u1-8",
+        "type": "wordbank",
+        "prompt": "他非常 ______ ，千万不要在大家面前批评他。",
+        "options": {
+          "A": "爱面子",
+          "B": "爱惜",
+          "C": "按键",
+          "D": "熬",
+          "E": "把柄",
+          "F": "罢免"
+        },
+        "answer": "A",
+        "explanation": "爱面子 (ài miànzi): sĩ diện, rất coi trọng thể diện."
+      },
+      {
+        "id": "u1-9",
+        "type": "wordbank",
+        "prompt": "她很快摆平了这件事，没有给别人留下任何 ______ 。",
+        "options": {
+          "A": "爱面子",
+          "B": "爱惜",
+          "C": "按键",
+          "D": "熬",
+          "E": "把柄",
+          "F": "罢免"
+        },
+        "answer": "E",
+        "explanation": "把柄 (bǎbǐng): nhược điểm, chứng cứ bất lợi (thường đi với 留下把柄 / 抓住把柄)."
+      },
+      {
+        "id": "u1-10",
+        "type": "wordbank",
+        "prompt": "这里的夏天非常热，冬天非常冷，在这里生活太难 ______ 了。",
+        "options": {
+          "A": "爱面子",
+          "B": "爱惜",
+          "C": "按键",
+          "D": "熬",
+          "E": "把柄",
+          "F": "罢免"
+        },
+        "answer": "D",
+        "explanation": "熬 (áo): chịu đựng gian khổ, gắng gượng vượt qua (难熬: khó chịu đựng nổi)."
+      },
+      {
+        "id": "u1-11",
+        "type": "mcq",
+        "prompt": "这个孩子哭了一夜，让一家人都不得 ______ 。",
+        "options": {
+          "A": "安定",
+          "B": "安抚",
+          "C": "安宁",
+          "D": "安逸"
+        },
+        "answer": "C",
+        "explanation": "不得安宁: không có được sự yên ổn/yên tĩnh."
+      },
+      {
+        "id": "u1-12",
+        "type": "mcq",
+        "prompt": "维护社会的 ______ 和秩序是警察的责任。",
+        "options": {
+          "A": "安定",
+          "B": "安抚",
+          "C": "安心",
+          "D": "安逸"
+        },
+        "answer": "A",
+        "explanation": "维护社会安定: giữ gìn sự ổn định của xã hội."
+      },
+      {
+        "id": "u1-13",
+        "type": "mcq",
+        "prompt": "他家客厅里的 ______ 十分讲究。",
+        "options": {
+          "A": "摆动",
+          "B": "摆放",
+          "C": "摆平",
+          "D": "摆设"
+        },
+        "answer": "D",
+        "explanation": "摆设 (bǎishè): đồ bày biện, vật trang trí trong phòng."
+      },
+      {
+        "id": "u1-14",
+        "type": "mcq",
+        "prompt": "我不喜欢跟 ______ 的人交往，他们太没礼貌了。",
+        "options": {
+          "A": "傲",
+          "B": "傲慢",
+          "C": "无聊",
+          "D": "爱面子"
+        },
+        "answer": "B",
+        "explanation": "傲慢 (àomàn): kiêu ngạo, ngạo mạn, thiếu lễ độ."
+      },
+      {
+        "id": "u1-15",
+        "type": "mcq",
+        "prompt": "______ 结婚是你自己的事，我们不应该管太多。",
+        "options": {
+          "A": "按说",
+          "B": "暗地里",
+          "C": "暗中",
+          "D": "巴不得"
+        },
+        "answer": "A",
+        "explanation": "按说 (ànshuō): theo lý mà nói, xét theo lẽ thường."
+      },
+      {
+        "id": "u1-16",
+        "type": "mcq",
+        "prompt": "这套设备虽然 ______ ，但是能大幅度提高生产效率。",
+        "options": {
+          "A": "爱不释手",
+          "B": "爱惜",
+          "C": "昂贵",
+          "D": "白白"
+        },
+        "answer": "C",
+        "explanation": "昂贵 (ángguì): đắt đỏ (thường dùng cho giá thiết bị, chi phí)."
+      },
+      {
+        "id": "u1-17",
+        "type": "mcq",
+        "prompt": "好久没见，我 ______ 立刻见到他。",
+        "options": {
+          "A": "爱面子",
+          "B": "按理说",
+          "C": "暗地里",
+          "D": "巴不得"
+        },
+        "answer": "D",
+        "explanation": "巴不得立刻见到他: chỉ mong sao gặp ngay được anh ấy."
+      },
+      {
+        "id": "u1-18",
+        "type": "position",
+        "prompt": "她已经 A 把 B 餐具 C 整齐地 D 在了桌子上。",
+        "targetWord": "摆放",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        },
+        "answer": "D",
+        "explanation": "Cấu trúc câu chữ 把: 把餐具整齐地【摆放】在了桌子上 (đặt vị trí D trước 在了)."
+      },
+      {
+        "id": "u1-19",
+        "type": "position",
+        "prompt": "二班50名学生中 A 有20名女生，B 女生所 C 的 D 百分比是40%。",
+        "targetWord": "占",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        },
+        "answer": "C",
+        "explanation": "所【占】的百分比: tỷ lệ phần trăm chiếm giữ (所 + động từ 占 + 的)."
+      },
+      {
+        "id": "u1-20",
+        "type": "position",
+        "prompt": "尽管 A 他没有获得奥运金牌，但是我们 B 仍然 C 他 D 为傲。",
+        "targetWord": "以",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        },
+        "answer": "C",
+        "explanation": "Cấu trúc cố định HSK 7–9: 【以】……为傲 (lấy ai/cái gì làm niềm tự hào) → 仍然以他为傲."
+      },
+      {
+        "id": "u1-21",
+        "type": "position",
+        "prompt": "唉！我 A 忙了 B 一天也没 C 解决这个问题，D 浪费了一天的时间。",
+        "targetWord": "白白",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        },
+        "answer": "D",
+        "explanation": "Phó từ 白白 đứng ngay trước động từ 浪费 → 【白白】浪费了一天的时间 (uổng phí vô ích)."
+      }
+    ]
+  },
+  {
+    "id": "unit-hsk79-tap1-u2",
+    "bookId": "hsk79-tap1",
+    "unitNumber": 2,
+    "title": "Tập 1 (上) · Unit 2 (第2单元)",
+    "pageStart": 15,
+    "words": [
+      {
+        "no": 61,
+        "hanzi": "拜托",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "baituovrequest(sb.to do sth.）",
+        "collocations": "拜托你一件事；拜托她照顾一下儿孩子"
+      },
+      {
+        "no": 62,
+        "hanzi": "扳",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "banvpull;win back",
+        "collocations": "扳动开关；扳回一局"
+      },
+      {
+        "no": 63,
+        "hanzi": "颁布",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "banbuvpromulgate",
+        "collocations": "颁布法律；颁布获奖结果"
+      },
+      {
+        "no": 64,
+        "hanzi": "颁发",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "banfa",
+        "collocations": ""
+      },
+      {
+        "no": 65,
+        "hanzi": "颁奖",
+        "pinyin": "ban/jianggive",
+        "pos": "",
+        "meaning": "out an award",
+        "collocations": "给冠军颁奖；校长给我颁过奖"
+      },
+      {
+        "no": 66,
+        "hanzi": "斑点",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bandiann.speckle",
+        "collocations": "许多斑点；小斑点"
+      },
+      {
+        "no": 67,
+        "hanzi": "搬迁",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "banqian",
+        "collocations": ""
+      },
+      {
+        "no": 68,
+        "hanzi": "板块",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bankudin.section;plate",
+        "collocations": "词语学习板块；板块运动"
+      },
+      {
+        "no": 69,
+        "hanzi": "办不到",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "banbiantiann.halfthe sky",
+        "collocations": "灯光照亮了半边天；妇女能顶半边天"
+      },
+      {
+        "no": 70,
+        "hanzi": "半边天",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "banchongn.halfa game;half-court",
+        "collocations": "上半场比赛；踢半场"
+      },
+      {
+        "no": 71,
+        "hanzi": "半场",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bandaon.peninsula",
+        "collocations": "阿拉伯半岛"
+      },
+      {
+        "no": 72,
+        "hanzi": "半岛",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "Từ vựng trọng tâm HSK 7–9",
+        "collocations": "半路"
+      },
+      {
+        "no": 75,
+        "hanzi": "半途而废",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bantu'érfeigiveuphalfway",
+        "collocations": "做事情不能半途而废，坚持就是胜利。"
+      },
+      {
+        "no": 76,
+        "hanzi": "半信半疑",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "banxin-banyinotquiteconvinced",
+        "collocations": "我对他的话半信半疑。"
+      },
+      {
+        "no": 77,
+        "hanzi": "半真半假",
+        "pinyin": "banzhen-banjiahalf",
+        "pos": "",
+        "meaning": "trueand halffalse",
+        "collocations": "他的话半真半假，不能全信。"
+      },
+      {
+        "no": 78,
+        "hanzi": "扮",
+        "pinyin": "banvdisguise",
+        "pos": "",
+        "meaning": "oneselfas",
+        "collocations": "女扮男装；扮成了老太太"
+      },
+      {
+        "no": 79,
+        "hanzi": "伴",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "banvaccompany",
+        "collocations": "相伴；伴着歌声"
+      },
+      {
+        "no": 81,
+        "hanzi": "伴随",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bansufvaccompany,follow",
+        "collocations": "伴随着欢乐的歌声；伴随左右"
+      },
+      {
+        "no": 82,
+        "hanzi": "伴奏",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "banzou",
+        "collocations": ""
+      },
+      {
+        "no": 83,
+        "hanzi": "帮手",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bangshoun.helper",
+        "collocations": "好帮手；找帮手"
+      },
+      {
+        "no": 84,
+        "hanzi": "绑",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bangvbind",
+        "collocations": "绑起来；绑紧绳子"
+      },
+      {
+        "no": 86,
+        "hanzi": "绑架",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bangjiavkidnap",
+        "collocations": "被绑架；绑架者"
+      },
+      {
+        "no": 87,
+        "hanzi": "榜样",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bängyangn.goodexample",
+        "collocations": "好榜样；我们学习的榜样"
+      },
+      {
+        "no": 88,
+        "hanzi": "棒球",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bangqiun.baseball",
+        "collocations": "打棒球；棒球比赛"
+      },
+      {
+        "no": 89,
+        "hanzi": "磅",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bangm.pound",
+        "collocations": "一磅糖；体重减了十磅"
+      },
+      {
+        "no": 90,
+        "hanzi": "包袱",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "baofun.(mental)burden",
+        "collocations": "沉重的心理包袱；成为包被"
+      },
+      {
+        "no": 91,
+        "hanzi": "包容",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "baorong",
+        "collocations": ""
+      },
+      {
+        "no": 92,
+        "hanzi": "包扎",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "baoza",
+        "collocations": ""
+      },
+      {
+        "no": 93,
+        "hanzi": "剥",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bao",
+        "collocations": ""
+      },
+      {
+        "no": 94,
+        "hanzi": "煲",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bao",
+        "collocations": ""
+      },
+      {
+        "no": 95,
+        "hanzi": "饱和",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "baohé",
+        "collocations": ""
+      },
+      {
+        "no": 97,
+        "hanzi": "宝库",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "baokun.treasury",
+        "collocations": "知识宝库；艺术宝库"
+      },
+      {
+        "no": 98,
+        "hanzi": "宝藏",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "baozangn.treasure",
+        "collocations": "地下宝藏；寻找宝藏"
+      },
+      {
+        "no": 99,
+        "hanzi": "保管",
+        "pinyin": "baoguanvtakefor",
+        "pos": "",
+        "meaning": "safekeeping;assure",
+        "collocations": "保管工具；保管能学会"
+      },
+      {
+        "no": 100,
+        "hanzi": "保姆",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "baomun.nanny",
+        "collocations": "临时保姆；找一个保姆"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "hsk79-tap1-u2-wb-1",
+        "type": "wordbank",
+        "prompt": "他不喜欢把米饭和菜 ______ 在一起吃。",
+        "options": {
+          "A": "扳",
+          "B": "颁布",
+          "C": "办不到",
+          "D": "扮",
+          "E": "拌",
+          "F": "饱和"
+        },
+        "answer": "E",
+        "explanation": "拌 (bàn): trộn cơm với thức ăn (把米饭和菜拌在一起)."
+      },
+      {
+        "id": "hsk79-tap1-u2-wb-2",
+        "type": "wordbank",
+        "prompt": "我力气太小了，实在 ______ 不动这个开关。",
+        "options": {
+          "A": "扳",
+          "B": "颁布",
+          "C": "办不到",
+          "D": "扮",
+          "E": "拌",
+          "F": "饱和"
+        },
+        "answer": "A",
+        "explanation": "扳 (bān): kéo/gạt công tắc (扳不动这个开关)."
+      },
+      {
+        "id": "hsk79-tap1-u2-wb-3",
+        "type": "wordbank",
+        "prompt": "总统新 ______ 的法令从5月1日开始生效。",
+        "options": {
+          "A": "扳",
+          "B": "颁布",
+          "C": "办不到",
+          "D": "扮",
+          "E": "拌",
+          "F": "饱和"
+        },
+        "answer": "B",
+        "explanation": "颁布 (bānbù): ban hành pháp lệnh (总统新颁布的法令)."
+      },
+      {
+        "id": "hsk79-tap1-u2-wb-4",
+        "type": "wordbank",
+        "prompt": "在市场上，这种产品的供应已经达到 ______ ，我们最好减少生产。",
+        "options": {
+          "A": "扳",
+          "B": "颁布",
+          "C": "办不到",
+          "D": "扮",
+          "E": "拌",
+          "F": "饱和"
+        },
+        "answer": "F",
+        "explanation": "饱和 (bǎohé): bão hòa (达到饱和)."
+      },
+      {
+        "id": "hsk79-tap1-u2-wb-5",
+        "type": "wordbank",
+        "prompt": "她扮演了一个失去孩子的母亲， ______ 得很像。",
+        "options": {
+          "A": "扳",
+          "B": "颁布",
+          "C": "办不到",
+          "D": "扮",
+          "E": "拌",
+          "F": "饱和"
+        },
+        "answer": "D",
+        "explanation": "扮 (bàn): đóng vai, hóa trang diễn rất giống (扮得很像)."
+      },
+      {
+        "id": "hsk79-tap1-u2-wb-6",
+        "type": "wordbank",
+        "prompt": "他在开玩笑，说的话 ______。",
+        "options": {
+          "A": "半途而废",
+          "B": "半信半疑",
+          "C": "半真半假",
+          "D": "保质期",
+          "E": "暴风骤雨",
+          "F": "绑架"
+        },
+        "answer": "C",
+        "explanation": "半真半假 (bànzhēn-bànjiǎ): nửa thật nửa đùa."
+      },
+      {
+        "id": "hsk79-tap1-u2-wb-7",
+        "type": "wordbank",
+        "prompt": "买食品的时候应该注意 ______。",
+        "options": {
+          "A": "半途而废",
+          "B": "半信半疑",
+          "C": "半真半假",
+          "D": "保质期",
+          "E": "暴风骤雨",
+          "F": "绑架"
+        },
+        "answer": "D",
+        "explanation": "保质期 (bǎozhìqī): hạn sử dụng thực phẩm."
+      },
+      {
+        "id": "hsk79-tap1-u2-wb-8",
+        "type": "wordbank",
+        "prompt": "刚种的小树在 ______ 中倒下了。",
+        "options": {
+          "A": "半途而废",
+          "B": "半信半疑",
+          "C": "半真半假",
+          "D": "保质期",
+          "E": "暴风骤雨",
+          "F": "绑架"
+        },
+        "answer": "E",
+        "explanation": "暴风骤雨 (bàofēng-zhòuyǔ): mưa to gió lớn, bão táp."
+      },
+      {
+        "id": "hsk79-tap1-u2-wb-9",
+        "type": "wordbank",
+        "prompt": "我对这件事 ______ ，想亲自调查一下儿。",
+        "options": {
+          "A": "半途而废",
+          "B": "半信半疑",
+          "C": "半真半假",
+          "D": "保质期",
+          "E": "暴风骤雨",
+          "F": "绑架"
+        },
+        "answer": "B",
+        "explanation": "半信半疑 (bànxìn-bànyí): bán tín bán nghi."
+      },
+      {
+        "id": "hsk79-tap1-u2-mcq-10",
+        "type": "mcq",
+        "prompt": "校长向三名获奖学生 ______  了证书。",
+        "options": {
+          "A": "拌",
+          "C": "扳",
+          "D": "伴",
+          "B": "扮"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u2-mcq-11",
+        "type": "mcq",
+        "prompt": "他常熬夜，让他10点以前睡觉他肯定 ______ ",
+        "options": {
+          "B": "办不到",
+          "D": "办不完",
+          "A": "办不了",
+          "C": "办不好"
+        },
+        "answer": "B",
+        "explanation": "办不到 (bànbudào): không thể làm nổi."
+      },
+      {
+        "id": "hsk79-tap1-u2-mcq-12",
+        "type": "mcq",
+        "prompt": "这台冰箱 ______ ",
+        "options": {
+          "A": "保暖；保鲜",
+          "B": "保鲜；保修",
+          "C": "保修；保障",
+          "D": "保障；保质"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u2-mcq-13",
+        "type": "mcq",
+        "prompt": "他从小就有远大的 ______  想要成为科学家。",
+        "options": {
+          "A": "报复",
+          "B": "包袱",
+          "C": "抱负",
+          "D": "暴富"
+        },
+        "answer": "C",
+        "explanation": "抱负 (bàofù): hoài bão lớn (远大的抱负)."
+      },
+      {
+        "id": "hsk79-tap1-u2-mcq-14",
+        "type": "mcq",
+        "prompt": "她很善良，常 ______  别人的错误。",
+        "options": {
+          "A": "包容",
+          "B": "包扎",
+          "C": "饱和",
+          "D": "饱满"
+        },
+        "answer": "A",
+        "explanation": "包容 (bāoróng): bao dung lỗi lầm của người khác."
+      },
+      {
+        "id": "hsk79-tap1-u2-mcq-15",
+        "type": "mcq",
+        "prompt": "请你替我 ______  一下儿书包，我去打个电话就回来。",
+        "options": {
+          "A": "保存",
+          "B": "保留",
+          "C": "保管",
+          "D": "保护"
+        },
+        "answer": "C",
+        "explanation": "保管 (bǎoguǎn): trông giữ, giữ hộ đồ đạc."
+      },
+      {
+        "id": "hsk79-tap1-u2-pos-16",
+        "type": "position",
+        "prompt": "他把A箱子B在了C自行车的D后座上。",
+        "targetWord": "绑",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        },
+        "answer": "B",
+        "explanation": "把箱子【绑】在了自行车的后座上 (buộc vào yên sau xe đạp)."
+      },
+      {
+        "id": "hsk79-tap1-u2-pos-17",
+        "type": "position",
+        "prompt": "奶奶A了一大把B花生C装进了D我的口袋。",
+        "targetWord": "剥",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        },
+        "answer": "A",
+        "explanation": "奶奶【剥】了一大把花生 (bóc một nắm lạc lớn)."
+      },
+      {
+        "id": "hsk79-tap1-u2-pos-18",
+        "type": "position",
+        "prompt": "他A的B这些东西对我们后来的研究C起到了D很大的作用。",
+        "targetWord": "保管",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        },
+        "answer": "A",
+        "explanation": "他【保管】的这些东西 (những thứ anh ấy bảo quản/lưu giữ)."
+      },
+      {
+        "id": "hsk79-tap1-u2-pos-19",
+        "type": "position",
+        "prompt": "她已经不想A报复B那些伤害C自己的人D了。",
+        "targetWord": "过",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        },
+        "answer": "C",
+        "explanation": "那些伤害【过】自己的人 (những người từng làm tổn thương mình)."
+      }
+    ]
+  },
+  {
+    "id": "unit-hsk79-tap1-u3",
+    "bookId": "hsk79-tap1",
+    "unitNumber": 3,
+    "title": "Tập 1 (上) · Unit 3 (第3单元)",
+    "pageStart": 21,
+    "words": [
+      {
+        "no": 121,
+        "hanzi": "暴躁",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "baozaoadj.irritable",
+        "collocations": "性格暴躁；暴躁的脾气"
+      },
+      {
+        "no": 122,
+        "hanzi": "曝光",
+        "pinyin": "bao//guangmake",
+        "pos": "",
+        "meaning": "public,laybare",
+        "collocations": "公开曝光；被媒体曝光"
+      },
+      {
+        "no": 123,
+        "hanzi": "爆冷门",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "Từ vựng trọng tâm HSK 7–9",
+        "collocations": "门bao léngménproduce an unexpected result这场比赛大爆冷门。"
+      },
+      {
+        "no": 124,
+        "hanzi": "爆满",
+        "pinyin": "baoman",
+        "pos": "",
+        "meaning": "v(of a theatre, stadium,etc.) be filled to capacity",
+        "collocations": "天天爆满；观众"
+      },
+      {
+        "no": 125,
+        "hanzi": "爆竹",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "baozhun.firecracker",
+        "collocations": "放爆竹；爆竹声"
+      },
+      {
+        "no": 126,
+        "hanzi": "卑鄙",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "beibiadj.mean,dirty",
+        "collocations": "卑部的行为；卑鄙的手段"
+      },
+      {
+        "no": 127,
+        "hanzi": "悲哀",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bei'aiadj.sad,grieved",
+        "collocations": "感到悲哀；悲哀的一生"
+      },
+      {
+        "no": 128,
+        "hanzi": "悲观",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "Từ vựng trọng tâm HSK 7–9",
+        "collocations": "见beiguanadjpessimistic悲观情绪；悲观的人"
+      },
+      {
+        "no": 129,
+        "hanzi": "有悲欢离合",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "0",
+        "collocations": "悲痛beitongadj.grieved深感悲痛；令人悲痛的消息"
+      },
+      {
+        "no": 0,
+        "hanzi": "悲痛",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "beitongadj.grieved",
+        "collocations": "深感悲痛；令人悲痛的消息"
+      },
+      {
+        "no": 130,
+        "hanzi": "碑",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bein.upright stone tablet,stela",
+        "collocations": "石碑；纪念碑"
+      },
+      {
+        "no": 132,
+        "hanzi": "贝壳",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "beikén.shell",
+        "collocations": "海边的贝壳；寻找贝壳"
+      },
+      {
+        "no": 133,
+        "hanzi": "就备好课了",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "，",
+        "collocations": "就等开学了"
+      },
+      {
+        "no": 134,
+        "hanzi": "备受",
+        "pinyin": "beishouvreceivea",
+        "pos": "",
+        "meaning": "great dealof",
+        "collocations": "备受欢迎；备受争议；备受关注"
+      },
+      {
+        "no": 135,
+        "hanzi": "备用",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "beiyongvreserve,standby",
+        "collocations": "备用材料；备用衣物"
+      },
+      {
+        "no": 136,
+        "hanzi": "背面",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "beimiann.back",
+        "collocations": "海报的背面；照片背面"
+      },
+      {
+        "no": 137,
+        "hanzi": "背叛",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "beipanvbetray",
+        "collocations": "背叛朋友；背叛国家"
+      },
+      {
+        "no": 138,
+        "hanzi": "背诵",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "beisongvrecite",
+        "collocations": "背诵课文；背诵诗歌"
+      },
+      {
+        "no": 139,
+        "hanzi": "被捕",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "140",
+        "collocations": "奔波benbovrush about四处奔波；来回奔波；为生活奔波"
+      },
+      {
+        "no": 140,
+        "hanzi": "奔波",
+        "pinyin": "benbovrush",
+        "pos": "",
+        "meaning": "about",
+        "collocations": "四处奔波；来回奔波；为生活奔波"
+      },
+      {
+        "no": 141,
+        "hanzi": "奔赴",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "benfuvrushto",
+        "collocations": "奔赴战场；奔赴前线"
+      },
+      {
+        "no": 142,
+        "hanzi": "本分",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "benfenn.one's duty",
+        "collocations": "尽本分；教书育人是老师的本分"
+      },
+      {
+        "no": 4,
+        "hanzi": "本钱",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "benqiann.capital,principal",
+        "collocations": "有本钱；开公司的本钱"
+      },
+      {
+        "no": 145,
+        "hanzi": "本色",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "Từ vựng trọng tâm HSK 7–9",
+        "collocations": "色bensen.inherentqualities,truefeatures英雄本色；保持本色"
+      },
+      {
+        "no": 146,
+        "hanzi": "本性",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "Từ vựng trọng tâm HSK 7–9",
+        "collocations": "生benxingn.innate nature他的本性不坏；江山易改，本性难移"
+      },
+      {
+        "no": 147,
+        "hanzi": "本意",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bényin.originalintention",
+        "collocations": "我的本意是想帮助你，不需要就算了。"
+      },
+      {
+        "no": 8,
+        "hanzi": "本着",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "benzheprep.inline with",
+        "collocations": "本着为人民服务的精神；本着友好合作的原则"
+      },
+      {
+        "no": 149,
+        "hanzi": "奔",
+        "pinyin": "benvgo",
+        "pos": "",
+        "meaning": "straight towards;(of one's age)approach",
+        "collocations": "他顺着小路直奔那座山；"
+      },
+      {
+        "no": 150,
+        "hanzi": "他是奔",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "60",
+        "collocations": "岁的人了"
+      },
+      {
+        "no": 0,
+        "hanzi": "笨蛋",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bendann.idiot",
+        "collocations": "一群笨蛋；大笨蛋"
+      },
+      {
+        "no": 151,
+        "hanzi": "崩溃",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bengkuivcollapse",
+        "collocations": "大坝崩溃；精神崩溃"
+      },
+      {
+        "no": 152,
+        "hanzi": "绷",
+        "pinyin": "beng",
+        "pos": "",
+        "meaning": "vstretch tight,strain;(ofa dress,a piece of cloth,etc.)tight",
+        "collocations": "把绳子绷紧；"
+      },
+      {
+        "no": 153,
+        "hanzi": "这件衣服有点儿小",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "，",
+        "collocations": "绷在身上很难受"
+      },
+      {
+        "no": 154,
+        "hanzi": "绷带",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bengdain.bandage",
+        "collocations": "用绷带包扎；干净的绷带"
+      },
+      {
+        "no": 155,
+        "hanzi": "蹦",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bengvjump",
+        "collocations": "蹦起来；蹦来蹦去"
+      },
+      {
+        "no": 156,
+        "hanzi": "逼近",
+        "pinyin": "bijinvpress",
+        "pos": "",
+        "meaning": "on towards,approach",
+        "collocations": "逼近敌人；从四面八方逼近；温度已逼"
+      },
+      {
+        "no": 157,
+        "hanzi": "逼迫",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bipovforce",
+        "collocations": "在敌人的逼迫下；逼迫别人"
+      },
+      {
+        "no": 158,
+        "hanzi": "逼真",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bizhenadj.lifelike",
+        "collocations": "画得十分逼真；演得很逼真"
+      },
+      {
+        "no": 159,
+        "hanzi": "鼻涕",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bitin.snot",
+        "collocations": "流鼻涕；擦鼻涕"
+      },
+      {
+        "no": 0,
+        "hanzi": "比比皆是",
+        "pinyin": "bibi-jieshicanbeseen",
+        "pos": "",
+        "meaning": "everywhere",
+        "collocations": "好人好事比比皆是。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "hsk79-tap1-u3-wb-1",
+        "type": "wordbank",
+        "prompt": "新闻里报道的这件事在社会上 ______ 争议。",
+        "options": {
+          "A": "曝光",
+          "B": "悲哀",
+          "C": "备受",
+          "D": "奔波",
+          "E": "本分",
+          "F": "逼真"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u3-wb-2",
+        "type": "wordbank",
+        "prompt": "每年3月15日，电视台都会 ______ 一批质量不合格的产品。",
+        "options": {
+          "A": "曝光",
+          "B": "悲哀",
+          "C": "备受",
+          "D": "奔波",
+          "E": "本分",
+          "F": "逼真"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u3-wb-3",
+        "type": "wordbank",
+        "prompt": "为了过上更好的生活，他这些年一直在外四处 ______。",
+        "options": {
+          "A": "曝光",
+          "B": "悲哀",
+          "C": "备受",
+          "D": "奔波",
+          "E": "本分",
+          "F": "逼真"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u3-wb-4",
+        "type": "wordbank",
+        "prompt": "她的花鸟画画得真好，你看，多 ______ 啊！",
+        "options": {
+          "A": "曝光",
+          "B": "悲哀",
+          "C": "备受",
+          "D": "奔波",
+          "E": "本分",
+          "F": "逼真"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u3-wb-5",
+        "type": "wordbank",
+        "prompt": "所有的人都因他的去世感到 ______。",
+        "options": {
+          "A": "曝光",
+          "B": "悲哀",
+          "C": "备受",
+          "D": "奔波",
+          "E": "本分",
+          "F": "逼真"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u3-wb-6",
+        "type": "wordbank",
+        "prompt": "不要因为分别而难过，月有阴晴圆缺，人有 ______ ，都是难免的。",
+        "options": {
+          "A": "悲欢离合",
+          "B": "比比皆是",
+          "C": "必不可少",
+          "D": "比喻",
+          "E": "避难",
+          "F": "弊端"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u3-wb-7",
+        "type": "wordbank",
+        "prompt": "这些画笔是上美术课 ______ 的工具。",
+        "options": {
+          "A": "悲欢离合",
+          "B": "比比皆是",
+          "C": "必不可少",
+          "D": "比喻",
+          "E": "避难",
+          "F": "弊端"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u3-wb-8",
+        "type": "wordbank",
+        "prompt": "像他这样认真备课的老师在我们学校 ______。",
+        "options": {
+          "A": "悲欢离合",
+          "B": "比比皆是",
+          "C": "必不可少",
+          "D": "比喻",
+          "E": "避难",
+          "F": "弊端"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u3-wb-9",
+        "type": "wordbank",
+        "prompt": "人们常常用花 ______ 女孩儿。",
+        "options": {
+          "A": "悲欢离合",
+          "B": "比比皆是",
+          "C": "必不可少",
+          "D": "比喻",
+          "E": "避难",
+          "F": "弊端"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u3-wb-10",
+        "type": "wordbank",
+        "prompt": "手机给我们的生活带来了方便，但也有一些 ______。",
+        "options": {
+          "A": "悲欢离合",
+          "B": "比比皆是",
+          "C": "必不可少",
+          "D": "比喻",
+          "E": "避难",
+          "F": "弊端"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u3-mcq-11",
+        "type": "mcq",
+        "prompt": "不需要把这些东西都带过去，这些是他准备的 ______  材料。",
+        "options": {
+          "A": "备受",
+          "B": "备用",
+          "C": "具备",
+          "D": "配备"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u3-mcq-12",
+        "type": "mcq",
+        "prompt": "他学了两年中国功夫，一直想找个会功夫的人 ______  一下儿。",
+        "options": {
+          "A": "比试",
+          "B": "比喻",
+          "C": "比起",
+          "D": "比较"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u3-mcq-13",
+        "type": "mcq",
+        "prompt": "努力学习的人 ______  有收获。",
+        "options": {
+          "D": "必不可少",
+          "A": "必须",
+          "B": "必定",
+          "C": "必需"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u3-mcq-14",
+        "type": "mcq",
+        "prompt": "表演节目的孩子都来自 ______  山区的一所学校，这是他们第一次走出大山。",
+        "options": {
+          "A": "边疆",
+          "B": "边界",
+          "C": "边远",
+          "D": "远处"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u3-mcq-15",
+        "type": "mcq",
+        "prompt": "很多人都说电影里演妈妈的这个女演员是 ______  表演。",
+        "options": {
+          "D": "本着",
+          "A": "本意",
+          "B": "沿着",
+          "C": "挨着"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u3-pos-16",
+        "type": "position",
+        "prompt": "朋友因A意外B去世的消息C他感到十分D悲痛。",
+        "targetWord": "让",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u3-pos-17",
+        "type": "position",
+        "prompt": "A这家餐馆的厨房B又脏又乱的情况全C被媒体D了。",
+        "targetWord": "曝光",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u3-pos-18",
+        "type": "position",
+        "prompt": "这些年A如果没有父母B支持他，C他D不会取得这么大的成功。",
+        "targetWord": "必定",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u3-pos-19",
+        "type": "position",
+        "prompt": "我们常A把地球B成母亲，C因为地球D养育了人类。",
+        "targetWord": "比喻",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        }
+      }
+    ]
+  },
+  {
+    "id": "unit-hsk79-tap1-u4",
+    "bookId": "hsk79-tap1",
+    "unitNumber": 4,
+    "title": "Tập 1 (上) · Unit 4 (第4单元)",
+    "pageStart": 27,
+    "words": [
+      {
+        "no": 181,
+        "hanzi": "编造",
+        "pinyin": "bianzaovcreate",
+        "pos": "",
+        "meaning": "out of imagination;fabricate",
+        "collocations": "编造故事；编造理由"
+      },
+      {
+        "no": 182,
+        "hanzi": "鞭策",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "biancevspuron",
+        "collocations": "不断鞭策自己努力学习。"
+      },
+      {
+        "no": 183,
+        "hanzi": "鞭炮",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bianpao",
+        "collocations": ""
+      },
+      {
+        "no": 184,
+        "hanzi": "贬值",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bianzhi",
+        "collocations": ""
+      },
+      {
+        "no": 185,
+        "hanzi": "变革",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "biangévtransform",
+        "collocations": "社会变革；历史变革"
+      },
+      {
+        "no": 186,
+        "hanzi": "变幻莫测",
+        "pinyin": "bianhuan-moceso",
+        "pos": "",
+        "meaning": "changeable as to be unpredictable",
+        "collocations": "天气变幻莫测；变"
+      },
+      {
+        "no": 187,
+        "hanzi": "变迁",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "Từ vựng trọng tâm HSK 7–9",
+        "collocations": "王bianqianvchange时代变迁；社会思想变迁"
+      },
+      {
+        "no": 188,
+        "hanzi": "变异",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bianyivmutate",
+        "collocations": "植物变异；病毒变异"
+      },
+      {
+        "no": 189,
+        "hanzi": "变质",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bian//zh）deteriorate",
+        "collocations": "变质的食物；不能吃变了质的蛋糕"
+      },
+      {
+        "no": 190,
+        "hanzi": "便道",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "biandao",
+        "collocations": ""
+      },
+      {
+        "no": 192,
+        "hanzi": "便捷",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "Từ vựng trọng tâm HSK 7–9",
+        "collocations": "便利店"
+      },
+      {
+        "no": 194,
+        "hanzi": "遍布",
+        "pinyin": "bianbuvspread",
+        "pos": "",
+        "meaning": "all over",
+        "collocations": "遍布全国；遍布全身"
+      },
+      {
+        "no": 195,
+        "hanzi": "辨别",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bianbié",
+        "collocations": ""
+      },
+      {
+        "no": 196,
+        "hanzi": "辨认",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bianrenvidentify",
+        "collocations": "辨认凶手；辨认不清"
+      },
+      {
+        "no": 197,
+        "hanzi": "辩",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bianvargue",
+        "collocations": "真理越辩越明。"
+      },
+      {
+        "no": 198,
+        "hanzi": "辩护",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bianhuv.defend",
+        "collocations": "为....辩护；辩护律师"
+      },
+      {
+        "no": 199,
+        "hanzi": "辩解",
+        "pinyin": "bianjievmake",
+        "pos": "",
+        "meaning": "an explanation,try to defend oneself",
+        "collocations": "不要为你的错误行为辩"
+      },
+      {
+        "no": 200,
+        "hanzi": "辫子",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bianzin.braid",
+        "collocations": "扎辨子；两条长长的辨子"
+      },
+      {
+        "no": 201,
+        "hanzi": "标",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "biaovmark",
+        "collocations": "标价；标出生词"
+      },
+      {
+        "no": 202,
+        "hanzi": "标榜",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "biaobängvadvocate,advertise;boast,praise excessively",
+        "collocations": "标榜自由；自我标榜"
+      },
+      {
+        "no": 203,
+        "hanzi": "标本",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "biaobenn.specimen",
+        "collocations": "制作标本；植物标本"
+      },
+      {
+        "no": 204,
+        "hanzi": "标签",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "biaoqiann.label",
+        "collocations": "贴标签；价格标签"
+      },
+      {
+        "no": 205,
+        "hanzi": "标示",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "biaoshiv.mark,indicate",
+        "collocations": "标示距离；用.....标示"
+      },
+      {
+        "no": 206,
+        "hanzi": "标语",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "biaoyun.slogan",
+        "collocations": "一条标语；写标语"
+      },
+      {
+        "no": 207,
+        "hanzi": "标致",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "biao·zhiadj.(usuallyofwomen)beautiful",
+        "collocations": "长得很标致；漂亮标致"
+      },
+      {
+        "no": 208,
+        "hanzi": "升",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "biaoshengv（of price,amount,etc.)skyrocket",
+        "collocations": "价格升；股价一路飙升"
+      },
+      {
+        "no": 209,
+        "hanzi": "表白",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bidobaivprofess",
+        "collocations": "表白爱意；向...表白"
+      },
+      {
+        "no": 210,
+        "hanzi": "表决",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bidojuévvote",
+        "collocations": "表决通过；举手表决"
+      },
+      {
+        "no": 211,
+        "hanzi": "表述",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bidoshuvformulate",
+        "collocations": "表述看法；表述得很清楚"
+      },
+      {
+        "no": 212,
+        "hanzi": "表率",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bidoshuain.example",
+        "collocations": "做表率；起表率作用"
+      },
+      {
+        "no": 213,
+        "hanzi": "处理",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "Từ vựng trọng tâm HSK 7–9",
+        "collocations": "表彰"
+      },
+      {
+        "no": 215,
+        "hanzi": "憋",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "bievholdback",
+        "collocations": "憋住不说；憋着一口气"
+      },
+      {
+        "no": 216,
+        "hanzi": "别具匠心",
+        "pinyin": "biéju-jiangxinshow",
+        "pos": "",
+        "meaning": "distinctive ingenuity",
+        "collocations": "别具匠心的安排；别具匠心的"
+      },
+      {
+        "no": 217,
+        "hanzi": "别看",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "biékanconj.in spite of",
+        "collocations": "别看他年纪小，但他很懂事。"
+      },
+      {
+        "no": 218,
+        "hanzi": "别墅",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "biéshun.villa",
+        "collocations": "一座大别墅；度假别墅"
+      },
+      {
+        "no": 219,
+        "hanzi": "别说",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "biéshuoconj.let alone; used at the beginning of a sentence to acknowledge the",
+        "collocations": ""
+      },
+      {
+        "no": 220,
+        "hanzi": "别提了",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "biétiledon'tmentionit",
+        "collocations": "别提了，比赛又输了！"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "hsk79-tap1-u4-wb-1",
+        "type": "wordbank",
+        "prompt": "随着时代的 ______ 方向，比如看太阳或者观察树木。",
+        "options": {
+          "A": "贬值",
+          "B": "变迁",
+          "C": "辨别",
+          "D": "标示",
+          "E": "表白",
+          "F": "并购"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u4-wb-2",
+        "type": "wordbank",
+        "prompt": "在森林里，可以用很多方法 ______。",
+        "options": {
+          "A": "贬值",
+          "B": "变迁",
+          "C": "辨别",
+          "D": "标示",
+          "E": "表白",
+          "F": "并购"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u4-wb-3",
+        "type": "wordbank",
+        "prompt": "他用红线 ______ 出旅游的路线。",
+        "options": {
+          "A": "贬值",
+          "B": "变迁",
+          "C": "辨别",
+          "D": "标示",
+          "E": "表白",
+          "F": "并购"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u4-wb-4",
+        "type": "wordbank",
+        "prompt": "那个男孩儿拿着鲜花在宿舍楼下向他喜欢的女孩儿 ______ 了不少。",
+        "options": {
+          "A": "贬值",
+          "B": "变迁",
+          "C": "辨别",
+          "D": "标示",
+          "E": "表白",
+          "F": "并购"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u4-wb-5",
+        "type": "wordbank",
+        "prompt": "他买的股票 ______。",
+        "options": {
+          "A": "贬值",
+          "B": "变迁",
+          "C": "辨别",
+          "D": "标示",
+          "E": "表白",
+          "F": "并购"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u4-wb-6",
+        "type": "wordbank",
+        "prompt": "他在客人面前表现得 ______ ，早上出门时明明还是晴天，不一会儿就下起雨来了。",
+        "options": {
+          "A": "变幻莫测",
+          "B": "别具匠心",
+          "C": "彬彬有礼",
+          "D": "波澜不惊",
+          "E": "闹别扭",
+          "F": "秉承"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u4-wb-7",
+        "type": "wordbank",
+        "prompt": "最近的天气 ______。",
+        "options": {
+          "A": "变幻莫测",
+          "B": "别具匠心",
+          "C": "彬彬有礼",
+          "D": "波澜不惊",
+          "E": "闹别扭",
+          "F": "秉承"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u4-wb-8",
+        "type": "wordbank",
+        "prompt": "导演在电影的最后 ______ 地安排了一个人物。",
+        "options": {
+          "A": "变幻莫测",
+          "B": "别具匠心",
+          "C": "彬彬有礼",
+          "D": "波澜不惊",
+          "E": "闹别扭",
+          "F": "秉承"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u4-wb-9",
+        "type": "wordbank",
+        "prompt": "我们将 ______ 一贯的宗旨和态度，继续为广大客户提供优质服务。",
+        "options": {
+          "A": "变幻莫测",
+          "B": "别具匠心",
+          "C": "彬彬有礼",
+          "D": "波澜不惊",
+          "E": "闹别扭",
+          "F": "秉承"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u4-wb-10",
+        "type": "wordbank",
+        "prompt": "听到这个消息，他看起来 ______ ，其实心情十分复杂。",
+        "options": {
+          "A": "变幻莫测",
+          "B": "别具匠心",
+          "C": "彬彬有礼",
+          "D": "波澜不惊",
+          "E": "闹别扭",
+          "F": "秉承"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u4-mcq-11",
+        "type": "mcq",
+        "prompt": "警察让她从多张照片里 ______  出那个偷她手机的人。",
+        "options": {
+          "A": "辨",
+          "B": "辨认",
+          "C": "辩护",
+          "D": "辩解"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u4-mcq-12",
+        "type": "mcq",
+        "prompt": "既然做错了，就承认错误，再怎么 ______  也是没用的。",
+        "options": {
+          "A": "辩",
+          "B": "辩解",
+          "C": "辩论",
+          "D": "辨别"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u4-mcq-13",
+        "type": "mcq",
+        "prompt": "这些动植物 ______  具有很高的科学研究价值。",
+        "options": {
+          "A": "标本",
+          "B": "标签",
+          "C": "标语",
+          "D": "标示"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u4-mcq-14",
+        "type": "mcq",
+        "prompt": "每年底，学校都会 ______  优秀的教师。",
+        "options": {
+          "A": "表率",
+          "B": "表决",
+          "C": "表彰",
+          "D": "表态"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u4-mcq-15",
+        "type": "mcq",
+        "prompt": "大家开会时举手 ______  通过了这个方案。",
+        "options": {
+          "A": "表决",
+          "B": "决定",
+          "C": "解决",
+          "D": "表示"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u4-mcq-16",
+        "type": "mcq",
+        "prompt": "经理从别的部门 ______  了几个人来帮我们完成项目。",
+        "options": {
+          "A": "辩",
+          "B": "标",
+          "C": "憋",
+          "D": "拨"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u4-pos-17",
+        "type": "position",
+        "prompt": "那个年轻人A不理解B父母的心情，C只是D更想追求自己的生活。",
+        "targetWord": "并非",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u4-pos-18",
+        "type": "position",
+        "prompt": "她A家装修B很别致，都是C她自己D设计的。",
+        "targetWord": "得",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u4-pos-19",
+        "type": "position",
+        "prompt": "A这道题的答案B你C不知道，就是D老师也不一定知道。",
+        "targetWord": "别说",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        }
+      },
+      {
+        "id": "hsk79-tap1-u4-pos-20",
+        "type": "position",
+        "prompt": "我一直拨A通B他的电话C，不是关机就是D占线。",
+        "targetWord": "不",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        }
+      }
+    ]
+  },
+  {
+    "id": "unit-hsk79-tap2-u48",
+    "bookId": "hsk79-tap2",
+    "unitNumber": 48,
+    "title": "Tập 2 (下) · Unit 48 (第48单元)",
+    "pageStart": 10,
+    "words": [
+      {
+        "no": 2821,
+        "hanzi": "美观",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "meiguanadj.beautiful,artistic",
+        "collocations": "造型美观；包装美观；美观大方"
+      },
+      {
+        "no": 2822,
+        "hanzi": "美化",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "meihuavbeautify",
+        "collocations": "美化环境；美化工程；全面美化"
+      },
+      {
+        "no": 2823,
+        "hanzi": "美景",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "meijingn.beautiful scenery",
+        "collocations": "欣赏美景；自然美景；草原的美景"
+      },
+      {
+        "no": 2824,
+        "hanzi": "美满",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "Từ vựng trọng tâm HSK 7–9",
+        "collocations": "青meimanadj.happy美满的结局；家庭美满；日子过得美满幸福"
+      },
+      {
+        "no": 2825,
+        "hanzi": "美妙",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "Từ vựng trọng tâm HSK 7–9",
+        "collocations": "少meimidoadj.wonderful美妙的音乐；美妙的舞姿"
+      },
+      {
+        "no": 2826,
+        "hanzi": "美人",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "meirénn.beauty",
+        "collocations": "大美人；睡美人"
+      },
+      {
+        "no": 2827,
+        "hanzi": "美味",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "meiwein.delicacy",
+        "collocations": "特色美味；品尝美味（佳肴）"
+      },
+      {
+        "no": 2828,
+        "hanzi": "美中不足",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "méizhong-buzuaflyintheointment",
+        "collocations": "美中不足之处；有点儿美中不足"
+      },
+      {
+        "no": 2829,
+        "hanzi": "美滋滋",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "meiziziadj.very pleased with oneself",
+        "collocations": "心里美滋滋的；感到美滋滋的；"
+      },
+      {
+        "no": 2830,
+        "hanzi": "魅力",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "meilin.charm",
+        "collocations": "富有魅力；个人魅力"
+      },
+      {
+        "no": 2831,
+        "hanzi": "闷",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "menadj.stuffy,suffocating",
+        "collocations": "闷热；窗和门都关着，房间里很闷"
+      },
+      {
+        "no": 2832,
+        "hanzi": "门当户对",
+        "pinyin": "mendang-huduia",
+        "pos": "",
+        "meaning": "marriage between families of equal social rank",
+        "collocations": ""
+      },
+      {
+        "no": 2833,
+        "hanzi": "门槛",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "Từ vựng trọng tâm HSK 7–9",
+        "collocations": "监menkann.threshold跨过门槛；这家公司门槛高，入职难度很大"
+      },
+      {
+        "no": 2834,
+        "hanzi": "门铃",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "menlingn.doorbell",
+        "collocations": "按门铃；门铃响了"
+      },
+      {
+        "no": 2835,
+        "hanzi": "门路",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "menlun.social connections;way(to do sth.）",
+        "collocations": "走门路；找到解决资金问题的"
+      },
+      {
+        "no": 2836,
+        "hanzi": "阔",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "menadj.bored",
+        "collocations": "心里闷得慌"
+      },
+      {
+        "no": 2837,
+        "hanzi": "萌发",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "méngfavgerminate;emerge",
+        "collocations": "萌发新叶；萌发了爱情；理想在心中萌发"
+      },
+      {
+        "no": 2838,
+        "hanzi": "萌芽",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "méngyavsprout",
+        "collocations": "小草萌芽了"
+      },
+      {
+        "no": 2839,
+        "hanzi": "盟友",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "méngyoun.ally",
+        "collocations": "强大的盟友；重要的盟友"
+      },
+      {
+        "no": 2840,
+        "hanzi": "朦胧",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "ménglongadjhazy;obscure",
+        "collocations": "月色朦胧；朦胧的夜晚；朦胧的轮廓"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "hsk79-tap2-u48-wb-1",
+        "type": "wordbank",
+        "prompt": "每逢节假日，各大商场纷纷降低价格 ______ ，采取促销措施吸引客流。",
+        "options": {
+          "A": "美观",
+          "B": "美味",
+          "C": "门槛",
+          "D": "闷",
+          "E": "猛然",
+          "F": "梦幻"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u48-wb-2",
+        "type": "wordbank",
+        "prompt": "桂林的景色如 ______ 一般美丽。",
+        "options": {
+          "A": "美观",
+          "B": "美味",
+          "C": "门槛",
+          "D": "闷",
+          "E": "猛然",
+          "F": "梦幻"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u48-wb-3",
+        "type": "wordbank",
+        "prompt": "这里的家居用品造型 ______ ，功能多样，价低质优。",
+        "options": {
+          "A": "美观",
+          "B": "美味",
+          "C": "门槛",
+          "D": "闷",
+          "E": "猛然",
+          "F": "梦幻"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u48-wb-4",
+        "type": "wordbank",
+        "prompt": "俗语说“无鱼不成席”，鱼是中国老百姓日常聚会餐食中不可缺少的 ______。",
+        "options": {
+          "A": "美观",
+          "B": "美味",
+          "C": "门槛",
+          "D": "闷",
+          "E": "猛然",
+          "F": "梦幻"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u48-wb-5",
+        "type": "wordbank",
+        "prompt": "你记住，有什么不顺心的事都可以找朋友聊一聊，别 ______ 在心里。",
+        "options": {
+          "A": "美观",
+          "B": "美味",
+          "C": "门槛",
+          "D": "闷",
+          "E": "猛然",
+          "F": "梦幻"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u48-wb-6",
+        "type": "wordbank",
+        "prompt": "从孩子们 ______ 的眼神中，他知道自己的课讲砸了。",
+        "options": {
+          "A": "秘方",
+          "B": "密封",
+          "C": "免疫",
+          "D": "苗条",
+          "E": "面目全非",
+          "F": "迷惑不解"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u48-wb-7",
+        "type": "wordbank",
+        "prompt": "要提高暖气的使用效率，首先要保证房间门窗的 ______ 性好。",
+        "options": {
+          "A": "秘方",
+          "B": "密封",
+          "C": "免疫",
+          "D": "苗条",
+          "E": "面目全非",
+          "F": "迷惑不解"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u48-wb-8",
+        "type": "wordbank",
+        "prompt": "我总结了几个缓解考前焦虑的 ______ ，你可以试一试。",
+        "options": {
+          "A": "秘方",
+          "B": "密封",
+          "C": "免疫",
+          "D": "苗条",
+          "E": "面目全非",
+          "F": "迷惑不解"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u48-wb-9",
+        "type": "wordbank",
+        "prompt": "多吃蔬莱和水果可以提高人体的 ______ 能力。",
+        "options": {
+          "A": "秘方",
+          "B": "密封",
+          "C": "免疫",
+          "D": "苗条",
+          "E": "面目全非",
+          "F": "迷惑不解"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u48-wb-10",
+        "type": "wordbank",
+        "prompt": "这篇报道被他改得 ______ ，让人哭笑不得。",
+        "options": {
+          "A": "秘方",
+          "B": "密封",
+          "C": "免疫",
+          "D": "苗条",
+          "E": "面目全非",
+          "F": "迷惑不解"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u48-mcq-11",
+        "type": "mcq",
+        "prompt": "他们凭着自己的辛勤劳动建立了一个 ______  的家庭。",
+        "options": {
+          "D": "美化",
+          "A": "美观",
+          "B": "美妙",
+          "C": "美满"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u48-mcq-12",
+        "type": "mcq",
+        "prompt": "只有多想办法，广开 ______ ",
+        "options": {
+          "C": "道路",
+          "D": "渠道",
+          "A": "门槛",
+          "B": "门路"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u48-mcq-13",
+        "type": "mcq",
+        "prompt": "这一决定引起了一些动物保护组织的 ______  抗议。",
+        "options": {
+          "A": "猛烈",
+          "B": "猛然",
+          "C": "激动",
+          "D": "强烈"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u48-mcq-14",
+        "type": "mcq",
+        "prompt": "在众人面前说话的时候，你是否会 ______  、心跳加速？",
+        "options": {
+          "A": "面红耳赤",
+          "B": "面面俱到",
+          "C": "面目全非",
+          "D": "密不可分"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u48-mcq-15",
+        "type": "mcq",
+        "prompt": "有的孩子喜欢 ______  地提问题，这让家长感到头痛。",
+        "options": {
+          "A": "美中不足",
+          "B": "门当户对",
+          "C": "迷惑不解",
+          "D": "没完没了"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u48-mcq-16",
+        "type": "mcq",
+        "prompt": "主持人话音刚落，他就兴奋地 ______  站了起来，拼命鼓掌。",
+        "options": {
+          "A": "赫然",
+          "B": "公然",
+          "C": "猛然",
+          "D": "哗然"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u48-mcq-17",
+        "type": "mcq",
+        "prompt": "生活中 ______  会有各种各样的小问题，如果事事都要搞清楚、弄明白，那就 可能会把小麻烦变成大麻烦。",
+        "options": {
+          "A": "必不可少",
+          "B": "免不了",
+          "C": "免得",
+          "D": "避免"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u48-pos-18",
+        "type": "position",
+        "prompt": "他既A没有受过良好的教育，也B没有专业技能，只能C靠那点儿少得可怜的",
+        "targetWord": "",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u48-pos-19",
+        "type": "position",
+        "prompt": "各种各样的病毒、细菌与我们A共存在一个B地球上，谁都C生病、D吃药。",
+        "targetWord": "",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u48-pos-20",
+        "type": "position",
+        "prompt": "这个地区A港口B，与世界上一百多个国家和地区有C航运D往来。",
+        "targetWord": "密集",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u48-pos-21",
+        "type": "position",
+        "prompt": "现在A已有这样B一些C，应引起各部门、各地区的注意D。",
+        "targetWord": "苗头",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        }
+      }
+    ]
+  },
+  {
+    "id": "unit-hsk79-tap2-u49",
+    "bookId": "hsk79-tap2",
+    "unitNumber": 49,
+    "title": "Tập 2 (下) · Unit 49 (第49单元)",
+    "pageStart": 16,
+    "words": [
+      {
+        "no": 2881,
+        "hanzi": "瞄准",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "mibo//zhunaim",
+        "collocations": "举枪瞄准；瞄准目标；瞄准市场"
+      },
+      {
+        "no": 2882,
+        "hanzi": "渺小",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "miboxiäoadj.tiny",
+        "collocations": "力量渺小；渺小的人物"
+      },
+      {
+        "no": 2883,
+        "hanzi": "庙",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "miaon.temple",
+        "collocations": "一座庙；寺庙"
+      },
+      {
+        "no": 2884,
+        "hanzi": "庙会",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "Từ vựng trọng tâm HSK 7–9",
+        "collocations": "会midohuin.templefair逛庙会；举办庙会"
+      },
+      {
+        "no": 2885,
+        "hanzi": "灭绝",
+        "pinyin": "miejuévlose",
+        "pos": "",
+        "meaning": "completely;exterminate,become extinct",
+        "collocations": "灭绝人性；恐龙灭绝"
+      },
+      {
+        "no": 2886,
+        "hanzi": "灭亡",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "miewangvperish",
+        "collocations": "加速灭亡；自取灭亡；走向灭亡"
+      },
+      {
+        "no": 2887,
+        "hanzi": "民办",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "minbanadjprivately-run",
+        "collocations": "民办学校；民办企业"
+      },
+      {
+        "no": 2888,
+        "hanzi": "民俗",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "minsun.folkcustom",
+        "collocations": "民俗文化；尊重民俗"
+      },
+      {
+        "no": 2889,
+        "hanzi": "民用",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "minyongadj.civil",
+        "collocations": "民用机场；民用无人机"
+      },
+      {
+        "no": 2890,
+        "hanzi": "民众",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "minzhongn.the masses",
+        "collocations": "民众的利益；广大民众；脱离民众"
+      },
+      {
+        "no": 2891,
+        "hanzi": "敏捷",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "minjiéadj.quick,agile",
+        "collocations": "动作敏捷；敏捷的思维；敏捷地扑了上去"
+      },
+      {
+        "no": 2892,
+        "hanzi": "敏锐",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "minruiadjkeen,sharp",
+        "collocations": "敏锐的见解；敏锐的观察力；敏锐地发现了问题的"
+      },
+      {
+        "no": 2893,
+        "hanzi": "名副其实",
+        "pinyin": "mingfuqishibe",
+        "pos": "",
+        "meaning": "worthy ofthe name",
+        "collocations": "名副其实的音乐家"
+      },
+      {
+        "no": 2894,
+        "hanzi": "名贵",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "mingguiadj.precious,valuable",
+        "collocations": "名贵的手表；极其名贵"
+      },
+      {
+        "no": 2895,
+        "hanzi": "名利",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "minglin.fame and wealth",
+        "collocations": "追求名利；名利双收"
+      },
+      {
+        "no": 2896,
+        "hanzi": "名气",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "mingqin.fame",
+        "collocations": "有点儿名气；名气很大"
+      },
+      {
+        "no": 2897,
+        "hanzi": "名声",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "mingshengn.reputation",
+        "collocations": "好名声；维护名声"
+      },
+      {
+        "no": 2898,
+        "hanzi": "名言",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "mingyann.well-known saying",
+        "collocations": "人生名言；励志名言"
+      },
+      {
+        "no": 2899,
+        "hanzi": "名著",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "mingzhun.masterpiece",
+        "collocations": "文学名著；世界名著"
+      },
+      {
+        "no": 2900,
+        "hanzi": "明朗",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "minglangadj.bright and clear;unequivocal",
+        "collocations": "明朗的天空；情况明朗；态度"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "hsk79-tap2-u49-wb-1",
+        "type": "wordbank",
+        "prompt": "老王今天特别高兴，走在路上，觉得阳光 ______ ，空气清新。",
+        "options": {
+          "A": "灭绝",
+          "B": "民办",
+          "C": "民用",
+          "D": "敏锐",
+          "E": "名气",
+          "F": "明媚"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u49-wb-2",
+        "type": "wordbank",
+        "prompt": "恐龙为什么会 ______ ？这是一个至今仍未解开的谜。",
+        "options": {
+          "A": "灭绝",
+          "B": "民办",
+          "C": "民用",
+          "D": "敏锐",
+          "E": "名气",
+          "F": "明媚"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u49-wb-3",
+        "type": "wordbank",
+        "prompt": "专家认为， ______ 企业生存、发展的首要问题是自身发展方向问题。",
+        "options": {
+          "A": "灭绝",
+          "B": "民办",
+          "C": "民用",
+          "D": "敏锐",
+          "E": "名气",
+          "F": "明媚"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u49-wb-4",
+        "type": "wordbank",
+        "prompt": "随着 ______ 航空业的发展，市场竞争越来越激烈。",
+        "options": {
+          "A": "灭绝",
+          "B": "民办",
+          "C": "民用",
+          "D": "敏锐",
+          "E": "名气",
+          "F": "明媚"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u49-wb-5",
+        "type": "wordbank",
+        "prompt": "他们的产品虽算不上世界名牌，但质量不错，在国内很有 ______。",
+        "options": {
+          "A": "灭绝",
+          "B": "民办",
+          "C": "民用",
+          "D": "敏锐",
+          "E": "名气",
+          "F": "明媚"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u49-wb-6",
+        "type": "wordbank",
+        "prompt": "生活中的逆境与 ______ 可以让我们迅速成长。",
+        "options": {
+          "A": "命名",
+          "B": "模拟",
+          "C": "磨难",
+          "D": "魔术",
+          "E": "陌生",
+          "F": "谋生"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u49-wb-7",
+        "type": "wordbank",
+        "prompt": "用智能手机导航，可以让你在 ______ 的地方不迷路，顺利到达目的地。",
+        "options": {
+          "A": "命名",
+          "B": "模拟",
+          "C": "磨难",
+          "D": "魔术",
+          "E": "陌生",
+          "F": "谋生"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u49-wb-8",
+        "type": "wordbank",
+        "prompt": "为了 ______ ，他做过很多工作，吃了不少苦。",
+        "options": {
+          "A": "命名",
+          "B": "模拟",
+          "C": "磨难",
+          "D": "魔术",
+          "E": "陌生",
+          "F": "谋生"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u49-wb-9",
+        "type": "wordbank",
+        "prompt": "商品的 ______ 是个大学问，要研究消费者的喜好和禁忌，切勿犯忌。",
+        "options": {
+          "A": "命名",
+          "B": "模拟",
+          "C": "磨难",
+          "D": "魔术",
+          "E": "陌生",
+          "F": "谋生"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u49-wb-10",
+        "type": "wordbank",
+        "prompt": "一个濒临破产的小企业，在短短几年内总资产像变 ______ 似的翻了好几番。",
+        "options": {
+          "A": "命名",
+          "B": "模拟",
+          "C": "磨难",
+          "D": "魔术",
+          "E": "陌生",
+          "F": "谋生"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u49-mcq-11",
+        "type": "mcq",
+        "prompt": "远古时期的地质变化导致了一大批生物 ______ ",
+        "options": {
+          "A": "灭绝",
+          "B": "伤亡",
+          "C": "消灭",
+          "D": "毁灭"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u49-mcq-12",
+        "type": "mcq",
+        "prompt": "叶老师是一位视野宽广、思维 ______  的学者。",
+        "options": {
+          "A": "敏锐",
+          "B": "敏捷",
+          "C": "敏感",
+          "D": "灵敏"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u49-mcq-13",
+        "type": "mcq",
+        "prompt": "据悉，她以个人 ______  发表的论文在国内外获得了很高的评价。",
+        "options": {
+          "A": "名誉",
+          "B": "名声",
+          "D": "名义",
+          "C": "名气"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u49-mcq-14",
+        "type": "mcq",
+        "prompt": "根据目前的种种迹象来看，事态快 ______  了。",
+        "options": {
+          "A": "明朗",
+          "B": "明媚",
+          "C": "明亮",
+          "D": "晴朗"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u49-mcq-15",
+        "type": "mcq",
+        "prompt": "在场的人都没有见过这么混乱的场面，个个吓得 ______ ",
+        "options": {
+          "A": "灵敏",
+          "B": "敏锐",
+          "C": "敏捷",
+          "D": "尖锐"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u49-mcq-16",
+        "type": "mcq",
+        "prompt": "正式面试前，你可以找同学做考官，进行 ______  面试。",
+        "options": {
+          "A": "模拟",
+          "B": "模仿",
+          "C": "随机",
+          "D": "实习"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u49-pos-17",
+        "type": "position",
+        "prompt": "A院子里B安安静静的，不见一个人，C大家都D出击了？",
+        "targetWord": "莫非",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u49-pos-18",
+        "type": "position",
+        "prompt": "有的人认为水果中最好的A苹果，因为苹果B含有C各种维生素，是所有水果",
+        "targetWord": "",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u49-pos-19",
+        "type": "position",
+        "prompt": "他抱着一种A与我无关的态度，B对周围C发生的所有事情都D视之。",
+        "targetWord": "漠然",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u49-pos-20",
+        "type": "position",
+        "prompt": "这些年来A他一直B，他自称是因为C没有遇到合适的机会，其实是D能力",
+        "targetWord": "",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        }
+      }
+    ]
+  },
+  {
+    "id": "unit-hsk79-tap2-u50",
+    "bookId": "hsk79-tap2",
+    "unitNumber": 50,
+    "title": "Tập 2 (下) · Unit 50 (第50单元)",
+    "pageStart": 21,
+    "words": [
+      {
+        "no": 2941,
+        "hanzi": "目中无人",
+        "pinyin": "muzhong-wurénbe",
+        "pos": "",
+        "meaning": "supercilious",
+        "collocations": "简直目中无人；变得目中无人；目中"
+      },
+      {
+        "no": 2942,
+        "hanzi": "沐浴露",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "muyulun.shower gel",
+        "collocations": "一瓶沐浴露；使用沐浴露"
+      },
+      {
+        "no": 2943,
+        "hanzi": "牧场",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "muchängn.pasture",
+        "collocations": "天然牧场；家庭牧场"
+      },
+      {
+        "no": 2944,
+        "hanzi": "牧民",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "muminn.herdsman",
+        "collocations": "牧场的牧民；周围的牧民"
+      },
+      {
+        "no": 2945,
+        "hanzi": "募捐",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "Từ vựng trọng tâm HSK 7–9",
+        "collocations": "卑mubein.tombstone一座墓碑；名人的墓碑"
+      },
+      {
+        "no": 2946,
+        "hanzi": "墓碑",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "2947",
+        "collocations": "墓地mudin.cemetery一片墓地；公共墓地"
+      },
+      {
+        "no": 2947,
+        "hanzi": "墓地",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "mudin.cemetery",
+        "collocations": "一片墓地；公共墓地"
+      },
+      {
+        "no": 2948,
+        "hanzi": "幕",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "mun.curtain",
+        "collocations": "幕布；开墓；闭幕"
+      },
+      {
+        "no": 2949,
+        "hanzi": "幕后",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "muhoun.behindthescenes",
+        "collocations": "幕后人物；幕后工作；幕后交易"
+      },
+      {
+        "no": 2950,
+        "hanzi": "穆斯林",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "musilinn.Muslim",
+        "collocations": "穆斯林家庭"
+      },
+      {
+        "no": 2951,
+        "hanzi": "拿手",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nashouadj.adept",
+        "collocations": "拿手的莱；拿手的歌；拿手好戏"
+      },
+      {
+        "no": 2952,
+        "hanzi": "哪知道",
+        "pinyin": "na",
+        "pos": "",
+        "meaning": "zhidaowho wouldhave known",
+        "collocations": "都下班了，哪知道他会来。大家都"
+      },
+      {
+        "no": 2953,
+        "hanzi": "呐喊",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nahanvshout",
+        "collocations": "一声呐喊；大声呐喊；发出呐喊"
+      },
+      {
+        "no": 2954,
+        "hanzi": "纳闷儿",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "na//menrfeelpuzzled,wonder",
+        "collocations": "感到纳闷儿；一直很纳闷儿"
+      },
+      {
+        "no": 2955,
+        "hanzi": "纳入",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "naruvbringinto",
+        "collocations": "纳入计划；纳入课程体系"
+      },
+      {
+        "no": 2956,
+        "hanzi": "纳税",
+        "pinyin": "na//shuipay",
+        "pos": "",
+        "meaning": "taxes",
+        "collocations": "纳税金额；依法纳税"
+      },
+      {
+        "no": 2957,
+        "hanzi": "纳税人",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nashuirenn.taxpayer",
+        "collocations": "纳税人的合法权益"
+      },
+      {
+        "no": 2958,
+        "hanzi": "乃",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "naiadvbe(indeed）",
+        "collocations": "失败乃成功之母。"
+      },
+      {
+        "no": 2959,
+        "hanzi": "乃至",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "noizhiconj.andeven",
+        "collocations": "这项事业对中华民族乃至全人类都具有深远的意义。"
+      },
+      {
+        "no": 2960,
+        "hanzi": "耐",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "naivendure",
+        "collocations": "耐穿；耐旱；吃苦耐劳"
+      },
+      {
+        "no": 2961,
+        "hanzi": "耐人寻味",
+        "pinyin": "nairenxunweiprovide",
+        "pos": "",
+        "meaning": "much fod for thought,be thought-provoking",
+        "collocations": "耐人"
+      },
+      {
+        "no": 2962,
+        "hanzi": "耐性",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "naixingn.patience",
+        "collocations": "有耐性；没耐性；失去耐性"
+      },
+      {
+        "no": 2963,
+        "hanzi": "南瓜",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nan·guan.pumpkin",
+        "collocations": "南瓜灯；种南瓜"
+      },
+      {
+        "no": 2964,
+        "hanzi": "难处",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nanchun.difficulty",
+        "collocations": "有难处；父母的难处"
+      },
+      {
+        "no": 2965,
+        "hanzi": "难得一见",
+        "pinyin": "nandé",
+        "pos": "",
+        "meaning": "yi jianrare to see",
+        "collocations": "难得一见的景象；难得一见的精品"
+      },
+      {
+        "no": 2966,
+        "hanzi": "难点",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nandiann.difficult point",
+        "collocations": "教学难点；工作中的难点"
+      },
+      {
+        "no": 2967,
+        "hanzi": "难怪",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nanguaiadv.no wonder",
+        "collocations": "难怪这么冷，原来下雪了。"
+      },
+      {
+        "no": 2968,
+        "hanzi": "难关",
+        "pinyin": "nanguan",
+        "pos": "n.",
+        "meaning": "difficulty,barrier",
+        "collocations": "一道难关；渡过难关"
+      },
+      {
+        "no": 2969,
+        "hanzi": "难堪",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nankanvcannotundertake,cannot bear",
+        "collocations": "难堪大任；痛苦难堪"
+      },
+      {
+        "no": 2970,
+        "hanzi": "难说",
+        "pinyin": "nonshuovhard",
+        "pos": "",
+        "meaning": "to say",
+        "collocations": "目前还很难说结局会是什么样。"
+      },
+      {
+        "no": 2971,
+        "hanzi": "难为情",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nanweiqingadj.ashamed,embarrassed",
+        "collocations": "感到难为情；有点儿难为情；难"
+      },
+      {
+        "no": 2973,
+        "hanzi": "难以置信",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nanyi-zhixinunbelievable",
+        "collocations": "简直难以置信；令人难以置信的结果"
+      },
+      {
+        "no": 2974,
+        "hanzi": "挠",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "náovscratch",
+        "collocations": "挠头；挠耳朵"
+      },
+      {
+        "no": 2975,
+        "hanzi": "恼羞成怒",
+        "pinyin": "naoxiu-chengnubecome",
+        "pos": "",
+        "meaning": "angry out of shame",
+        "collocations": "被人当众说破了阴谋，他"
+      },
+      {
+        "no": 2976,
+        "hanzi": "脑海",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "naohain.mind",
+        "collocations": "印入脑海；在他的脑海中"
+      },
+      {
+        "no": 2977,
+        "hanzi": "脑筋",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "naojinn.brains,mind",
+        "collocations": "开动脑筋；脑筋简单"
+      },
+      {
+        "no": 2978,
+        "hanzi": "闹事",
+        "pinyin": "nao//shimake",
+        "pos": "",
+        "meaning": "trouble",
+        "collocations": "爱闹事；在大街上闹事；闹事的人"
+      },
+      {
+        "no": 2979,
+        "hanzi": "闹着玩儿",
+        "pinyin": "ndozhewanr",
+        "pos": "",
+        "meaning": "joke;treat a serious matter lightly",
+        "collocations": "跟你闹着玩儿；这可不是"
+      },
+      {
+        "no": 2980,
+        "hanzi": "内存",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "neicunn.internal storage,memory",
+        "collocations": "手机内存；占用内存；足够的电脑内存"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "hsk79-tap2-u50-wb-1",
+        "type": "wordbank",
+        "prompt": "遇到困难时，尤其需要 ______ ，不能着急。",
+        "options": {
+          "A": "纳入",
+          "B": "耐性",
+          "C": "难处",
+          "D": "难点",
+          "E": "脑筋",
+          "F": "闹事"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u50-wb-2",
+        "type": "wordbank",
+        "prompt": "在工作中总会碰到一些 ______ ，有自己解决不了的，可以向领导求助。",
+        "options": {
+          "A": "纳入",
+          "B": "耐性",
+          "C": "难处",
+          "D": "难点",
+          "E": "脑筋",
+          "F": "闹事"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u50-wb-3",
+        "type": "wordbank",
+        "prompt": "过去这个地方穷，治安不好，小偷小摸、打架 ______ 的事情不断。",
+        "options": {
+          "A": "纳入",
+          "B": "耐性",
+          "C": "难处",
+          "D": "难点",
+          "E": "脑筋",
+          "F": "闹事"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u50-wb-4",
+        "type": "wordbank",
+        "prompt": "截至2021年底，有180多个国家和地区开展中文教育，76个国家将中文 ______ 国民教育体系。",
+        "options": {
+          "A": "纳入",
+          "B": "耐性",
+          "C": "难处",
+          "D": "难点",
+          "E": "脑筋",
+          "F": "闹事"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u50-wb-5",
+        "type": "wordbank",
+        "prompt": "一直以来，子女抚养问题都是离婚纠纷中的 ______ 之一。",
+        "options": {
+          "A": "纳入",
+          "B": "耐性",
+          "C": "难处",
+          "D": "难点",
+          "E": "脑筋",
+          "F": "闹事"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u50-wb-6",
+        "type": "wordbank",
+        "prompt": "扩大 ______ 有助于经济发展。",
+        "options": {
+          "A": "内向",
+          "B": "耐",
+          "C": "内需",
+          "D": "嫩",
+          "E": "拟定",
+          "F": "难关"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u50-wb-7",
+        "type": "wordbank",
+        "prompt": "她性格 ______ ，不爱讲话，但在谈起她养的猫时，就仿佛换了一个人。",
+        "options": {
+          "A": "内向",
+          "B": "耐",
+          "C": "内需",
+          "D": "嫩",
+          "E": "拟定",
+          "F": "难关"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u50-wb-8",
+        "type": "wordbank",
+        "prompt": "她一直都乐观坚强，吃苦 ______ 劳。",
+        "options": {
+          "A": "内向",
+          "B": "耐",
+          "C": "内需",
+          "D": "嫩",
+          "E": "拟定",
+          "F": "难关"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u50-wb-9",
+        "type": "wordbank",
+        "prompt": "北京烤鸭皮脆肉 ______ ，肥而不腻，深受人们喜爱。",
+        "options": {
+          "A": "内向",
+          "B": "耐",
+          "C": "内需",
+          "D": "嫩",
+          "E": "拟定",
+          "F": "难关"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u50-wb-10",
+        "type": "wordbank",
+        "prompt": "请你相信，只有靠自己，才能渡过一个义一个人生的 ______。",
+        "options": {
+          "A": "内向",
+          "B": "耐",
+          "C": "内需",
+          "D": "嫩",
+          "E": "拟定",
+          "F": "难关"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u50-mcq-11",
+        "type": "mcq",
+        "prompt": "短短几年内他就拥有了数不清的财富。这些财富从何而来，至今无人知 ______  晓",
+        "options": {
+          "A": "闭幕",
+          "B": "开幕",
+          "C": "内幕",
+          "D": "幕后"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u50-mcq-12",
+        "type": "mcq",
+        "prompt": "王经理鼓励大家开动脑筋，献计献策，共渡 ______ ",
+        "options": {
+          "A": "难处",
+          "B": "难点",
+          "C": "难度",
+          "D": "难关"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u50-mcq-13",
+        "type": "mcq",
+        "prompt": "她一动不动地站在那儿，好像专门给他 ______  似的。",
+        "options": {
+          "A": "难说",
+          "B": "难听",
+          "C": "难堪",
+          "D": "难看"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u50-mcq-14",
+        "type": "mcq",
+        "prompt": "我真想不出谁有 ______  把你吓成这样。",
+        "options": {
+          "A": "能量",
+          "B": "能力",
+          "C": "能耐",
+          "D": "力量"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u50-mcq-15",
+        "type": "mcq",
+        "prompt": "这话听上去简单，可仔细一品，却又觉得 ______ ",
+        "options": {
+          "A": "目中无人",
+          "B": "耐人寻味",
+          "C": "难以想象",
+          "D": "恼羞成怒"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u50-mcq-16",
+        "type": "mcq",
+        "prompt": "这里的工作已经结束了，我们 ______  于明天上午离开这儿。",
+        "options": {
+          "A": "要",
+          "B": "会",
+          "C": "拟",
+          "D": "快"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u50-mcq-17",
+        "type": "mcq",
+        "prompt": "我希望大家开动 ______  想办法，看看能否提供一些新的思路和方案。",
+        "options": {
+          "A": "脑袋",
+          "B": "脑筋",
+          "C": "大脑",
+          "D": "头脑"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u50-pos-18",
+        "type": "position",
+        "prompt": "我A以为B这是一个秘密，C大家都已经知道D了。",
+        "targetWord": "哪知道",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u50-pos-19",
+        "type": "position",
+        "prompt": "A产品的价格对B企业、消费者C中间商来说都是D最为敏感的问题。",
+        "targetWord": "乃至",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u50-pos-20",
+        "type": "position",
+        "prompt": "A他对B别人总是冷言冷语，C大家都D不爱和他来往。",
+        "targetWord": "难怪",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u50-pos-21",
+        "type": "position",
+        "prompt": "爱情A是文学作品的永恒题材，但B不是唯一题材，此C常识D。",
+        "targetWord": "乃",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        }
+      }
+    ]
+  },
+  {
+    "id": "unit-hsk79-tap2-u51",
+    "bookId": "hsk79-tap2",
+    "unitNumber": 51,
+    "title": "Tập 2 (下) · Unit 51 (第51单元)",
+    "pageStart": 27,
+    "words": [
+      {
+        "no": 3001,
+        "hanzi": "年限",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nianxiann.fixed numberofyears",
+        "collocations": "使用年限；工作年限；服务年限"
+      },
+      {
+        "no": 3002,
+        "hanzi": "年薪",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nianxinn.annual salary",
+        "collocations": "平均年薪；年薪百万"
+      },
+      {
+        "no": 3003,
+        "hanzi": "年夜饭",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nianyefann.familyreunion dinner",
+        "collocations": "一顿年夜饭；做年夜饭；吃年夜饭"
+      },
+      {
+        "no": 3004,
+        "hanzi": "年终",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nianzhongn.year-end",
+        "collocations": "年终总结；年终奖金"
+      },
+      {
+        "no": 3006,
+        "hanzi": "念念不忘",
+        "pinyin": "niannian-buwangnever",
+        "pos": "",
+        "meaning": "forget,always remember",
+        "collocations": "对他念念不忘；一直念"
+      },
+      {
+        "no": 3007,
+        "hanzi": "念书",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nian//shuread;attend school",
+        "collocations": "给孩子们念书；念书给他听；去国外念书"
+      },
+      {
+        "no": 3008,
+        "hanzi": "念头",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "niantoun.idea",
+        "collocations": "结婚的念头；可怕的念头；闪过一个念头"
+      },
+      {
+        "no": 3009,
+        "hanzi": "娘",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "niángn.mother",
+        "collocations": "爹娘；亲娘"
+      },
+      {
+        "no": 3010,
+        "hanzi": "酿造",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "niangzaovmake(wine,vinegar,etc.),brew(beer,etc.）",
+        "collocations": "酿造葡萄酒；酿造"
+      },
+      {
+        "no": 3011,
+        "hanzi": "鸟巢",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "niaocháon.bird'snest",
+        "collocations": "一个鸟巢；树上的鸟巢"
+      },
+      {
+        "no": 3012,
+        "hanzi": "尿",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nidovurinate",
+        "collocations": "尿尿；尿血"
+      },
+      {
+        "no": 3013,
+        "hanzi": "捏",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nievpinch;mould,knead with the fingers;hold;be together",
+        "collocations": "捏鼻子；捏泥人；"
+      },
+      {
+        "no": 3014,
+        "hanzi": "拧",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "ningvtwist,wring;vigorously pinch",
+        "collocations": "拧成绳子；拧干衣服；拧大腿；拧他的脸"
+      },
+      {
+        "no": 3015,
+        "hanzi": "凝固",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "ningguvcoagulate,curdle;berigid",
+        "collocations": "血液凝固；逐渐凝固；思想凝固"
+      },
+      {
+        "no": 3016,
+        "hanzi": "凝聚",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "ningjuvgather,accumulate",
+        "collocations": "凝聚人心；凝聚力量；凝聚在心中"
+      },
+      {
+        "no": 3018,
+        "hanzi": "宁可",
+        "pinyin": "ningkeadvwould",
+        "pos": "",
+        "meaning": "rather",
+        "collocations": "宁可步行；宁可被误会；宁可不睡觉；宁可错过"
+      },
+      {
+        "no": 3019,
+        "hanzi": "宁愿",
+        "pinyin": "ningyuanadvwould",
+        "pos": "",
+        "meaning": "rather,prefer",
+        "collocations": "宁愿步行，也不坐他的车。"
+      },
+      {
+        "no": 3020,
+        "hanzi": "扭曲",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "niquvcontort;distort",
+        "collocations": "严重扭曲；扭曲历史"
+      },
+      {
+        "no": 3021,
+        "hanzi": "扭头",
+        "pinyin": "niu//touturn",
+        "pos": "",
+        "meaning": "one'shead away;turn round",
+        "collocations": "扭头看；扭头就走"
+      },
+      {
+        "no": 3022,
+        "hanzi": "扭转",
+        "pinyin": "niuzhuonvturn",
+        "pos": "",
+        "meaning": "round;reverse",
+        "collocations": "扭转身体；迅速扭转局面；扭转失败的"
+      },
+      {
+        "no": 3023,
+        "hanzi": "纽带",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "niudain.link,bond",
+        "collocations": "城乡之间的纽带；友谊的纽带；家庭纽带"
+      },
+      {
+        "no": 3024,
+        "hanzi": "纽扣",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "niukoun.button",
+        "collocations": "一颗纽扣；衬衣上的纽扣；系纽扣"
+      },
+      {
+        "no": 3025,
+        "hanzi": "农场",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nongchängn.farm",
+        "collocations": "当地的农场；小农场；经营农场"
+      },
+      {
+        "no": 3026,
+        "hanzi": "农历",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nonglin.lunarcalendar",
+        "collocations": "农历中国新年；农历生日"
+      },
+      {
+        "no": 3027,
+        "hanzi": "农民工",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nongmingongn.migrant worker",
+        "collocations": "一个农民工；农民工的利益；尊重农"
+      },
+      {
+        "no": 3028,
+        "hanzi": "农作物",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nongzuowun.crops",
+        "collocations": "经济农作物；农作物产量；农作物种植"
+      },
+      {
+        "no": 3029,
+        "hanzi": "浓厚",
+        "pinyin": "nonghou",
+        "pos": "adj.",
+        "meaning": "thick (smoke,clouds,etc.);heavy (color,consciousness,",
+        "collocations": ""
+      },
+      {
+        "no": 3030,
+        "hanzi": "浓缩",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nongsuovconcentrate,condense",
+        "collocations": "浓缩液；高度浓缩；浓缩了大量信息"
+      },
+      {
+        "no": 3031,
+        "hanzi": "浓郁",
+        "pinyin": "nongyu",
+        "pos": "adj.",
+        "meaning": "strong; heavy (color, emotion,atmosphere); great (interest）",
+        "collocations": "浓郁"
+      },
+      {
+        "no": 3032,
+        "hanzi": "浓重",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nongzhongadj.thick,strong",
+        "collocations": "色彩浓重；浓重的口音"
+      },
+      {
+        "no": 3033,
+        "hanzi": "弄虚作假",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nongxu-zuojiadefraud,practice fraud",
+        "collocations": "在比赛中弄虚作假；弄虚作假的"
+      },
+      {
+        "no": 3034,
+        "hanzi": "奴隶",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nulin.slave",
+        "collocations": "奴隶制度；解放奴隶"
+      },
+      {
+        "no": 3035,
+        "hanzi": "女婿",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nuxun.son-in-law",
+        "collocations": "女儿和女婿；未来女婿"
+      },
+      {
+        "no": 3036,
+        "hanzi": "暖烘烘",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nuanhonghongadj.warm",
+        "collocations": "屋里暖烘烘的；暖烘烘的被窝；感到暖烘"
+      },
+      {
+        "no": 3037,
+        "hanzi": "虐待",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nuedaiv.maltreat,abuse",
+        "collocations": "遭受虐待；虐待动物"
+      },
+      {
+        "no": 3038,
+        "hanzi": "挪",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nuovmove",
+        "collocations": "挪地方；挪椅子；往前挪"
+      },
+      {
+        "no": 3039,
+        "hanzi": "诺言",
+        "pinyin": "",
+        "pos": "",
+        "meaning": "nuoyann.promise",
+        "collocations": "履行诺言；遵守诺言"
+      },
+      {
+        "no": 3040,
+        "hanzi": "哦",
+        "pinyin": "。",
+        "pos": "int.",
+        "meaning": "used to indicate understanding/realization",
+        "collocations": "哦，我懂了。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "hsk79-tap2-u51-wb-1",
+        "type": "wordbank",
+        "prompt": "西装掉了两颗扣子，他去商店看看有无颜色、式样、大小一样的 ______。",
+        "options": {
+          "A": "年夜饭",
+          "B": "黏",
+          "C": "念书",
+          "D": "凝固",
+          "E": "拧",
+          "F": "纽扣"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u51-wb-2",
+        "type": "wordbank",
+        "prompt": "大年三十晚上的 ______ 是一年之中最喜庆的一顿饭。",
+        "options": {
+          "A": "年夜饭",
+          "B": "黏",
+          "C": "念书",
+          "D": "凝固",
+          "E": "拧",
+          "F": "纽扣"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u51-wb-3",
+        "type": "wordbank",
+        "prompt": "他们夫妻俩工资不高，除了生活，还要供两个孩子 ______ ，存不下什么钱。",
+        "options": {
+          "A": "年夜饭",
+          "B": "黏",
+          "C": "念书",
+          "D": "凝固",
+          "E": "拧",
+          "F": "纽扣"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u51-wb-4",
+        "type": "wordbank",
+        "prompt": "一到冬天，屋里的空气仿佛都 ______ 了，让人冷得实在受不了。",
+        "options": {
+          "A": "年夜饭",
+          "B": "黏",
+          "C": "念书",
+          "D": "凝固",
+          "E": "拧",
+          "F": "纽扣"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u51-wb-5",
+        "type": "wordbank",
+        "prompt": "这种鱼的身体表面有一层 ______ 液，不好抓。",
+        "options": {
+          "A": "年夜饭",
+          "B": "黏",
+          "C": "念书",
+          "D": "凝固",
+          "E": "拧",
+          "F": "纽扣"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u51-wb-6",
+        "type": "wordbank",
+        "prompt": "清晨，咖啡 ______ 香甜的气味能给你带来愉快的心情。",
+        "options": {
+          "A": "浓郁",
+          "B": "女婿",
+          "C": "拍板",
+          "D": "排练",
+          "E": "拍卖",
+          "F": "农民工"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u51-wb-7",
+        "type": "wordbank",
+        "prompt": "经过半年左右的 ______ ，大型历史话剧《孔子》按期在东方剧院上演。",
+        "options": {
+          "A": "浓郁",
+          "B": "女婿",
+          "C": "拍板",
+          "D": "排练",
+          "E": "拍卖",
+          "F": "农民工"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u51-wb-8",
+        "type": "wordbank",
+        "prompt": "现如今， ______ 进城是为了追求新生活，希望在城市有自己的家。",
+        "options": {
+          "A": "浓郁",
+          "B": "女婿",
+          "C": "拍板",
+          "D": "排练",
+          "E": "拍卖",
+          "F": "农民工"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u51-wb-9",
+        "type": "wordbank",
+        "prompt": "在此次 ______ 中，王千的这幅画儿以三百万的价格成交。",
+        "options": {
+          "A": "浓郁",
+          "B": "女婿",
+          "C": "拍板",
+          "D": "排练",
+          "E": "拍卖",
+          "F": "农民工"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u51-wb-10",
+        "type": "wordbank",
+        "prompt": "我女儿前年结的婚， ______ 在中心医院工作。",
+        "options": {
+          "A": "浓郁",
+          "B": "女婿",
+          "C": "拍板",
+          "D": "排练",
+          "E": "拍卖",
+          "F": "农民工"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u51-mcq-11",
+        "type": "mcq",
+        "prompt": "他对历史表现出 ______  的兴趣，并乐意在这上面花时间研究。",
+        "options": {
+          "A": "浓厚",
+          "B": "深厚",
+          "C": "浓重",
+          "D": "宽厚"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u51-mcq-12",
+        "type": "mcq",
+        "prompt": "该厂依靠技术升级， ______  了亏损局面。",
+        "options": {
+          "A": "扭曲",
+          "B": "扭转",
+          "C": "旋转",
+          "D": "转动"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u51-mcq-13",
+        "type": "mcq",
+        "prompt": "一部成功的影视作品， ______  着编剧、导演和演员们的心血。",
+        "options": {
+          "A": "凝固",
+          "B": "凝聚",
+          "C": "巩固",
+          "D": "聚会"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u51-mcq-14",
+        "type": "mcq",
+        "prompt": "救援行动仍在继续中，目前还无法 ______  事故原因。",
+        "options": {
+          "A": "判处",
+          "B": "判定",
+          "C": "裁定",
+          "D": "判决"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u51-mcq-15",
+        "type": "mcq",
+        "prompt": "王校长家里陈设极为简朴，若不是亲眼所见，真让人 ______ ",
+        "options": {
+          "D": "难以置信",
+          "A": "念念不忘",
+          "B": "弄虚作假",
+          "C": "难得一见"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u51-mcq-16",
+        "type": "mcq",
+        "prompt": "帮我把这瓶水 ______  开吧，我实在没劲了。",
+        "options": {
+          "A": "抓",
+          "B": "扭",
+          "C": "拧",
+          "D": "捏"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u51-mcq-17",
+        "type": "mcq",
+        "prompt": "事实证明，领导最后 ______  选用的方案是最优的。",
+        "options": {
+          "C": "拍板",
+          "D": "叫好",
+          "A": "拍卖",
+          "B": "叫板"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u51-pos-18",
+        "type": "position",
+        "prompt": "A你B还是别告诉我了，我C什么都不知道D。",
+        "targetWord": "宁愿",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u51-pos-19",
+        "type": "position",
+        "prompt": "要把复杂的A新闻事件B成简短C的几句话，需要具有高度概括D的能力。",
+        "targetWord": "浓缩",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u51-pos-20",
+        "type": "position",
+        "prompt": "本次A调查显示，在不同工作B的人群中，有近一半的人认为自己C的工作压",
+        "targetWord": "",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        }
+      },
+      {
+        "id": "hsk79-tap2-u51-pos-21",
+        "type": "position",
+        "prompt": "他为此反复A思考，经过一段时间的B，终于C在某一天清晨D做出了勇敢",
+        "targetWord": "",
+        "options": {
+          "A": "Vị trí A",
+          "B": "Vị trí B",
+          "C": "Vị trí C",
+          "D": "Vị trí D"
+        }
+      }
+    ]
+  }
+]

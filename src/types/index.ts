@@ -1,4 +1,4 @@
-export type NavTab = 'dashboard' | 'exams' | 'library' | 'flashcards' | 'settings';
+export type NavTab = 'dashboard' | 'vocab' | 'grammar' | 'exams' | 'flashcards' | 'settings';
 
 export type SkillKey = 'listening' | 'reading' | 'writing' | 'translation' | 'speaking';
 
@@ -124,17 +124,85 @@ export interface BookItem {
   quickJumps: { label: string; page: number }[];
 }
 
-export interface GrammarPoint {
+export interface VocabTopicWord {
+  id: string;
+  hanzi: string;
+  pinyin: string;
+  meaningVi: string;
+  polarity?: 'positive' | 'negative';
+}
+
+export interface VocabTopicLesson {
+  id: string;
+  titleZh: string;
+  titleVi: string;
+  words: VocabTopicWord[];
+}
+
+export interface VocabUnitWord {
+  no: number;
+  hanzi: string;
+  pinyin: string;
+  pos: string;
+  meaning: string;
+  collocations: string;
+}
+
+export interface VocabExerciseMCQ {
+  id: string;
+  type: 'wordbank' | 'mcq' | 'position';
+  prompt: string;
+  targetWord?: string; // For position exercises like (摆放)
+  options: Record<string, string>; // A..F or A..D
+  answer?: string;
+  explanation?: string;
+}
+
+export interface VocabBookUnit {
+  id: string;
+  bookId: 'hsk79-tap1' | 'hsk79-tap2';
+  unitNumber: number;
+  title: string;
+  pageStart: number;
+  words: VocabUnitWord[];
+  exercises: VocabExerciseMCQ[];
+}
+
+export interface GrammarExerciseItem {
+  id: string;
+  type: 'cloze' | 'judge';
+  prompt: string;
+  options?: string[];
+  answer: string; // correct option text or 'T'/'F'
+  explanation: string;
+  grammarId: number;
+  grammarTitle: string;
+}
+
+export interface GrammarLessonPoint {
+  id: number;
+  code: string;
+  chapterId: string;
+  chapterTitle: string;
+  category: string;
+  title: string;
+  keyword: string;
+  bookPage: number;
+  meaningZh: string;
+  meaningVi?: string;
+  structures: string[];
+  examples: string[];
+  dialogues: string[];
+  tip?: string;
+  exercises: GrammarExerciseItem[];
+}
+
+export interface GrammarChapterGroup {
   id: string;
   title: string;
-  pinyin: string;
-  category: string;
-  level: 'HSK 7' | 'HSK 8' | 'HSK 9';
-  structure: string;
-  meaningVi: string;
-  nuance: string;
-  examples: { zh: string; pinyin: string; vi: string }[];
-  bookPage?: number;
+  subtitle: string;
+  range: string;
+  pointIds: number[];
 }
 
 export interface FlashcardItem {
@@ -207,4 +275,5 @@ export interface StudyPreferences {
   supabaseAnonKey: string;
   syncCode: string;
   lastSyncedAt?: number;
+  masteredIds?: string[];
 }

@@ -8,6 +8,7 @@ import {
   Languages,
   Mic,
   AlertCircle,
+  BookOpen,
   BookMarked,
   Layers,
   Sparkles,
@@ -19,10 +20,7 @@ import type {
   MistakeRecord,
   NavTab,
   StudyPreferences,
-  BookProgressRecord,
 } from '../types';
-import { BOOKS_CATALOG } from '../data/catalog';
-import { assetUrl } from '../utils/study';
 import { MochiMascot } from './MochiMascot';
 
 interface DashboardViewProps {
@@ -31,10 +29,13 @@ interface DashboardViewProps {
   attempts: ExamAttemptRecord[];
   flashcards: FlashcardItem[];
   mistakes: MistakeRecord[];
-  bookProgress: BookProgressRecord[];
+  vocabTopicsCount: number;
+  vocabWordsTotal: number;
+  vocabUnitsCount: number;
+  grammarPointsTotal: number;
+  masteredIds: string[];
   onNavigate: (tab: NavTab) => void;
   onStartExam: (examId: string) => void;
-  onOpenBook: (bookId: string) => void;
 }
 
 export const DashboardView: React.FC<DashboardViewProps> = ({
@@ -43,17 +44,21 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
   attempts,
   flashcards,
   mistakes,
-  bookProgress,
+  vocabTopicsCount,
+  vocabWordsTotal,
+  vocabUnitsCount,
+  grammarPointsTotal,
+  masteredIds,
   onNavigate,
   onStartExam,
-  onOpenBook,
 }) => {
   const now = Date.now();
   const dueCards = flashcards.filter((c) => c.dueDate <= now);
-  const masteredCards = flashcards.filter((c) => c.repetition >= 2);
   const activeMistakes = mistakes.filter((m) => !m.mastered);
 
-  // Compute 5-skill readiness from actual attempts + study activity
+  const masteredVocab = masteredIds.filter((id) => id.startsWith('topic-') || id.startsWith('unit-')).length;
+  const masteredGrammar = masteredIds.filter((id) => id.startsWith('grammar-')).length;
+
   const submittedAttempts = attempts.filter((a) => a.submitted);
   const listeningAvg =
     submittedAttempts.length > 0
@@ -90,13 +95,9 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
     { key: 'speaking', label: 'Khẩu ngữ', zh: '口试', icon: Mic, pct: hasSpeakingWork ? 60 : 0, note: 'Phiên dịch & Ghi âm MP3' },
   ];
 
-  const latestAttempt = [...attempts].sort((a, b) => b.updatedAt - a.updatedAt)[0];
-  const latestBook = [...bookProgress].sort((a, b) => b.updatedAt - a.updatedAt)[0];
-  const latestBookMeta = BOOKS_CATALOG.find((b) => b.id === latestBook?.bookId) ?? BOOKS_CATALOG[0];
-
   return (
     <div className="space-y-6">
-      {/* Focal Hero: Today's Scholarly Study Desk */}
+      {/* Focal Hero */}
       <section className="sakura-card p-6 sm:p-7 relative overflow-hidden">
         <div
           aria-hidden
@@ -133,40 +134,96 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                 <span>HSK 7–9 高等</span>
               </div>
               <h1 className="text-[24px] sm:text-[28px] font-bold tracking-tight leading-snug text-[var(--ink-primary)]">
-                Chào buổi học mới! Hôm nay chinh phục kỹ năng nào?
+                Chào buổi học mới! Hôm nay luyện bài nào trước?
               </h1>
               <p className="text-[14px] text-[var(--ink-secondary)] leading-relaxed">
-                Bạn có{' '}
-                <strong className="text-[var(--sakura)] tabular-nums">{dueCards.length} thẻ từ vựng</strong>{' '}
-                đến hạn ôn tập SRS,{' '}
-                <strong className="text-[var(--ink-primary)] tabular-nums">{exams.length} bộ đề thi thử</strong>{' '}
-                đầy đủ 98 câu và <strong className="text-[var(--ink-primary)]">3 cuốn giáo trình gốc</strong> sẵn sàng offline.
+                Sẵn sàng <strong className="text-[var(--sakura)] tabular-nums">{vocabTopicsCount} bài Từ vựng ăn điểm</strong>,{' '}
+                <strong className="text-[var(--ink-primary)] tabular-nums">{grammarPointsTotal} bài Ngữ pháp cao cấp</strong> kèm bài tập chấm điểm tức thì và{' '}
+                <strong className="text-[var(--ink-primary)] tabular-nums">{dueCards.length} thẻ SRS</strong>.
               </p>
             </div>
           </div>
 
           <div className="flex flex-wrap gap-2.5 shrink-0">
             <button
-              onClick={() => onStartExam(latestAttempt?.examId ?? 'mock3')}
+              onClick={() => onNavigate('vocab')}
               className="h-11 px-5 rounded-[13px] bg-[var(--sakura)] hover:bg-[var(--sakura-hover)] text-white text-[13.5px] font-semibold inline-flex items-center gap-2 shadow-[var(--shadow-card)] cursor-pointer"
             >
-              <span>{latestAttempt ? 'Tiếp tục làm đề' : 'Thi thử Mock Đề 3'}</span>
+              <span>Học Từ vựng</span>
               <ArrowRight className="w-4 h-4" />
             </button>
             <button
-              onClick={() => onNavigate('flashcards')}
+              onClick={() => onNavigate('grammar')}
               className="h-11 px-4 rounded-[13px] bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] text-[var(--ink-primary)] text-[13.5px] font-semibold inline-flex items-center gap-2 cursor-pointer"
             >
-              <Layers className="w-4 h-4 text-[var(--sakura)]" />
-              <span>Ôn {dueCards.length} thẻ</span>
+              <BookMarked className="w-4 h-4 text-[var(--sakura)]" />
+              <span>Học Ngữ pháp</span>
             </button>
           </div>
         </div>
       </section>
 
-      {/* Two-column Asymmetric Grid: 5-Skill Mastery + Quick Shortcuts */}
+      {/* Interactive Vocabulary & Grammar Core Modules */}
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div className="sakura-card-lift p-5 sm:p-6 flex flex-col justify-between gap-4">
+          <div className="space-y-2">
+            <div className="inline-flex items-center gap-1.5 text-[11.5px] font-bold uppercase tracking-wider text-[var(--sakura)]">
+              <BookOpen className="w-4 h-4" />
+              <span>Từ vựng HSK 7–9 · Bóc tách từng bài</span>
+            </div>
+            <h2 className="text-[18px] font-bold text-[var(--ink-primary)]">
+              {vocabWordsTotal} từ ăn điểm ({vocabTopicsCount} chủ đề) + {vocabUnitsCount} Unit giáo trình
+            </h2>
+            <p className="text-[13px] text-[var(--ink-secondary)] leading-relaxed">
+              Học phát âm, nghĩa tiếng Việt và làm bài tập trắc nghiệm Hán↔Việt, nghe chọn từ, điền từ & chọn vị trí câu chuẩn sách.
+            </p>
+          </div>
+          <div className="space-y-2.5">
+            <div className="flex items-center justify-between text-[12px] text-[var(--ink-muted)] tabular-nums">
+              <span>Đã nhớ</span>
+              <span>{masteredVocab} từ</span>
+            </div>
+            <button
+              onClick={() => onNavigate('vocab')}
+              className="w-full h-10 rounded-[11px] bg-[var(--surface-blush)] hover:bg-[var(--sakura)] hover:text-white text-[var(--sakura)] text-[13px] font-semibold inline-flex items-center justify-center gap-1.5 cursor-pointer"
+            >
+              <span>Vào học & luyện bài Từ vựng</span>
+              <ArrowRight className="w-4 h-4" />
+            </button>
+          </div>
+        </div>
+
+        <div className="sakura-card-lift p-5 sm:p-6 flex flex-col justify-between gap-4">
+          <div className="space-y-2">
+            <div className="inline-flex items-center gap-1.5 text-[11.5px] font-bold uppercase tracking-wider text-[var(--sakura)]">
+              <BookMarked className="w-4 h-4" />
+              <span>Ngữ pháp Cao cấp · 8 Chương · {grammarPointsTotal} Bài</span>
+            </div>
+            <h2 className="text-[18px] font-bold text-[var(--ink-primary)]">
+              Trọn bộ 146 điểm ngữ pháp 《语法学习手册》
+            </h2>
+            <p className="text-[13px] text-[var(--ink-secondary)] leading-relaxed">
+              Bóc tách đầy đủ công thức kết cấu, ví dụ phát âm, lưu ý lỗi sai (小提示) và bài tập điền câu + phán đoán đúng sai theo từng bài & từng chương.
+            </p>
+          </div>
+          <div className="space-y-2.5">
+            <div className="flex items-center justify-between text-[12px] text-[var(--ink-muted)] tabular-nums">
+              <span>Đã thuộc</span>
+              <span>{masteredGrammar} / {grammarPointsTotal} bài</span>
+            </div>
+            <button
+              onClick={() => onNavigate('grammar')}
+              className="w-full h-10 rounded-[11px] bg-[var(--surface-blush)] hover:bg-[var(--sakura)] hover:text-white text-[var(--sakura)] text-[13px] font-semibold inline-flex items-center justify-center gap-1.5 cursor-pointer"
+            >
+              <span>Vào học & làm bài Ngữ pháp</span>
+              <ArrowRight className="w-4 h-4" />
+            </button>
+          </div>
+        </div>
+      </div>
+
+      {/* 5-Skill Matrix + SRS / Mistakes */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
-        {/* 5-Skill HSK 7-9 Mastery Matrix */}
         <section className="lg:col-span-7 sakura-card p-5 sm:p-6 space-y-4">
           <div className="flex items-center justify-between">
             <div>
@@ -174,7 +231,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                 Năng lực 5 kỹ năng HSK 7–9
               </h2>
               <p className="text-[12.5px] text-[var(--ink-muted)] mt-0.5">
-                Cập nhật tự động từ kết quả làm đề thi thử của bạn
+                Cập nhật tự động từ phòng thi thử
               </p>
             </div>
             <span className="text-[12px] font-medium px-2.5 py-1 rounded-full bg-[var(--surface-tinted)] text-[var(--ink-secondary)] tabular-nums">
@@ -182,7 +239,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
             </span>
           </div>
 
-          <div className="space-y-3.5 pt-1">
+          <div className="space-y-3 pt-1">
             {skills.map((sk) => {
               const Icon = sk.icon;
               return (
@@ -211,27 +268,24 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
           </div>
         </section>
 
-        {/* Right Stack: Study Signals & Resume Book */}
-        <div className="lg:col-span-5 flex flex-col gap-5">
-          {/* Compact Metrics Row */}
+        <div className="lg:col-span-5 flex flex-col gap-4">
           <div className="grid grid-cols-2 gap-4">
             <button
               onClick={() => onNavigate('flashcards')}
               className="sakura-card-lift p-4 text-left cursor-pointer"
             >
               <div className="text-[11px] font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
-                Từ vựng đã thuộc
+                Flashcard SRS
               </div>
               <div className="mt-2 flex items-baseline gap-1.5">
                 <span className="text-[28px] font-bold tabular-nums text-[var(--ink-primary)] leading-none">
-                  {masteredCards.length}
+                  {dueCards.length}
                 </span>
-                <span className="text-[13px] text-[var(--ink-muted)] tabular-nums">
-                  / {flashcards.length}
-                </span>
+                <span className="text-[13px] text-[var(--ink-muted)]">cần ôn</span>
               </div>
-              <div className="mt-2 text-[12px] text-[var(--sakura)] font-medium">
-                {dueCards.length > 0 ? `${dueCards.length} thẻ cần ôn hôm nay →` : 'Đã hoàn thành hôm nay ✓'}
+              <div className="mt-2 text-[12px] text-[var(--sakura)] font-medium inline-flex items-center gap-1">
+                <Layers className="w-3.5 h-3.5" />
+                <span>Tổng {flashcards.length} thẻ →</span>
               </div>
             </button>
 
@@ -250,109 +304,35 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
               </div>
               <div className="mt-2 text-[12px] text-[var(--ink-secondary)] flex items-center gap-1">
                 <AlertCircle className="w-3.5 h-3.5 text-[var(--sakura)]" />
-                <span>{activeMistakes.length > 0 ? 'Bấm để ôn lại lỗi sai' : 'Chưa có câu sai nào'}</span>
+                <span>{activeMistakes.length > 0 ? 'Ôn lại câu sai →' : 'Chưa có câu sai'}</span>
               </div>
             </button>
           </div>
 
-          {/* Resume Textbook Card */}
-          <div className="sakura-card p-5 flex-1 flex flex-col justify-between gap-4">
-            <div className="flex items-start gap-3.5">
-              <img
-                src={assetUrl(latestBookMeta.coverUrl)}
-                alt={latestBookMeta.title}
-                className="w-14 h-20 object-cover rounded-[10px] shrink-0 ring-1 ring-black/10"
-              />
-              <div className="min-w-0 flex-1">
-                <div className="inline-flex items-center gap-1 text-[11px] font-semibold text-[var(--sakura)] uppercase tracking-wider">
-                  <BookMarked className="w-3.5 h-3.5" />
-                  <span>Giáo trình đang đọc</span>
-                </div>
-                <div className="font-semibold text-[14.5px] text-[var(--ink-primary)] mt-0.5 truncate">
-                  {latestBookMeta.title}
-                </div>
-                <div className="text-[12px] text-[var(--ink-muted)] font-serif truncate">
-                  {latestBookMeta.chineseTitle}
-                </div>
-                <div className="mt-2 text-[12px] text-[var(--ink-secondary)] tabular-nums">
-                  Trang {latestBook?.currentPage ?? 1} / {latestBookMeta.pages}
-                </div>
+          {/* Quick Mock Test Card */}
+          <div className="sakura-card p-5 flex-1 flex flex-col justify-between gap-3">
+            <div className="space-y-1.5">
+              <div className="flex items-center gap-1.5 text-[11.5px] font-bold uppercase tracking-wider text-[var(--sakura)]">
+                <Sparkles className="w-3.5 h-3.5" />
+                <span>Phòng luyện đề thi thử</span>
               </div>
+              <div className="font-bold text-[15.5px] text-[var(--ink-primary)]">
+                {exams.length} bộ Mock Test đầy đủ 98 câu
+              </div>
+              <p className="text-[12.5px] text-[var(--ink-secondary)]">
+                Mock Đề 3 tích hợp sẵn File nghe MP3, File nói MP3, ảnh biểu đồ & đáp án chuẩn.
+              </p>
             </div>
             <button
-              onClick={() => onOpenBook(latestBookMeta.id)}
+              onClick={() => onStartExam('mock3')}
               className="w-full h-10 rounded-[11px] bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] text-[var(--sakura)] text-[13px] font-semibold inline-flex items-center justify-center gap-1.5 cursor-pointer"
             >
-              <span>Mở sách & Ghi chú song song</span>
+              <span>Vào phòng thi Mock Đề 3</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </button>
           </div>
         </div>
       </div>
-
-      {/* Quick Access to All 3 Real Mock Tests */}
-      <section className="space-y-3">
-        <div className="flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <Sparkles className="w-4 h-4 text-[var(--sakura)]" />
-            <h2 className="text-[16px] font-semibold">Bộ đề thi thử HSK 7–9 có sẵn</h2>
-          </div>
-          <button
-            onClick={() => onNavigate('exams')}
-            className="text-[13px] font-medium text-[var(--sakura)] hover:underline cursor-pointer"
-          >
-            Xem phòng thi →
-          </button>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          {exams.map((exam) => {
-            const att = attempts.find((a) => a.examId === exam.id);
-            const answeredCount = att ? Object.keys(att.answers).filter((k) => !k.endsWith('_done') && att.answers[k]).length : 0;
-            return (
-              <div key={exam.id} className="sakura-card-lift p-5 flex flex-col justify-between gap-4">
-                <div className="space-y-2">
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-[var(--surface-blush)] text-[var(--sakura)]">
-                      {exam.badge}
-                    </span>
-                    {exam.hasListeningAudio && (
-                      <span className="text-[11px] font-medium text-[var(--correct)] flex items-center gap-1">
-                        <Headphones className="w-3.5 h-3.5" /> MP3
-                      </span>
-                    )}
-                  </div>
-                  <h3 className="font-semibold text-[15px] text-[var(--ink-primary)] leading-snug">
-                    {exam.title}
-                  </h3>
-                  <p className="text-[12.5px] text-[var(--ink-secondary)] leading-relaxed">
-                    {exam.subtitle}
-                  </p>
-                </div>
-
-                <div className="space-y-2.5">
-                  <div className="flex items-center justify-between text-[11.5px] text-[var(--ink-muted)] tabular-nums">
-                    <span>Tiến độ trả lời</span>
-                    <span>{answeredCount} / 98 câu</span>
-                  </div>
-                  <div className="h-1.5 rounded-full bg-[var(--surface-tinted)] overflow-hidden">
-                    <div
-                      className="h-full rounded-full bg-[var(--sakura)]"
-                      style={{ width: `${Math.min(100, Math.round((answeredCount / 98) * 100))}%` }}
-                    />
-                  </div>
-                  <button
-                    onClick={() => onStartExam(exam.id)}
-                    className="w-full h-10 rounded-[11px] bg-[var(--surface-tinted)] hover:bg-[var(--sakura)] hover:text-white text-[var(--ink-primary)] text-[13px] font-semibold cursor-pointer"
-                  >
-                    {answeredCount > 0 ? 'Vào làm tiếp' : 'Bắt đầu luyện đề'}
-                  </button>
-                </div>
-              </div>
-            );
-          })}
-        </div>
-      </section>
     </div>
   );
 };

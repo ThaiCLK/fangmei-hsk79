@@ -3,6 +3,7 @@ import {
   LayoutDashboard,
   FileCheck2,
   BookOpen,
+  BookMarked,
   Layers,
   Settings,
   Moon,
@@ -24,11 +25,14 @@ interface AppShellProps {
 
 const NAV_ITEMS: { id: NavTab; label: string; shortLabel: string; chinese: string; icon: React.ComponentType<{ className?: string }> }[] = [
   { id: 'dashboard', label: 'Tổng quan', shortLabel: 'Học tập', chinese: '主页', icon: LayoutDashboard },
+  { id: 'vocab', label: 'Từ vựng HSK 7–9', shortLabel: 'Từ vựng', chinese: '词汇', icon: BookOpen },
+  { id: 'grammar', label: 'Ngữ pháp cao cấp', shortLabel: 'Ngữ pháp', chinese: '语法', icon: BookMarked },
   { id: 'exams', label: 'Phòng thi thử', shortLabel: 'Luyện đề', chinese: '模考', icon: FileCheck2 },
-  { id: 'library', label: 'Giáo trình & Ngữ pháp', shortLabel: 'Thư viện', chinese: '教材', icon: BookOpen },
   { id: 'flashcards', label: 'Flashcard SRS', shortLabel: 'Thẻ từ', chinese: '词卡', icon: Layers },
   { id: 'settings', label: 'Đồng bộ & Cài đặt', shortLabel: 'Cài đặt', chinese: '设置', icon: Settings },
 ];
+
+const MOBILE_BOTTOM_TABS = NAV_ITEMS.filter((i) => i.id !== 'settings');
 
 export const AppShell: React.FC<AppShellProps> = ({
   activeTab,
@@ -196,6 +200,17 @@ export const AppShell: React.FC<AppShellProps> = ({
           >
             {prefs.theme === 'light' ? <Moon className="w-4 h-4" /> : <Sun className="w-4 h-4" />}
           </button>
+          <button
+            onClick={() => onTabChange('settings')}
+            aria-label="Cài đặt & Đồng bộ"
+            className={`w-9 h-9 rounded-[10px] shadow-[var(--shadow-card)] flex items-center justify-center ${
+              activeTab === 'settings'
+                ? 'bg-[var(--sakura)] text-white'
+                : 'bg-[var(--surface)] text-[var(--ink-secondary)]'
+            }`}
+          >
+            <Settings className="w-4 h-4" />
+          </button>
         </div>
       </header>
 
@@ -212,7 +227,7 @@ export const AppShell: React.FC<AppShellProps> = ({
         className="lg:hidden fixed bottom-0 inset-x-0 z-40 safe-bottom bg-[var(--surface)]/95 backdrop-blur-lg border-t border-[var(--border-subtle)]"
       >
         <div className="grid grid-cols-5 max-w-xl mx-auto px-1.5 pt-1.5 pb-1">
-          {NAV_ITEMS.map((item) => {
+          {MOBILE_BOTTOM_TABS.map((item) => {
             const Icon = item.icon;
             const active = activeTab === item.id;
             const badge = item.id === 'flashcards' && dueCardsCount > 0 ? dueCardsCount : 0;

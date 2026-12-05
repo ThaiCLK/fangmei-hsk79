@@ -1,0 +1,2648 @@
+[
+  {
+    "id": "topic-1",
+    "titleZh": "父母等长辈形象",
+    "titleVi": "Hình tượng cha mẹ, người lớn tuổi",
+    "words": [
+      {
+        "id": "topic-1-w1",
+        "hanzi": "热爱土地",
+        "pinyin": "rè ài tǔ dì",
+        "meaningVi": "Yêu thương, gắn bó với đất đai, ruộng đồng",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w2",
+        "hanzi": "勤劳俭朴",
+        "pinyin": "qín láo jiǎn pǔ",
+        "meaningVi": "Cần cù, giản dị và tiết kiệm",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w3",
+        "hanzi": "坚守故乡",
+        "pinyin": "jiān shǒu gù xiāng",
+        "meaningVi": "Kiên trì bám trụ, gắn bó với quê hương",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w4",
+        "hanzi": "坚守土地",
+        "pinyin": "jiān shǒu tǔ dì",
+        "meaningVi": "Kiên trì giữ đất, canh tác gắn liền với mảnh đất quê",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w5",
+        "hanzi": "坚守传统",
+        "pinyin": "jiān shǒu chuán tǒng",
+        "meaningVi": "Gìn giữ, kiên định với truyền thống",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w6",
+        "hanzi": "吃苦耐劳",
+        "pinyin": "chī kǔ nài láo",
+        "meaningVi": "Chịu thương chịu khó, nhẫn nại vượt gian khổ",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w7",
+        "hanzi": "自立自强",
+        "pinyin": "zì lì zì qiáng",
+        "meaningVi": "Tự lực tự cường, độc lập vươn lên",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w8",
+        "hanzi": "执著坚毅",
+        "pinyin": "zhí zhuó jiān yì",
+        "meaningVi": "Kiên trì, bền bỉ và bất khuất",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w9",
+        "hanzi": "顽固倔强",
+        "pinyin": "wán gù jué jiàng",
+        "meaningVi": "Ngoan cố, bướng bỉnh, cứng đầu",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w10",
+        "hanzi": "善良淳朴",
+        "pinyin": "shàn liáng chún pǔ",
+        "meaningVi": "Hiền lành, thuần hậu, mộc mạc",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w11",
+        "hanzi": "朴实真诚",
+        "pinyin": "pǔ shí zhēn chéng",
+        "meaningVi": "Chất phác, thật thà và chân thành",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w12",
+        "hanzi": "关爱子女",
+        "pinyin": "guān ài zǐ nǚ",
+        "meaningVi": "Yêu thương, quan tâm con cái",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w13",
+        "hanzi": "疼爱孩子",
+        "pinyin": "téng ài hái zi",
+        "meaningVi": "Thương yêu, cưng chiều con trẻ",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w14",
+        "hanzi": "教子有方",
+        "pinyin": "jiào zǐ yǒu fāng",
+        "meaningVi": "Dạy dỗ con cái đúng phương pháp, khéo dạy con",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w15",
+        "hanzi": "细致体贴",
+        "pinyin": "xì zhì tǐ tiē",
+        "meaningVi": "Chu đáo, tinh tế, biết chăm sóc để ý",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w16",
+        "hanzi": "热爱生活",
+        "pinyin": "rè ài shēng huó",
+        "meaningVi": "Yêu đời, thiết tha với cuộc sống",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w17",
+        "hanzi": "默默奉献",
+        "pinyin": "mò mò fèng xiàn",
+        "meaningVi": "Lặng lẽ cống hiến, âm thầm hy sinh",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w18",
+        "hanzi": "不苟言笑",
+        "pinyin": "bù gǒu yán xiào",
+        "meaningVi": "Nghiêm nghị, ít cười ít nói, không đùa cợt",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w19",
+        "hanzi": "无微不至",
+        "pinyin": "wú wēi bù zhì",
+        "meaningVi": "Tỉ mỉ, chu đáo đến từng chân tơ kẽ tóc",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w20",
+        "hanzi": "慈祥温暖",
+        "pinyin": "cí xiáng wēn nuǎn",
+        "meaningVi": "Từ ái, hiền từ và ấm áp",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w21",
+        "hanzi": "通情达理",
+        "pinyin": "tōng qíng dá lǐ",
+        "meaningVi": "Hiểu lý lẽ, biết cảm thông, thấu tình đạt lý",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w22",
+        "hanzi": "善解人意",
+        "pinyin": "shàn jiě rén yì",
+        "meaningVi": "Tinh tế, biết thấu hiểu lòng dạ người khác",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w23",
+        "hanzi": "平易近人",
+        "pinyin": "píng yì jìn rén",
+        "meaningVi": "Hòa nhã, dễ gần, bình dị",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w24",
+        "hanzi": "宽厚仁慈",
+        "pinyin": "kuān hòu rén cí",
+        "meaningVi": "Khoan dung, phúc hậu và nhân hậu",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w25",
+        "hanzi": "勤劳朴实",
+        "pinyin": "qín láo pǔ shí",
+        "meaningVi": "Chăm chỉ, cần lao và chất phác",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w26",
+        "hanzi": "封建迷信",
+        "pinyin": "fēng jiàn mí xìn",
+        "meaningVi": "Phong kiến cổ hủ, mê tín dị đoan",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w27",
+        "hanzi": "憨厚谦逊",
+        "pinyin": "hān hòu qiān xùn",
+        "meaningVi": "Thật thà, đôn hậu và khiêm nhường",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w28",
+        "hanzi": "忠厚老实",
+        "pinyin": "zhōng hòu lǎo shí",
+        "meaningVi": "Trung thực, phúc hậu, thật thà",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w29",
+        "hanzi": "穷苦卑微",
+        "pinyin": "qióng kǔ bēi wēi",
+        "meaningVi": "Nghèo khổ, bần hàn, địa vị thấp bé",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w30",
+        "hanzi": "真诚善良",
+        "pinyin": "zhēn chéng shàn liáng",
+        "meaningVi": "Chân thành và lương thiện",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w31",
+        "hanzi": "乐于助人",
+        "pinyin": "lè yú zhù rén",
+        "meaningVi": "Thích giúp đỡ người khác",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w32",
+        "hanzi": "无私奉献",
+        "pinyin": "wú sī fèng xiàn",
+        "meaningVi": "Cống hiến quên mình, không màng tư lợi",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w33",
+        "hanzi": "低调深沉",
+        "pinyin": "dī diào shēn chén",
+        "meaningVi": "Khiêm nhường, kín đáo và thâm trầm",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w34",
+        "hanzi": "关爱他人",
+        "pinyin": "guān ài tā rén",
+        "meaningVi": "Quan tâm, yêu thương mọi người",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w35",
+        "hanzi": "憨厚老实",
+        "pinyin": "hān hòu lǎo shí",
+        "meaningVi": "Ngây ngô hiền lành, thật thà chất phác",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w36",
+        "hanzi": "尽职尽责",
+        "pinyin": "jìn zhí jìn zé",
+        "meaningVi": "Tận tâm tận lực, làm tròn trách nhiệm",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w37",
+        "hanzi": "传统守旧",
+        "pinyin": "chuán tǒng shǒu jiù",
+        "meaningVi": "Truyền thống nhưng bảo thủ, giữ nếp cũ",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w38",
+        "hanzi": "思想保守",
+        "pinyin": "sī xiǎng bǎo shǒu",
+        "meaningVi": "Tư tưởng bảo thủ, ngại đổi mới",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-1-w39",
+        "hanzi": "沉默寡言",
+        "pinyin": "chén mò guǎ yán",
+        "meaningVi": "Trầm mặc, kiệm lời, ít nói",
+        "polarity": "positive"
+      }
+    ]
+  },
+  {
+    "id": "topic-2",
+    "titleZh": "儿女等晚辈形象",
+    "titleVi": "Hình tượng con cái, thế hệ sau",
+    "words": [
+      {
+        "id": "topic-2-w1",
+        "hanzi": "善良孝顺",
+        "pinyin": "shàn liáng xiào shùn",
+        "meaningVi": "Lương thiện và hiếu thảo",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-2-w2",
+        "hanzi": "孝敬长辈",
+        "pinyin": "xiào jìng zhǎng bèi",
+        "meaningVi": "Kính trọng, hiếu thuận với bậc trưởng bối",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-2-w3",
+        "hanzi": "关爱父母",
+        "pinyin": "guān ài fù mǔ",
+        "meaningVi": "Yêu thương, chăm lo cho cha mẹ",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-2-w4",
+        "hanzi": "知恩图报",
+        "pinyin": "zhī ēn tú bào",
+        "meaningVi": "Biết ơn và tìm cách báo đáp",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-2-w5",
+        "hanzi": "体贴细心",
+        "pinyin": "tǐ tiē xì xīn",
+        "meaningVi": "Chu đáo, quan tâm chăm sóc tỉ mỉ",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-2-w6",
+        "hanzi": "懂得感恩",
+        "pinyin": "dǒng de gǎn ēn",
+        "meaningVi": "Biết trân trọng và biết ơn",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-2-w7",
+        "hanzi": "聪慧机敏",
+        "pinyin": "cōng huì jī mǐn",
+        "meaningVi": "Thông minh, lanh lợi, nhanh trí",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-2-w8",
+        "hanzi": "天真烂漫",
+        "pinyin": "tiān zhēn làn màn",
+        "meaningVi": "Ngây thơ trong sáng, hồn nhiên vui tươi",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-2-w9",
+        "hanzi": "活泼可爱",
+        "pinyin": "huó pō kě ài",
+        "meaningVi": "Năng động, hoạt bát và đáng yêu",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-2-w10",
+        "hanzi": "聪明伶俐",
+        "pinyin": "cōng míng líng lì",
+        "meaningVi": "Thông minh, khéo léo, lanh lợi",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-2-w11",
+        "hanzi": "稚嫩淘气",
+        "pinyin": "zhì nèn táo qì",
+        "meaningVi": "Trẻ con ngây ngô, nghịch ngợm",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-2-w12",
+        "hanzi": "知错能改",
+        "pinyin": "zhī cuò néng gǎi",
+        "meaningVi": "Biết nhận ra lỗi lầm và biết sửa đổi",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-2-w13",
+        "hanzi": "勇于担当",
+        "pinyin": "yǒng yú dān dāng",
+        "meaningVi": "Dám chịu trách nhiệm, dám đương đầu gánh vác",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-2-w14",
+        "hanzi": "自私自利",
+        "pinyin": "zì sī zì lì",
+        "meaningVi": "Ích kỷ, chỉ biết tư lợi cá nhân",
+        "polarity": "positive"
+      }
+    ]
+  },
+  {
+    "id": "topic-3",
+    "titleZh": "老师形象",
+    "titleVi": "Hình tượng người thầy",
+    "words": [
+      {
+        "id": "topic-3-w1",
+        "hanzi": "循循善诱",
+        "pinyin": "xún xún shàn yòu",
+        "meaningVi": "Khéo léo chỉ bảo, kiên trì dẫn dắt từng bước",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-3-w2",
+        "hanzi": "苦口婆心",
+        "pinyin": "kǔ kǒu pó xīn",
+        "meaningVi": "Khuyên nhủ hết lời bằng tấm lòng từ ái",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-3-w3",
+        "hanzi": "宽厚仁爱",
+        "pinyin": "kuān hòu rén ài",
+        "meaningVi": "Khoan dung, đôn hậu và nhân từ",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-3-w4",
+        "hanzi": "教导有方",
+        "pinyin": "jiào dǎo yǒu fāng",
+        "meaningVi": "Phương pháp giảng dạy khoa học, dạy dỗ giỏi",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-3-w5",
+        "hanzi": "诲人不倦",
+        "pinyin": "huì rén bù juàn",
+        "meaningVi": "Dạy người không biết mệt mỏi",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-3-w6",
+        "hanzi": "爱生如子",
+        "pinyin": "ài shēng rú zǐ",
+        "meaningVi": "Thương yêu học trò như con ruột",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-3-w7",
+        "hanzi": "德才兼备",
+        "pinyin": "dé cái jiān bèi",
+        "meaningVi": "Vừa có đức vừa có tài",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-3-w8",
+        "hanzi": "言传身教",
+        "pinyin": "yán chuán shēn jiào",
+        "meaningVi": "Dạy bằng lời nói và làm gương bằng hành động",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-3-w9",
+        "hanzi": "谆谆教导",
+        "pinyin": "zhūn zhūn jiào dǎo",
+        "meaningVi": "Ân cần dạy bảo, khuyên dạy tha thiết",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-3-w10",
+        "hanzi": "因材施教",
+        "pinyin": "yīn cái shī jiào",
+        "meaningVi": "Tùy theo năng lực/tố chất từng người mà dạy",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-3-w11",
+        "hanzi": "严厉",
+        "pinyin": "yán lì",
+        "meaningVi": "Nghiêm khắc, nghiêm nghị",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-3-w12",
+        "hanzi": "温和",
+        "pinyin": "wēn hé",
+        "meaningVi": "Ôn hòa, nhã nhặn, dịu dàng",
+        "polarity": "positive"
+      }
+    ]
+  },
+  {
+    "id": "topic-4",
+    "titleZh": "贬低者形象",
+    "titleVi": "Hình tượng nhân vật tiêu cực, bị chê trách",
+    "words": [
+      {
+        "id": "topic-4-w1",
+        "hanzi": "因循守旧",
+        "pinyin": "yīn xún shǒu jiù",
+        "meaningVi": "Bám lấy nếp cũ, rập khuôn, không chịu đổi mới",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-4-w2",
+        "hanzi": "粗鄙粗俗",
+        "pinyin": "cū bǐ cū sú",
+        "meaningVi": "Thô bỉ, thô tục, kệch cỡm",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-4-w3",
+        "hanzi": "搬弄是非",
+        "pinyin": "bān nòng shì fēi",
+        "meaningVi": "Đặt điều sinh sự, đổi trắng thay đen, thọc gậy bánh xe",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-4-w4",
+        "hanzi": "饶舌多事",
+        "pinyin": "ráo shé duō shì",
+        "meaningVi": "Lắm mồm nhiều chuyện, tọc mạch",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-4-w5",
+        "hanzi": "挑拨离间",
+        "pinyin": "tiǎo bō lí jiàn",
+        "meaningVi": "Kích bác chia rẽ, khích tướng phá vỡ tình cảm",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-4-w6",
+        "hanzi": "尖酸刻薄",
+        "pinyin": "jiān suān kè bó",
+        "meaningVi": "Chua ngoa, cay nghiệt, khắt khe cay độc",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-4-w7",
+        "hanzi": "愚昧无知",
+        "pinyin": "yú mèi wú zhī",
+        "meaningVi": "Ngu muội, tăm tối và dốt nát",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-4-w8",
+        "hanzi": "粗野庸俗",
+        "pinyin": "cū yě yōng sú",
+        "meaningVi": "Thô lỗ, cục cằn và tầm thường thấp kém",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-4-w9",
+        "hanzi": "麻木潦倒",
+        "pinyin": "má mù liáo dǎo",
+        "meaningVi": "Vô cảm đờ đẫn, tinh thần sa sút suy sụp",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-4-w10",
+        "hanzi": "自暴自弃",
+        "pinyin": "zì bào zì qì",
+        "meaningVi": "Tự buông xuôi, tự chán ghét bỏ bê bản thân",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-4-w11",
+        "hanzi": "自私自利",
+        "pinyin": "zì sī zì lì",
+        "meaningVi": "Ích kỷ, chỉ lo nghĩ cho riêng mình",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-4-w12",
+        "hanzi": "奸诈圆滑",
+        "pinyin": "jiān zhà yuán huá",
+        "meaningVi": "Gian giảo quỷ quyệt, khôn lỏi gió chiều nào theo chiều ấy",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-4-w13",
+        "hanzi": "好逸恶劳",
+        "pinyin": "hào yì wù láo",
+        "meaningVi": "Thích ăn chơi lười làm việc",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-4-w14",
+        "hanzi": "卑鄙无耻",
+        "pinyin": "bēi bǐ wú chǐ",
+        "meaningVi": "Đê hèn bỉ ổi, không biết liêm sỉ",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-4-w15",
+        "hanzi": "见风使舵",
+        "pinyin": "jiàn fēng shǐ duò",
+        "meaningVi": "Thấy gió chiều nào xoay buồm chiều ấy, kẻ cơ hội",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-4-w16",
+        "hanzi": "两面三刀",
+        "pinyin": "liǎng miàn sān dāo",
+        "meaningVi": "Hai mặt, đâm sau lưng, trước mặt một đằng sau lưng một nẻo",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-4-w17",
+        "hanzi": "恃强凌弱",
+        "pinyin": "shì qiáng líng ruò",
+        "meaningVi": "Ỷ mạnh hiếp yếu",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-4-w18",
+        "hanzi": "前倨后恭",
+        "pinyin": "qián jù hòu gōng",
+        "meaningVi": "Trước thì kiêu ngạo nghênh ngang, sau lại khúm núm quỵ lụy",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-4-w19",
+        "hanzi": "拈轻怕重",
+        "pinyin": "niān qīng pà zhòng",
+        "meaningVi": "Chọn việc nhẹ trốn việc nặng",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-4-w20",
+        "hanzi": "恃才傲物",
+        "pinyin": "shì cái ào wù",
+        "meaningVi": "Cậy mình có tài mà coi khinh người khác",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-4-w21",
+        "hanzi": "目空一切",
+        "pinyin": "mù kōng yí qiè",
+        "meaningVi": "Coi trời bằng vung, mắt không xem ai ra gì",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-4-w22",
+        "hanzi": "好为人师",
+        "pinyin": "hào wéi rén shī",
+        "meaningVi": "Thích làm thầy đời, thích lên mặt dạy đời người khác",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-4-w23",
+        "hanzi": "厚颜无耻",
+        "pinyin": "hòu yán wú chǐ",
+        "meaningVi": "Mặt dày mày dạn, trơ trẽn trơ tráo",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-4-w24",
+        "hanzi": "恬不知耻",
+        "pinyin": "tián bù zhī chǐ",
+        "meaningVi": "Trơ trẽn mà không thấy xấu hổ",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-4-w25",
+        "hanzi": "欺软怕硬",
+        "pinyin": "qī ruǎn pà yìng",
+        "meaningVi": "Bắt nạt kẻ yếu, sợ hãi kẻ mạnh",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-4-w26",
+        "hanzi": "强词夺理",
+        "pinyin": "qiǎng cí duó lǐ",
+        "meaningVi": "Cãi cày cãi cối, ngụy biện vô lý",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-4-w27",
+        "hanzi": "专横跋扈",
+        "pinyin": "zhuān hèng bá hù",
+        "meaningVi": "Chuyên quyền độc đoán, ngang ngược hống hách",
+        "polarity": "negative"
+      }
+    ]
+  },
+  {
+    "id": "topic-5",
+    "titleZh": "名人、伟人形象",
+    "titleVi": "Hình tượng vĩ nhân, danh nhân",
+    "words": [
+      {
+        "id": "topic-5-w1",
+        "hanzi": "豁达大度",
+        "pinyin": "huò dá dà dù",
+        "meaningVi": "Rộng lượng, khoáng đạt, hào sảng",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w2",
+        "hanzi": "胸怀大志",
+        "pinyin": "xiōng huái dà zhì",
+        "meaningVi": "Nuôi hoài bão lớn, mang chí lớn",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w3",
+        "hanzi": "舍身求法",
+        "pinyin": "shě shēn qiú fǎ",
+        "meaningVi": "Xả thân vì chân lý, xả thân cầu đạo pháp",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w4",
+        "hanzi": "舍己为人",
+        "pinyin": "shě jǐ wèi rén",
+        "meaningVi": "Quên mình vì người khác, hy sinh lợi ích bản thân",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w5",
+        "hanzi": "克己奉公",
+        "pinyin": "kè jǐ fèng gōng",
+        "meaningVi": "Tiết chế bản thân, tận tâm vì việc công",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w6",
+        "hanzi": "公正无私",
+        "pinyin": "gōng zhèng wú sī",
+        "meaningVi": "Công bằng chính trực, chí công vô tư",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w7",
+        "hanzi": "忠贞不渝",
+        "pinyin": "zhōng zhēn bù yú",
+        "meaningVi": "Một lòng trung kiên, trước sau không đổi",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w8",
+        "hanzi": "表里如一",
+        "pinyin": "biǎo lǐ rú yī",
+        "meaningVi": "Trong ngoài như một, trước sau nhất quán",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w9",
+        "hanzi": "言行一致",
+        "pinyin": "yán xíng yí zhì",
+        "meaningVi": "Lời nói đi đôi với việc làm",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w10",
+        "hanzi": "谦虚谨慎",
+        "pinyin": "qiān xū jǐn shèn",
+        "meaningVi": "Khiêm tốn và cẩn trọng",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w11",
+        "hanzi": "大义凛然",
+        "pinyin": "dà yì lǐn rán",
+        "meaningVi": "Hiên ngang khí phách, uy phong lẫm liệt vì chính nghĩa",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w12",
+        "hanzi": "废寝忘食",
+        "pinyin": "fèi qǐn wàng shí",
+        "meaningVi": "Quên ăn quên ngủ (vì say mê công việc/học hành)",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w13",
+        "hanzi": "锲而不舍",
+        "pinyin": "qiè ér bù shě",
+        "meaningVi": "Kiên trì không bỏ cuộc, bền bỉ đến cùng",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w14",
+        "hanzi": "鞠躬尽瘁",
+        "pinyin": "jū gōng jìn cuì",
+        "meaningVi": "Tận tụy kiệt cùng sức lực, cúc cung tận tụy",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w15",
+        "hanzi": "一心为公",
+        "pinyin": "yì xīn wèi gōng",
+        "meaningVi": "Một lòng vì việc chung, không vụ lợi cá nhân",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w16",
+        "hanzi": "治学严谨",
+        "pinyin": "zhì xué yán jǐn",
+        "meaningVi": "Nghiên cứu khoa học nghiêm cẩn, học thuật chặt chẽ",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w17",
+        "hanzi": "无私无畏",
+        "pinyin": "wú sī wú wèi",
+        "meaningVi": "Không màng tư lợi nên không sợ hãi gian nan hiểm nguy",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w18",
+        "hanzi": "人格高尚",
+        "pinyin": "rén gé gāo shàng",
+        "meaningVi": "Nhân cách cao thượng, phẩm giá thanh cao",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w19",
+        "hanzi": "义无反顾",
+        "pinyin": "yì wú fǎn gù",
+        "meaningVi": "Vì nghĩa không quay đầu, kiên quyết tiến tới",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w20",
+        "hanzi": "平易近人",
+        "pinyin": "píng yì jìn rén",
+        "meaningVi": "Gần gũi, hòa đồng, thân thiện với quần chúng",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w21",
+        "hanzi": "关爱他人",
+        "pinyin": "guān ài tā rén",
+        "meaningVi": "Yêu thương và sẻ chia cùng người khác",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w22",
+        "hanzi": "乐观爽朗",
+        "pinyin": "lè guān shuǎng lǎng",
+        "meaningVi": "Lạc quan yêu đời, sảng khoái cởi mở",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w23",
+        "hanzi": "率真可亲",
+        "pinyin": "shuài zhēn kě qīn",
+        "meaningVi": "Thẳng thắn chân thật, dễ mến",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w24",
+        "hanzi": "人情练达",
+        "pinyin": "rén qíng liàn dá",
+        "meaningVi": "Thấu hiểu sự đời, thông thạo nhân tình thế thái",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w25",
+        "hanzi": "善解人意",
+        "pinyin": "shàn jiě rén yì",
+        "meaningVi": "Thấu hiểu lòng người khác",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w26",
+        "hanzi": "不畏艰险",
+        "pinyin": "bú wèi jiān xiǎn",
+        "meaningVi": "Không sợ gian nan nguy hiểm",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w27",
+        "hanzi": "不慕名利",
+        "pinyin": "bú mù míng lì",
+        "meaningVi": "Không màng danh lợi, không hám công danh phú quý",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w28",
+        "hanzi": "深明大义",
+        "pinyin": "shēn míng dà yì",
+        "meaningVi": "Hiểu rõ lẽ phải lớn, hiểu sâu sắc đại nghĩa",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w29",
+        "hanzi": "宽以待人",
+        "pinyin": "kuān yǐ dài rén",
+        "meaningVi": "Đối xử rộng lượng khoan dung với người khác",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w30",
+        "hanzi": "严以律己",
+        "pinyin": "yán yǐ lǜ jǐ",
+        "meaningVi": "Kỷ luật nghiêm khắc với chính mình",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w31",
+        "hanzi": "勇于探索",
+        "pinyin": "yǒng yú tàn suǒ",
+        "meaningVi": "Dũng cảm dấn thân tìm tòi khám phá",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w32",
+        "hanzi": "兢兢业业",
+        "pinyin": "jīng jīng yè yè",
+        "meaningVi": "Cẩn trọng, mẫn cán, hết lòng với chức trách",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w33",
+        "hanzi": "不屈不挠",
+        "pinyin": "bù qū bù náo",
+        "meaningVi": "Bất khuất kiên cường, không chịu cúi đầu trước khó khăn",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w34",
+        "hanzi": "临危不惧",
+        "pinyin": "lín wēi bú jù",
+        "meaningVi": "Đối mặt nguy nan không hề hoảng sợ",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-5-w35",
+        "hanzi": "舍生忘死",
+        "pinyin": "shě shēng wàng sǐ",
+        "meaningVi": "Xả thân quên chết, không tiếc tính mạng",
+        "polarity": "positive"
+      }
+    ]
+  },
+  {
+    "id": "topic-6",
+    "titleZh": "性格类·正面",
+    "titleVi": "Tính cách - Mặt tích cực",
+    "words": [
+      {
+        "id": "topic-6-w1",
+        "hanzi": "善解人意",
+        "pinyin": "shàn jiě rén yì",
+        "meaningVi": "Thấu hiểu lòng người khác",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w2",
+        "hanzi": "心细如发",
+        "pinyin": "xīn xì rú fà",
+        "meaningVi": "Chu đáo tỉ mỉ đến từng sợi tóc",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w3",
+        "hanzi": "富有爱心",
+        "pinyin": "fù yǒu ài xīn",
+        "meaningVi": "Giàu lòng nhân ái, đầy tình yêu thương",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w4",
+        "hanzi": "温柔沉静",
+        "pinyin": "wēn róu chén jìng",
+        "meaningVi": "Dịu dàng, đằm thắm và tĩnh lặng",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w5",
+        "hanzi": "心灵手巧",
+        "pinyin": "xīn líng shǒu qiǎo",
+        "meaningVi": "Khéo tay hay làm, thông minh tinh tế",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w6",
+        "hanzi": "富有情趣",
+        "pinyin": "fù yǒu qíng qù",
+        "meaningVi": "Giàu khiếu thẩm mỹ, thi vị, có sở thích tao nhã",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w7",
+        "hanzi": "通情达理",
+        "pinyin": "tōng qíng dá lǐ",
+        "meaningVi": "Hiểu chuyện, thông lý lẽ, thấu tình đạt lý",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w8",
+        "hanzi": "纯真质朴",
+        "pinyin": "chún zhēn zhì pǔ",
+        "meaningVi": "Ngây thơ chân thật, mộc mạc nguyên sơ",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w9",
+        "hanzi": "聪明伶俐",
+        "pinyin": "cōng míng líng lì",
+        "meaningVi": "Thông minh nhanh trí",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w10",
+        "hanzi": "天真可爱",
+        "pinyin": "tiān zhēn kě ài",
+        "meaningVi": "Ngây thơ hồn nhiên đáng yêu",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w11",
+        "hanzi": "顽皮淘气",
+        "pinyin": "wán pí táo qì",
+        "meaningVi": "Nghịch ngợm hiếu động (ở trẻ nhỏ)",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w12",
+        "hanzi": "富有活力",
+        "pinyin": "fù yǒu huó lì",
+        "meaningVi": "Tràn đầy năng lượng sống, sức sống phơi phới",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w13",
+        "hanzi": "朝气蓬勃",
+        "pinyin": "zhāo qì péng bó",
+        "meaningVi": "Khí thế trẻ trung bừng bừng như buổi sớm",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w14",
+        "hanzi": "懂事能干",
+        "pinyin": "dǒng shì néng gàn",
+        "meaningVi": "Hiểu chuyện và tháo vát giỏi giang",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w15",
+        "hanzi": "自尊自爱",
+        "pinyin": "zì zūn zì ài",
+        "meaningVi": "Tự trọng và tự biết yêu quý bảo vệ bản thân",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w16",
+        "hanzi": "沉稳果断",
+        "pinyin": "chén wěn guǒ duàn",
+        "meaningVi": "Trầm tĩnh, chắc chắn và dứt khoát",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w17",
+        "hanzi": "开朗自信",
+        "pinyin": "kāi lǎng zì xìn",
+        "meaningVi": "Cởi mở, yêu đời và tự tin",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w18",
+        "hanzi": "真诚善良",
+        "pinyin": "zhēn chéng shàn liáng",
+        "meaningVi": "Chân thành và lương thiện",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w19",
+        "hanzi": "友好谦恭",
+        "pinyin": "yǒu hǎo qiān gōng",
+        "meaningVi": "Thân thiện, hòa nhã và khiêm nhường cung kính",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w20",
+        "hanzi": "宽容忍让",
+        "pinyin": "kuān róng rěn ràng",
+        "meaningVi": "Bao dung độ lượng, biết nhường nhịn",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w21",
+        "hanzi": "勤劳朴实",
+        "pinyin": "qín láo pǔ shí",
+        "meaningVi": "Cần cù chất phác",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w22",
+        "hanzi": "慈爱宽厚",
+        "pinyin": "cí ài kuān hòu",
+        "meaningVi": "Hiền từ nhân hậu, rộng lượng bao dung",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w23",
+        "hanzi": "和蔼可亲",
+        "pinyin": "hé ǎi kě qīn",
+        "meaningVi": "Hòa nhã dễ gần, nét mặt đôn hậu ấm áp",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w24",
+        "hanzi": "平易近人",
+        "pinyin": "píng yì jìn rén",
+        "meaningVi": "Bình dị, gần gũi, không xa cách",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w25",
+        "hanzi": "彬彬有礼",
+        "pinyin": "bīn bīn yǒu lǐ",
+        "meaningVi": "Nhã nhặn lịch sự, lễ độ đúng mực",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w26",
+        "hanzi": "不拘小节",
+        "pinyin": "bù jū xiǎo jié",
+        "meaningVi": "Phóng khoáng, không câu nệ tiểu tiết vụn vặt",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w27",
+        "hanzi": "睿智大气",
+        "pinyin": "ruì zhì dà qì",
+        "meaningVi": "Sáng suốt sâu sắc, khí chất đĩnh đạc rộng mở",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w28",
+        "hanzi": "聪慧通达",
+        "pinyin": "cōng huì tōng dá",
+        "meaningVi": "Thông minh mẫn tiệp, nhìn nhận mọi sự thông thoáng",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w29",
+        "hanzi": "幽默风趣",
+        "pinyin": "yōu mò fēng qù",
+        "meaningVi": "Hài hước hóm hỉnh, vui tính",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w30",
+        "hanzi": "善于变通",
+        "pinyin": "shàn yú biàn tōng",
+        "meaningVi": "Giỏi tùy cơ ứng biến, linh hoạt",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w31",
+        "hanzi": "隐忍内敛",
+        "pinyin": "yǐn rěn nèi liǎn",
+        "meaningVi": "Biết nhẫn nhịn kiềm chế, nội tâm trầm tĩnh kín đáo",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w32",
+        "hanzi": "个性张扬",
+        "pinyin": "gè xìng zhāng yáng",
+        "meaningVi": "Cá tính mạnh mẽ, bộc lộ rõ phong cách cá nhân",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w33",
+        "hanzi": "心直口快",
+        "pinyin": "xīn zhí kǒu kuài",
+        "meaningVi": "Tính tình thẳng thắn, nghĩ sao nói vậy",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w34",
+        "hanzi": "耿直偏激",
+        "pinyin": "gěng zhí piān jī",
+        "meaningVi": "Ngay thẳng bộc trực nhưng đôi khi hơi cực đoan",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w35",
+        "hanzi": "严厉苛刻",
+        "pinyin": "yán lì kē kè",
+        "meaningVi": "Nghiêm khắc khắt khe",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w36",
+        "hanzi": "严慈相济",
+        "pinyin": "yán cí xiāng jì",
+        "meaningVi": "Vừa nghiêm khắc vừa nhân hậu từ ái hài hòa",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w37",
+        "hanzi": "向往自由",
+        "pinyin": "xiàng wǎng zì yóu",
+        "meaningVi": "Luôn hướng về và khao khát tự do",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w38",
+        "hanzi": "追求平等",
+        "pinyin": "zhuī qiú píng děng",
+        "meaningVi": "Mưu cầu sự bình đẳng công bằng",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w39",
+        "hanzi": "热爱生活",
+        "pinyin": "rè ài shēng huó",
+        "meaningVi": "Yêu quý trân trọng cuộc sống",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w40",
+        "hanzi": "热爱自然",
+        "pinyin": "rè ài zì rán",
+        "meaningVi": "Gắn bó và yêu thiên nhiên hoa cỏ",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w41",
+        "hanzi": "珍爱自己",
+        "pinyin": "zhēn ài zì jǐ",
+        "meaningVi": "Quý trọng và nâng niu bản thân mình",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w42",
+        "hanzi": "乐于挑战",
+        "pinyin": "lè yú tiǎo zhàn",
+        "meaningVi": "Thích đón nhận và vượt qua thử thách",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w43",
+        "hanzi": "永不服输",
+        "pinyin": "yǒng bù fú shū",
+        "meaningVi": "Không bao giờ chịu khuất phục, không chịu thua",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w44",
+        "hanzi": "富有智慧",
+        "pinyin": "fù yǒu zhì huì",
+        "meaningVi": "Giàu trí tuệ, thông tuệ",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w45",
+        "hanzi": "精明强干",
+        "pinyin": "jīng míng qiáng gàn",
+        "meaningVi": "Khôn khéo nhanh nhẹn và tháo vát",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w46",
+        "hanzi": "大智若愚",
+        "pinyin": "dà zhì ruò yú",
+        "meaningVi": "Người có trí tuệ lớn bề ngoài trông bình thường vụng về",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w47",
+        "hanzi": "足智多谋",
+        "pinyin": "zú zhì duō móu",
+        "meaningVi": "Mưu trí phong phú, nhiều mưu kế",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w48",
+        "hanzi": "沉着冷静",
+        "pinyin": "chén zhuó lěng jìng",
+        "meaningVi": "Trầm tĩnh, điềm tĩnh trước mọi biến cố",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w49",
+        "hanzi": "从容镇定",
+        "pinyin": "cóng róng zhèn dìng",
+        "meaningVi": "Bình thản vững vàng, không hề bối rối",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w50",
+        "hanzi": "机敏勇敢",
+        "pinyin": "jī mǐn yǒng gǎn",
+        "meaningVi": "Nhanh trí ứng biến và dũng cảm",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w51",
+        "hanzi": "目光敏锐",
+        "pinyin": "mù guāng mǐn ruì",
+        "meaningVi": "Ánh nhìn sắc sảo, nhìn thấu sự việc",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w52",
+        "hanzi": "狂放不羁",
+        "pinyin": "kuáng fàng bù jī",
+        "meaningVi": "Phóng túng ngang tàng, không chịu trói buộc",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w53",
+        "hanzi": "特立独行",
+        "pinyin": "tè lì dú xíng",
+        "meaningVi": "Độc lập, đi lối riêng, không a dua theo số đông",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w54",
+        "hanzi": "体贴",
+        "pinyin": "tǐ tiē",
+        "meaningVi": "Chu đáo, biết sẻ chia quan tâm",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w55",
+        "hanzi": "倔强",
+        "pinyin": "jué jiàng",
+        "meaningVi": "Kiên cường, bướng bỉnh không chịu cúi đầu",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w56",
+        "hanzi": "节俭",
+        "pinyin": "jié jiǎn",
+        "meaningVi": "Tiết kiệm, tằn tiện đúng mực",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w57",
+        "hanzi": "有主见",
+        "pinyin": "yǒu zhǔ jiàn",
+        "meaningVi": "Có chính kiến riêng vững vàng",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-6-w58",
+        "hanzi": "有骨气",
+        "pinyin": "yǒu gǔ qì",
+        "meaningVi": "Có khí phách, không cúi luồn làm mất phẩm giá",
+        "polarity": "positive"
+      }
+    ]
+  },
+  {
+    "id": "topic-7",
+    "titleZh": "性格类·反面",
+    "titleVi": "Tính cách - Mặt tiêu cực",
+    "words": [
+      {
+        "id": "topic-7-w1",
+        "hanzi": "胆小怯懦",
+        "pinyin": "dǎn xiǎo qiè nuò",
+        "meaningVi": "Nhát gan yếu hèn, rụt rè",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w2",
+        "hanzi": "逆来顺受",
+        "pinyin": "nì lái shùn shòu",
+        "meaningVi": "Nhẫn nhục chịu đựng cam chịu hoàn cảnh nghịch cảnh",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w3",
+        "hanzi": "妥协退让",
+        "pinyin": "tuǒ xié tuì ràng",
+        "meaningVi": "Thỏa hiệp nhượng bộ, lùi bước",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w4",
+        "hanzi": "敏感自闭",
+        "pinyin": "mǐn gǎn zì bì",
+        "meaningVi": "Nhạy cảm tiêu cực, sống thu mình khép kín",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w5",
+        "hanzi": "固步自封",
+        "pinyin": "gù bù zì fēng",
+        "meaningVi": "Giậm chân tại chỗ, tự thỏa mãn không chịu mở rộng học hỏi",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w6",
+        "hanzi": "妄自菲薄",
+        "pinyin": "wàng zì fěi bó",
+        "meaningVi": "Tự ti mù quáng, tự coi nhẹ đánh giá thấp năng lực mình",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w7",
+        "hanzi": "冷漠自私",
+        "pinyin": "lěng mò zì sī",
+        "meaningVi": "Lạnh lùng vô cảm và ích kỷ",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w8",
+        "hanzi": "粗鲁莽撞",
+        "pinyin": "cū lǔ mǎng zhuàng",
+        "meaningVi": "Thô lỗ cộc cằn, hành động hấp tấp lỗ mãng",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w9",
+        "hanzi": "粗俗不雅",
+        "pinyin": "cū sú bù yǎ",
+        "meaningVi": "Thô tục thiếu tao nhã, kém văn hóa",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w10",
+        "hanzi": "饶舌多事",
+        "pinyin": "ráo shé duō shì",
+        "meaningVi": "Nhiều chuyện, hay xía vào chuyện bao đồng",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w11",
+        "hanzi": "骄横火爆",
+        "pinyin": "jiāo hèng huǒ bào",
+        "meaningVi": "Kiêu ngạo ngang ngược, tính nết nóng như lửa",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w12",
+        "hanzi": "横行霸道",
+        "pinyin": "héng xíng bà dào",
+        "meaningVi": "Ngang ngược lộng hành, ức hiếp người khác",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w13",
+        "hanzi": "狂妄自大",
+        "pinyin": "kuáng wàng zì dà",
+        "meaningVi": "Kiêu ngạo ngông cuồng, tự cao tự đại",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w14",
+        "hanzi": "目中无人",
+        "pinyin": "mù zhōng wú rén",
+        "meaningVi": "Coi trời bằng vung, không coi ai ra gì",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w15",
+        "hanzi": "孤傲自负",
+        "pinyin": "gū ào zì fù",
+        "meaningVi": "Cô độc kiêu kỳ, tự phụ kiêu căng",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w16",
+        "hanzi": "刚愎自用",
+        "pinyin": "gāng bì zì yòng",
+        "meaningVi": "Độc đoán bảo thủ, cố chấp chỉ khăng khăng theo ý mình",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w17",
+        "hanzi": "奸诈多疑",
+        "pinyin": "jiān zhà duō yí",
+        "meaningVi": "Gian trá xảo quyệt và đa nghi",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w18",
+        "hanzi": "老气横秋",
+        "pinyin": "lǎo qì héng qiū",
+        "meaningVi": "Thiếu sức sống non trẻ, điệu bộ già dặn cổ hủ như ông cụ",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w19",
+        "hanzi": "颐指气使",
+        "pinyin": "yí zhǐ qì shǐ",
+        "meaningVi": "Lên mặt sai bảo hách dịch, hất hàm sai khiến",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w20",
+        "hanzi": "消极悲观",
+        "pinyin": "xiāo jí bēi guān",
+        "meaningVi": "Tiêu cực bi quan, nhìn mọi sự ảm đạm",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w21",
+        "hanzi": "圆滑世故",
+        "pinyin": "yuán huá shì gù",
+        "meaningVi": "Khôn khéo lọc lõi, ranh mãnh theo thói đời",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w22",
+        "hanzi": "尖酸刻薄",
+        "pinyin": "jiān suān kè bó",
+        "meaningVi": "Miệng lưỡi cay độc xoi mói, khắc bạc",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w23",
+        "hanzi": "利欲熏心",
+        "pinyin": "lì yù xūn xīn",
+        "meaningVi": "Lòng tham lợi lộc làm mù quáng đầu óc",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w24",
+        "hanzi": "唯利是图",
+        "pinyin": "wéi lì shì tú",
+        "meaningVi": "Chỉ biết mưu cầu lợi nhuận, hám lợi quên nghĩa",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w25",
+        "hanzi": "争强好胜",
+        "pinyin": "zhēng qiáng hào shèng",
+        "meaningVi": "Thích hơn thua ăn thua, hiếu thắng",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w26",
+        "hanzi": "搬弄是非",
+        "pinyin": "bān nòng shì fēi",
+        "meaningVi": "Ngồi lê đôi mách, đơm đặt đặt điều",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w27",
+        "hanzi": "吝啬",
+        "pinyin": "lìn sè",
+        "meaningVi": "Keo kiệt bủn xỉn",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w28",
+        "hanzi": "自卑",
+        "pinyin": "zì bēi",
+        "meaningVi": "Tự ti mặc cảm, đánh giá thấp bản thân",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-7-w29",
+        "hanzi": "固执",
+        "pinyin": "gù zhí",
+        "meaningVi": "Cố chấp cứng đầu, bướng bỉnh khó lay chuyển",
+        "polarity": "negative"
+      }
+    ]
+  },
+  {
+    "id": "topic-8",
+    "titleZh": "拼搏类",
+    "titleVi": "Nỗ lực, phấn đấu vươn lên",
+    "words": [
+      {
+        "id": "topic-8-w1",
+        "hanzi": "顽强拼搏",
+        "pinyin": "wán qiáng pīn bó",
+        "meaningVi": "Chiến đấu ngoan cường, nỗ lực hết mình bất khuất",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-8-w2",
+        "hanzi": "自强不息",
+        "pinyin": "zì qiáng bù xī",
+        "meaningVi": "Tự lực tự cường phấn đấu không ngừng nghỉ",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-8-w3",
+        "hanzi": "不怕困难",
+        "pinyin": "bú pà kùn nan",
+        "meaningVi": "Không sợ gian nan trở ngại",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-8-w4",
+        "hanzi": "坚强不屈",
+        "pinyin": "jiān qiáng bù qū",
+        "meaningVi": "Kiên cường bất khuất, không đầu hàng",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-8-w5",
+        "hanzi": "知难而进",
+        "pinyin": "zhī nán ér jìn",
+        "meaningVi": "Biết khó khăn mà vẫn dũng cảm tiến tới",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-8-w6",
+        "hanzi": "积极乐观",
+        "pinyin": "jī jí lè guān",
+        "meaningVi": "Tích cực và lạc quan",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-8-w7",
+        "hanzi": "身残志坚",
+        "pinyin": "shēn cán zhì jiān",
+        "meaningVi": "Thân thể tàn tật nhưng ý chí sắt đá",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-8-w8",
+        "hanzi": "自食其力",
+        "pinyin": "zì shí qí lì",
+        "meaningVi": "Tự nuôi sống bản thân bằng chính sức lao động",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-8-w9",
+        "hanzi": "自立自强",
+        "pinyin": "zì lì zì qiáng",
+        "meaningVi": "Tự lập và tự vươn lên mạnh mẽ",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-8-w10",
+        "hanzi": "坚持不懈",
+        "pinyin": "jiān chí bú xiè",
+        "meaningVi": "Kiên trì bền bỉ, không lơ là bỏ cuộc",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-8-w11",
+        "hanzi": "锲而不舍",
+        "pinyin": "qiè ér bù shě",
+        "meaningVi": "Miệt mài kiên nhẫn làm đến cùng",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-8-w12",
+        "hanzi": "矢志不渝",
+        "pinyin": "shǐ zhì bù yú",
+        "meaningVi": "Giữ vững lời thề/chí hướng trọn đời không đổi",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-8-w13",
+        "hanzi": "勤勉刻苦",
+        "pinyin": "qín miǎn kè kǔ",
+        "meaningVi": "Cần cù chăm chỉ, chịu khó rèn luyện",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-8-w14",
+        "hanzi": "不畏艰辛",
+        "pinyin": "bú wèi jiān xīn",
+        "meaningVi": "Không nản lòng trước gian lao khổ nhọc",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-8-w15",
+        "hanzi": "吃苦耐劳",
+        "pinyin": "chī kǔ nài láo",
+        "meaningVi": "Chịu thương chịu khó",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-8-w16",
+        "hanzi": "贪图享乐",
+        "pinyin": "tān tú xiǎng lè",
+        "meaningVi": "Ham vui chơi hưởng lạc, lười biếng",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-8-w17",
+        "hanzi": "自暴自弃",
+        "pinyin": "zì bào zì qì",
+        "meaningVi": "Buông xuôi từ bỏ bản thân",
+        "polarity": "negative"
+      }
+    ]
+  },
+  {
+    "id": "topic-9",
+    "titleZh": "奉献类",
+    "titleVi": "Hy sinh, cống hiến",
+    "words": [
+      {
+        "id": "topic-9-w1",
+        "hanzi": "无私奉献",
+        "pinyin": "wú sī fèng xiàn",
+        "meaningVi": "Cống hiến quên mình, không vụ lợi",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-9-w2",
+        "hanzi": "自我牺牲",
+        "pinyin": "zì wǒ xī shēng",
+        "meaningVi": "Tự hy sinh bản thân vì đại cuộc",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-9-w3",
+        "hanzi": "任劳任怨",
+        "pinyin": "rèn láo rèn yuàn",
+        "meaningVi": "Chịu khó chịu thương, nhọc nhằn không một lời oán thán",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-9-w4",
+        "hanzi": "默默无闻",
+        "pinyin": "mò mò wú wén",
+        "meaningVi": "Lặng lẽ âm thầm, không màng tiếng tăm",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-9-w5",
+        "hanzi": "不事张扬",
+        "pinyin": "bù shì zhāng yáng",
+        "meaningVi": "Khiêm tốn, không phô trương khoe khoang",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-9-w6",
+        "hanzi": "默默奉献",
+        "pinyin": "mò mò fèng xiàn",
+        "meaningVi": "Âm thầm cống hiến",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-9-w7",
+        "hanzi": "毫无所求",
+        "pinyin": "háo wú suǒ qiú",
+        "meaningVi": "Không mong cầu đòi hỏi bất cứ điều gì",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-9-w8",
+        "hanzi": "兢兢业业",
+        "pinyin": "jīng jīng yè yè",
+        "meaningVi": "Cẩn trọng, mẫn cán, hết lòng vì công việc",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-9-w9",
+        "hanzi": "勤勤恳恳",
+        "pinyin": "qín qín kěn kěn",
+        "meaningVi": "Cần mẫn, siêng năng, hết sức thật thà",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-9-w10",
+        "hanzi": "废寝忘食",
+        "pinyin": "fèi qǐn wàng shí",
+        "meaningVi": "Quên ăn quên ngủ",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-9-w11",
+        "hanzi": "爱生如子",
+        "pinyin": "ài shēng rú zǐ",
+        "meaningVi": "Thương yêu học sinh như con ruột",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-9-w12",
+        "hanzi": "爱子情深",
+        "pinyin": "ài zǐ qíng shēn",
+        "meaningVi": "Tình thương con sâu nặng",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-9-w13",
+        "hanzi": "舐犊情深",
+        "pinyin": "shì dú qíng shēn",
+        "meaningVi": "Tình phụ mẫu thâm sâu (bò mẹ liếm con non)",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-9-w14",
+        "hanzi": "斤斤计较",
+        "pinyin": "jīn jīn jì jiào",
+        "meaningVi": "So đo từng li từng tí, tính toán chi li",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-9-w15",
+        "hanzi": "自私自利",
+        "pinyin": "zì sī zì lì",
+        "meaningVi": "Ích kỷ hẹp hòi chỉ vì lợi ích riêng",
+        "polarity": "negative"
+      }
+    ]
+  },
+  {
+    "id": "topic-10",
+    "titleZh": "职责类",
+    "titleVi": "Trách nhiệm công việc, nghề nghiệp",
+    "words": [
+      {
+        "id": "topic-10-w1",
+        "hanzi": "恪尽职守",
+        "pinyin": "kè jìn zhí shǒu",
+        "meaningVi": "Tận tụy hoàn thành trọn vẹn bổn phận chức trách",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w2",
+        "hanzi": "尽职尽责",
+        "pinyin": "jìn zhí jìn zé",
+        "meaningVi": "Có trách nhiệm cao trong công việc",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w3",
+        "hanzi": "爱岗敬业",
+        "pinyin": "ài gǎng jìng yè",
+        "meaningVi": "Yêu vị trí công tác, tận tụy kính trọng nghề nghiệp",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w4",
+        "hanzi": "治学严谨",
+        "pinyin": "zhì xué yán jǐn",
+        "meaningVi": "Nghiên cứu khoa học cẩn trọng, nghiêm túc",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w5",
+        "hanzi": "教学有方",
+        "pinyin": "jiào xué yǒu fāng",
+        "meaningVi": "Phương pháp dạy học rất khoa học, hiệu quả",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w6",
+        "hanzi": "诲人不倦",
+        "pinyin": "huì rén bù juàn",
+        "meaningVi": "Dạy dỗ người khác miệt mài không mệt mỏi",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w7",
+        "hanzi": "以校为家",
+        "pinyin": "yǐ xiào wéi jiā",
+        "meaningVi": "Xem trường học thân thương gắn bó như nhà mình",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w8",
+        "hanzi": "爱厂如家",
+        "pinyin": "ài chǎng rú jiā",
+        "meaningVi": "Coi nhà máy/cơ quan xí nghiệp như gia đình",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w9",
+        "hanzi": "关心下属",
+        "pinyin": "guān xīn xià shǔ",
+        "meaningVi": "Quan tâm chăm lo cho cấp dưới",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w10",
+        "hanzi": "秉公执法",
+        "pinyin": "bǐng gōng zhí fǎ",
+        "meaningVi": "Cầm cân nảy mực, thi hành luật pháp công minh",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w11",
+        "hanzi": "不徇私情",
+        "pinyin": "bù xùn sī qíng",
+        "meaningVi": "Không nể nang tình riêng, không dung túng thiên vị",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w12",
+        "hanzi": "勇于探索",
+        "pinyin": "yǒng yú tàn suǒ",
+        "meaningVi": "Dũng cảm dấn thân khám phá tìm hiểu cái mới",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w13",
+        "hanzi": "锐意进取",
+        "pinyin": "ruì yì jìn qǔ",
+        "meaningVi": "Hăng hái cầu tiến, quyết tâm vươn lên",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w14",
+        "hanzi": "敢于创新",
+        "pinyin": "gǎn yú chuàng xīn",
+        "meaningVi": "Dám nghĩ dám làm, tiên phong đổi mới sáng tạo",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w15",
+        "hanzi": "技术精湛",
+        "pinyin": "jì shù jīng zhàn",
+        "meaningVi": "Kỹ thuật tinh xảo, tay nghề điêu luyện tài hoa",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w16",
+        "hanzi": "才华横溢",
+        "pinyin": "cái huá héng yì",
+        "meaningVi": "Tài năng xuất chúng, dồi dào tài hoa tràn ngập",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w17",
+        "hanzi": "博学善谈",
+        "pinyin": "bó xué shàn tán",
+        "meaningVi": "Học vấn uyên thâm, tài ăn nói lưu loát",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w18",
+        "hanzi": "以身殉职",
+        "pinyin": "yǐ shēn xùn zhí",
+        "meaningVi": "Hy sinh tính mạng ngay khi đang làm nhiệm vụ",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w19",
+        "hanzi": "奉公守法",
+        "pinyin": "fèng gōng shǒu fǎ",
+        "meaningVi": "Hết lòng vì việc công, nghiêm chỉnh tôn trọng pháp luật",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w20",
+        "hanzi": "铁面无私",
+        "pinyin": "tiě miàn wú sī",
+        "meaningVi": "Mặt sắt đen sì công minh vô tư, không vì tình riêng lay chuyển",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w21",
+        "hanzi": "赏罚分明",
+        "pinyin": "shǎng fá fēn míng",
+        "meaningVi": "Thưởng phạt rõ ràng, phân minh nghiêm minh",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w22",
+        "hanzi": "妙手回春",
+        "pinyin": "miào shǒu huí chūn",
+        "meaningVi": "Bàn tay kỳ diệu cứu sống người bệnh (dùng cho bác sĩ giỏi)",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w23",
+        "hanzi": "文武双全",
+        "pinyin": "wén wǔ shuāng quán",
+        "meaningVi": "Toàn diện cả văn lẫn võ",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w24",
+        "hanzi": "智勇双全",
+        "pinyin": "zhì yǒng shuāng quán",
+        "meaningVi": "Vừa mưu trí vừa dũng cảm",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w25",
+        "hanzi": "博古通今",
+        "pinyin": "bó gǔ tōng jīn",
+        "meaningVi": "Am hiểu sâu rộng từ chuyện xưa tới chuyện nay",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w26",
+        "hanzi": "见多识广",
+        "pinyin": "jiàn duō shí guǎng",
+        "meaningVi": "Đi nhiều thấy rộng, hiểu biết phong phú",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w27",
+        "hanzi": "明察秋毫",
+        "pinyin": "míng chá qiū háo",
+        "meaningVi": "Nhìn thấu cả sợi lông tơ mùa thu, quan sát tinh tường từng chi tiết nhỏ",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w28",
+        "hanzi": "严以律己",
+        "pinyin": "yán yǐ lǜ jǐ",
+        "meaningVi": "Nghiêm khắc tự rèn luyện bản thân",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w29",
+        "hanzi": "临危不惧",
+        "pinyin": "lín wēi bú jù",
+        "meaningVi": "Đối mặt nguy khốn không nao núng",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-10-w30",
+        "hanzi": "以权谋私",
+        "pinyin": "yǐ quán móu sī",
+        "meaningVi": "Dùng quyền hạn trục lợi cá nhân, tham nhũng",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-10-w31",
+        "hanzi": "徇私枉法",
+        "pinyin": "xùn sī wǎng fǎ",
+        "meaningVi": "Vì tư tình riêng mà bẻ cong pháp luật",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-10-w32",
+        "hanzi": "畏首畏尾",
+        "pinyin": "wèi shǒu wèi wěi",
+        "meaningVi": "Sợ đầu sợ đuôi, nhút nhát không dám quyết",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-10-w33",
+        "hanzi": "墨守成规",
+        "pinyin": "mò shǒu chéng guī",
+        "meaningVi": "Bảo thủ khư khư giữ quy tắc cũ",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-10-w34",
+        "hanzi": "贪生怕死",
+        "pinyin": "tān shēng pà sǐ",
+        "meaningVi": "Tham sống sợ chết, hèn nhát",
+        "polarity": "negative"
+      }
+    ]
+  },
+  {
+    "id": "topic-11",
+    "titleZh": "品质类",
+    "titleVi": "Phẩm chất, đạo đức",
+    "words": [
+      {
+        "id": "topic-11-w1",
+        "hanzi": "洁身自好",
+        "pinyin": "jié shēn zì hào",
+        "meaningVi": "Giữ mình trong sạch, không để dính vẩn đục thói đời",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w2",
+        "hanzi": "淡泊名利",
+        "pinyin": "dàn bó míng lì",
+        "meaningVi": "Xem nhẹ danh vọng tiền tài",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w3",
+        "hanzi": "安贫乐道",
+        "pinyin": "ān pín lè dào",
+        "meaningVi": "Yên phận cảnh nghèo mà vui theo đạo lý",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w4",
+        "hanzi": "仁义守信",
+        "pinyin": "rén yì shǒu xìn",
+        "meaningVi": "Có lòng nhân nghĩa, luôn giữ chữ tín",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w5",
+        "hanzi": "乐善好施",
+        "pinyin": "lè shàn hào shī",
+        "meaningVi": "Thích làm việc thiện, hay giúp đỡ bố thí",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w6",
+        "hanzi": "虚怀若谷",
+        "pinyin": "xū huái ruò gǔ",
+        "meaningVi": "Lòng dạ rộng mở như thung lũng, cực kỳ khiêm tốn",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w7",
+        "hanzi": "胸有大志",
+        "pinyin": "xiōng yǒu dà zhì",
+        "meaningVi": "Nuôi chí lớn trong lòng",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w8",
+        "hanzi": "志存高远",
+        "pinyin": "zhì cún gāo yuǎn",
+        "meaningVi": "Giữ chí hướng cao xa, hoài bão lớn",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w9",
+        "hanzi": "心胸宽广",
+        "pinyin": "xīn xiōng kuān guǎng",
+        "meaningVi": "Tấm lòng rộng rãi, bao dung",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w10",
+        "hanzi": "宽宏大量",
+        "pinyin": "kuān hóng dà liàng",
+        "meaningVi": "Độ lượng khoan dung, không để bụng",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w11",
+        "hanzi": "豁达大度",
+        "pinyin": "huò dá dà dù",
+        "meaningVi": "Cởi mở hào hiệp, phóng khoáng bao la",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w12",
+        "hanzi": "坦荡无私",
+        "pinyin": "tǎn dàng wú sī",
+        "meaningVi": "Lòng dạ quang minh chính đại, không vụ lợi",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w13",
+        "hanzi": "德艺双馨",
+        "pinyin": "dé yì shuāng xīn",
+        "meaningVi": "Vừa vẹn toàn tài nghệ nghệ thuật vừa cao đẹp đạo đức",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w14",
+        "hanzi": "诚实守信",
+        "pinyin": "chéng shí shǒu xìn",
+        "meaningVi": "Thành thật ngay thẳng và giữ chữ tín",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w15",
+        "hanzi": "有责任心",
+        "pinyin": "yǒu zé rèn xīn",
+        "meaningVi": "Có tinh thần trách nhiệm",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w16",
+        "hanzi": "清正廉洁",
+        "pinyin": "qīng zhèng lián jié",
+        "meaningVi": "Thanh liêm chính trực, trong sạch",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w17",
+        "hanzi": "知恩图报",
+        "pinyin": "zhī ēn tú bào",
+        "meaningVi": "Biết ơn và đền đáp công ơn",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w18",
+        "hanzi": "宠辱不惊",
+        "pinyin": "chǒng rǔ bù jīng",
+        "meaningVi": "Được yêu chuộng hay bị sỉ nhục đều giữ lòng bình thản",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w19",
+        "hanzi": "礼贤下士",
+        "pinyin": "lǐ xián xià shì",
+        "meaningVi": "Lễ phép trọng dụng hiền tài, hạ mình tiếp đãi kẻ sĩ",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w20",
+        "hanzi": "言而有信",
+        "pinyin": "yán ér yǒu xìn",
+        "meaningVi": "Lời nói ra đáng tin cậy, giữ đúng lời hứa",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w21",
+        "hanzi": "表里如一",
+        "pinyin": "biǎo lǐ rú yī",
+        "meaningVi": "Trong ngoài như một",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w22",
+        "hanzi": "言行一致",
+        "pinyin": "yán xíng yí zhì",
+        "meaningVi": "Nói sao làm vậy",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w23",
+        "hanzi": "德才兼备",
+        "pinyin": "dé cái jiān bèi",
+        "meaningVi": "Vừa có đức vừa có tài",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w24",
+        "hanzi": "不耻下问",
+        "pinyin": "bù chǐ xià wèn",
+        "meaningVi": "Không coi việc hỏi người dưới là điều xấu hổ",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w25",
+        "hanzi": "与世无争",
+        "pinyin": "yǔ shì wú zhēng",
+        "meaningVi": "Sống an nhiên, không tranh giành với đời",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w26",
+        "hanzi": "不慕权贵",
+        "pinyin": "bú mù quán guì",
+        "meaningVi": "Không nịnh hót, không ngưỡng mộ hám danh kẻ quyền thế",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w27",
+        "hanzi": "自知之明",
+        "pinyin": "zì zhī zhī míng",
+        "meaningVi": "Sự sáng suốt tự biết rõ thực lực điểm mạnh yếu của mình",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w28",
+        "hanzi": "知错就改",
+        "pinyin": "zhī cuò jiù gǎi",
+        "meaningVi": "Biết mình sai liền sửa ngay",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w29",
+        "hanzi": "有修养",
+        "pinyin": "yǒu xiū yǎng",
+        "meaningVi": "Có tu dưỡng đạo đức, văn minh có giáo dục",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w30",
+        "hanzi": "孝顺",
+        "pinyin": "xiào shùn",
+        "meaningVi": "Hiếu thuận, kính yêu phụng dưỡng cha mẹ",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-11-w31",
+        "hanzi": "爱慕虚荣",
+        "pinyin": "ài mù xū róng",
+        "meaningVi": "Ham muốn hư vinh danh ảo bên ngoài",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-11-w32",
+        "hanzi": "追名逐利",
+        "pinyin": "zhuī míng zhú lì",
+        "meaningVi": "Mải mê săn đuổi danh bả lợi lộc",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-11-w33",
+        "hanzi": "鼠肚鸡肠",
+        "pinyin": "shǔ dù jī cháng",
+        "meaningVi": "Bụng dạ hẹp hòi, so đo vặt vãnh (bụng chuột ruột gà)",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-11-w34",
+        "hanzi": "投机取巧",
+        "pinyin": "tóu jī qǔ qiǎo",
+        "meaningVi": "Cơ hội trục lợi, dùng mánh khóe lươn lẹo đường tắt",
+        "polarity": "negative"
+      }
+    ]
+  },
+  {
+    "id": "topic-12",
+    "titleZh": "大爱类",
+    "titleVi": "Tình yêu lớn, lòng yêu nước, tinh thần xã hội",
+    "words": [
+      {
+        "id": "topic-12-w1",
+        "hanzi": "热爱集体",
+        "pinyin": "rè ài jí tǐ",
+        "meaningVi": "Gắn bó và yêu mến tập thể",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-12-w2",
+        "hanzi": "居安思危",
+        "pinyin": "jū ān sī wēi",
+        "meaningVi": "Lúc bình yên vẫn luôn cảnh giác phòng bị lúc hiểm nguy",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-12-w3",
+        "hanzi": "忍辱负重",
+        "pinyin": "rěn rǔ fù zhòng",
+        "meaningVi": "Nhẫn nhịn chịu nhục để gánh vác việc trọng đại",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-12-w4",
+        "hanzi": "关注民生",
+        "pinyin": "guān zhù mín shēng",
+        "meaningVi": "Luôn để tâm chăm lo đến đời sống dân chúng",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-12-w5",
+        "hanzi": "忧国忧民",
+        "pinyin": "yōu guó yōu mín",
+        "meaningVi": "Lo cho vận mệnh đất nước, thương nỗi cơ cực của nhân dân",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-12-w6",
+        "hanzi": "精忠报国",
+        "pinyin": "jīng zhōng bào guó",
+        "meaningVi": "Dốc trọn lòng trung thành báo đền non sông đất nước",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-12-w7",
+        "hanzi": "壮志凌云",
+        "pinyin": "zhuàng zhì líng yún",
+        "meaningVi": "Ý chí hào hùng ngút trời xanh",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-12-w8",
+        "hanzi": "民族气节",
+        "pinyin": "mín zú qì jié",
+        "meaningVi": "Khí phách kiên trung, giữ vững danh dự dân tộc",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-12-w9",
+        "hanzi": "舍生取义",
+        "pinyin": "shě shēng qǔ yì",
+        "meaningVi": "Thà hy sinh mạng sống để giữ trọn đại nghĩa",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-12-w10",
+        "hanzi": "浩然正气",
+        "pinyin": "hào rán zhèng qì",
+        "meaningVi": "Khí phách chính trực hiên ngang trong sáng ngập tràn trời đất",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-12-w11",
+        "hanzi": "无私无畏",
+        "pinyin": "wú sī wú wèi",
+        "meaningVi": "Vì không mưu lợi riêng nên không run sợ điều gì",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-12-w12",
+        "hanzi": "勇于担当",
+        "pinyin": "yǒng yú dān dāng",
+        "meaningVi": "Dũng cảm nhận lãnh sứ mệnh khó khăn",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-12-w13",
+        "hanzi": "深明大义",
+        "pinyin": "shēn míng dà yì",
+        "meaningVi": "Hiểu sâu sắc đạo nghĩa lớn vì đại cuộc",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-12-w14",
+        "hanzi": "识见高远",
+        "pinyin": "shí jiàn gāo yuǎn",
+        "meaningVi": "Kiến thức và tầm nhìn cao rộng vượt bậc",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-12-w15",
+        "hanzi": "顾全大局",
+        "pinyin": "gù quán dà jú",
+        "meaningVi": "Coi trọng vì cục diện chung, hy sinh lợi ích nhỏ",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-12-w16",
+        "hanzi": "尊重弱者",
+        "pinyin": "zūn zhòng ruò zhě",
+        "meaningVi": "Tôn trọng người yếu thế trong xã hội",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-12-w17",
+        "hanzi": "关爱他人",
+        "pinyin": "guān ài tā rén",
+        "meaningVi": "Yêu thương giúp đỡ người khác",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-12-w18",
+        "hanzi": "乐于助人",
+        "pinyin": "lè yú zhù rén",
+        "meaningVi": "Lấy việc giúp đỡ người hoạn nạn làm niềm vui",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-12-w19",
+        "hanzi": "忠心耿耿",
+        "pinyin": "zhōng xīn gěng gěng",
+        "meaningVi": "Một dạ trung thành sắt son",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-12-w20",
+        "hanzi": "公而忘私",
+        "pinyin": "gōng ér wàng sī",
+        "meaningVi": "Vì việc công ích chung mà quên đi tư sự cá nhân",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-12-w21",
+        "hanzi": "大义灭亲",
+        "pinyin": "dà yì miè qīn",
+        "meaningVi": "Vì đại nghĩa lẽ phải mà xử lý người thân phạm pháp",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-12-w22",
+        "hanzi": "嫉恶如仇",
+        "pinyin": "jí è rú chóu",
+        "meaningVi": "Căm ghét cái ác như quân thù",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-12-w23",
+        "hanzi": "扶危济困",
+        "pinyin": "fú wēi jì kùn",
+        "meaningVi": "Cứu giúp người gặp nguy khốn cảnh nghèo ngặt",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-12-w24",
+        "hanzi": "刚正不阿",
+        "pinyin": "gāng zhèng bù ē",
+        "meaningVi": "Ngay thẳng cương trực, không bao giờ xu nịnh cúi mình",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-12-w25",
+        "hanzi": "远见卓识",
+        "pinyin": "yuǎn jiàn zhuó shí",
+        "meaningVi": "Tầm nhìn xa trông rộng, hiểu biết kiệt xuất xuất chúng",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-12-w26",
+        "hanzi": "没有民族偏见",
+        "pinyin": "méi yǒu mín zú piān jiàn",
+        "meaningVi": "Không mang định kiến phân biệt dân tộc",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-12-w27",
+        "hanzi": "爱国",
+        "pinyin": "ài guó",
+        "meaningVi": "Yêu nước",
+        "polarity": "positive"
+      }
+    ]
+  },
+  {
+    "id": "topic-13",
+    "titleZh": "作者情感态度·正面",
+    "titleVi": "Thái độ cảm xúc tác giả - Tích cực",
+    "words": [
+      {
+        "id": "topic-13-w1",
+        "hanzi": "褒扬",
+        "pinyin": "bāo yáng",
+        "meaningVi": "Ngợi khen, khen thưởng, biểu dương",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-13-w2",
+        "hanzi": "赞美",
+        "pinyin": "zàn měi",
+        "meaningVi": "Tán tụng, ca ngợi vẻ đẹp/phẩm chất",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-13-w3",
+        "hanzi": "歌颂",
+        "pinyin": "gē sòng",
+        "meaningVi": "Ca tụng, ngợi ca công đức to lớn",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-13-w4",
+        "hanzi": "崇敬",
+        "pinyin": "chóng jìng",
+        "meaningVi": "Kính trọng sâu sắc, tôn sùng",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-13-w5",
+        "hanzi": "敬仰",
+        "pinyin": "jìng yǎng",
+        "meaningVi": "Kính phục và ngưỡng mộ hướng về",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-13-w6",
+        "hanzi": "怀念",
+        "pinyin": "huái niàn",
+        "meaningVi": "Nhớ nhung, hoài niệm về quá khứ hoặc người xưa",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-13-w7",
+        "hanzi": "感激",
+        "pinyin": "gǎn jī",
+        "meaningVi": "Cảm kích, biết ơn sâu nặng",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-13-w8",
+        "hanzi": "尊敬",
+        "pinyin": "zūn jìng",
+        "meaningVi": "Tôn kính, quý trọng",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-13-w9",
+        "hanzi": "尊重",
+        "pinyin": "zūn zhòng",
+        "meaningVi": "Tôn trọng phẩm giá hoặc ý kiến",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-13-w10",
+        "hanzi": "同情",
+        "pinyin": "tóng qíng",
+        "meaningVi": "Đồng cảm, xót thương hoàn cảnh",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-13-w11",
+        "hanzi": "怜悯",
+        "pinyin": "lián mǐn",
+        "meaningVi": "Thương hại, trắc ẩn đối với nỗi khổ người khác",
+        "polarity": "positive"
+      },
+      {
+        "id": "topic-13-w12",
+        "hanzi": "惋惜",
+        "pinyin": "wǎn xī",
+        "meaningVi": "Tiếc thương, ngậm ngùi nuối tiếc",
+        "polarity": "positive"
+      }
+    ]
+  },
+  {
+    "id": "topic-14",
+    "titleZh": "作者情感态度·反面",
+    "titleVi": "Thái độ cảm xúc tác giả - Tiêu cực",
+    "words": [
+      {
+        "id": "topic-14-w1",
+        "hanzi": "愤怒",
+        "pinyin": "fèn nù",
+        "meaningVi": "Phẫn nộ, tức giận tột độ",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-14-w2",
+        "hanzi": "仇恨",
+        "pinyin": "chóu hèn",
+        "meaningVi": "Căm hờn, thù hận",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-14-w3",
+        "hanzi": "厌恶",
+        "pinyin": "yàn wù",
+        "meaningVi": "Chán ghét, ghê tởm",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-14-w4",
+        "hanzi": "不满",
+        "pinyin": "bù mǎn",
+        "meaningVi": "Bất mãn, không vừa ý",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-14-w5",
+        "hanzi": "批判",
+        "pinyin": "pī pàn",
+        "meaningVi": "Phê phán gay gắt bằng lập luận",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-14-w6",
+        "hanzi": "批评",
+        "pinyin": "pī píng",
+        "meaningVi": "Phê bình, nhắc nhở lỗi lầm",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-14-w7",
+        "hanzi": "愤慨",
+        "pinyin": "fèn kǎi",
+        "meaningVi": "Phẫn uất, bất bình tức giận",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-14-w8",
+        "hanzi": "排斥",
+        "pinyin": "pái chì",
+        "meaningVi": "Bài xích, loại trừ gạt bỏ ra ngoài",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-14-w9",
+        "hanzi": "鞭挞",
+        "pinyin": "biān tà",
+        "meaningVi": "Lên án gay gắt, quất roi trừng phạt tội ác",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-14-w10",
+        "hanzi": "讽刺",
+        "pinyin": "fěng cì",
+        "meaningVi": "Châm biếm, mỉa mai sâu cay",
+        "polarity": "negative"
+      },
+      {
+        "id": "topic-14-w11",
+        "hanzi": "揭露",
+        "pinyin": "jiē lù",
+        "meaningVi": "Vạch trần, phơi bày sự thật xấu xa",
+        "polarity": "negative"
+      }
+    ]
+  }
+]

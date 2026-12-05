@@ -1,4 +1,4 @@
-import type { BookItem, FlashcardItem, GrammarPoint } from '../types';
+import type { BookItem, FlashcardItem } from '../types';
 
 export const BOOKS_CATALOG: BookItem[] = [
   {
@@ -60,7 +60,7 @@ export const BOOKS_CATALOG: BookItem[] = [
   },
 ];
 
-export const GRAMMAR_HIGHLIGHTS: GrammarPoint[] = [
+export const GRAMMAR_HIGHLIGHTS_LEGACY = [
   {
     id: 'g-yiqu',
     title: '……即…… / 顾名思义',
