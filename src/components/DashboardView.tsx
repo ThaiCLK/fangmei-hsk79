@@ -112,17 +112,17 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
               <div className="flex items-center gap-3 sm:block pt-0.5">
                 <div className="sm:hidden">
                   <MochiMascot
-                    mood={dueCards.length === 0 ? 'celebrate' : 'happy'}
+                    mood="happy"
                     size="md"
                     message={
                       dueCards.length === 0
-                        ? 'Hôm nay học giỏi quá đi 🌸'
-                        : `Còn ${dueCards.length} thẻ ôn hôm nay nè!`
+                        ? 'Hôm nay cùng luyện HSK 7–9 nhé 🌸'
+                        : `Còn ${dueCards.length} thẻ SRS cần ôn hôm nay nè!`
                     }
                   />
                 </div>
                 <div className="hidden sm:block">
-                  <MochiMascot mood={dueCards.length === 0 ? 'celebrate' : 'happy'} size="lg" />
+                  <MochiMascot mood="happy" size="lg" />
                 </div>
               </div>
             )}

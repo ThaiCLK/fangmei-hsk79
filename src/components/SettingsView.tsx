@@ -413,7 +413,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             <li>Mở icon <strong>芳梅 HSK màu hồng pastel</strong> trực tiếp từ màn hình chính — full màn hình như app gốc!</li>
           </ol>
           <div className="pt-2 border-t border-[var(--border-subtle)] flex items-center justify-between gap-2">
-            <span className="text-[11.5px] text-[var(--ink-muted)]">Phiên bản v3.3 · Flashcard tóm tắt gọn 1 màn hình 🌸</span>
+            <span className="text-[11.5px] text-[var(--ink-muted)]">Phiên bản v3.4 · Sửa hiệu ứng khung GIF Bubu Dudu 🌸</span>
             <button
               type="button"
               onClick={handleForceRefreshApp}

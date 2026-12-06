@@ -38,9 +38,7 @@ export const MochiMascot: React.FC<MochiMascotProps> = ({
   return (
     <div className={`inline-flex items-center gap-3 select-none ${className}`}>
       <div
-        className={`relative shrink-0 rounded-[18px] bg-white overflow-hidden ring-1 ring-[var(--border-subtle)] shadow-[var(--shadow-card)] ${
-          mood === 'celebrate' ? 'mascot-bounce' : ''
-        }`}
+        className="relative shrink-0 rounded-[18px] bg-white overflow-hidden ring-1 ring-[var(--border-subtle)] shadow-[var(--shadow-card)]"
         style={{ width, height }}
       >
         <video
