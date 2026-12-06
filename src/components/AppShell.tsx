@@ -17,7 +17,6 @@ interface AppShellProps {
   onTabChange: (tab: NavTab) => void;
   prefs: StudyPreferences;
   onUpdatePrefs: (partial: Partial<StudyPreferences>) => void;
-  dueCardsCount: number;
   mistakesCount: number;
   children: React.ReactNode;
 }
@@ -37,7 +36,6 @@ export const AppShell: React.FC<AppShellProps> = ({
   onTabChange,
   prefs,
   onUpdatePrefs,
-  dueCardsCount,
   mistakesCount,
   children,
 }) => {
@@ -75,12 +73,7 @@ export const AppShell: React.FC<AppShellProps> = ({
           {NAV_ITEMS.map((item) => {
             const Icon = item.icon;
             const active = activeTab === item.id;
-            const badge =
-              item.id === 'vocab' && dueCardsCount > 0
-                ? dueCardsCount
-                : item.id === 'exams' && mistakesCount > 0
-                ? mistakesCount
-                : 0;
+            const badge = item.id === 'exams' && mistakesCount > 0 ? mistakesCount : 0;
             return (
               <button
                 key={item.id}
@@ -228,7 +221,7 @@ export const AppShell: React.FC<AppShellProps> = ({
           {MOBILE_BOTTOM_TABS.map((item) => {
             const Icon = item.icon;
             const active = activeTab === item.id;
-            const badge = item.id === 'vocab' && dueCardsCount > 0 ? dueCardsCount : 0;
+            const badge = item.id === 'exams' && mistakesCount > 0 ? mistakesCount : 0;
             return (
               <button
                 key={item.id}

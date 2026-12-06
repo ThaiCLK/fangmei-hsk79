@@ -191,7 +191,6 @@ export function App() {
     setFlashcards(await db.flashcards.toArray());
   };
 
-  const dueCardsCount = flashcards.filter((c) => c.dueDate <= Date.now()).length;
   const activeMistakesCount = mistakes.filter((m) => !m.mastered).length;
   const masteredIds = prefs.masteredIds ?? [];
 
@@ -227,7 +226,6 @@ export function App() {
         }}
         prefs={prefs}
         onUpdatePrefs={handleUpdatePrefs}
-        dueCardsCount={dueCardsCount}
         mistakesCount={activeMistakesCount}
       >
         {activeTab === 'dashboard' && (

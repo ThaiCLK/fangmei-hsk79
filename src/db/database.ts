@@ -6,7 +6,6 @@ import type {
   BookProgressRecord,
   StudyPreferences,
 } from '../types';
-import { SEED_FLASHCARDS } from '../data/catalog';
 
 export class SakuraHSKDatabase extends Dexie {
   flashcards!: Table<FlashcardItem, string>;
@@ -53,20 +52,10 @@ export const DEFAULT_PREFS: StudyPreferences = {
 };
 
 export async function initDatabaseIfNeeded(): Promise<StudyPreferences> {
-  const count = await db.flashcards.count();
-  if (count === 0) {
-    const now = Date.now();
-    await db.flashcards.bulkPut(
-      SEED_FLASHCARDS.map((card, idx) => ({
-        ...card,
-        interval: 0,
-        repetition: 0,
-        easeFactor: 2.5,
-        dueDate: now + idx * 1000,
-        createdAt: now,
-        updatedAt: now,
-      }))
-    );
+  // Remove legacy v1 auto-seeded sample flashcards (seed-1..seed-16) that were never user-created
+  const legacySeeds = await db.flashcards.where('id').startsWith('seed-').toArray();
+  if (legacySeeds.length > 0) {
+    await db.flashcards.bulkDelete(legacySeeds.map((c) => c.id));
   }
 
   const stored = await db.kv.get('prefs');
