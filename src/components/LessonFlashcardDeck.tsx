@@ -12,6 +12,10 @@ import {
   RefreshCw,
   Filter,
   Sparkles,
+  PenTool,
+  Plus,
+  ChevronDown,
+  ChevronUp,
 } from 'lucide-react';
 import { RichVocabCard, type RichWordData } from './RichVocabCard';
 import { MochiMascot } from './MochiMascot';
@@ -69,6 +73,7 @@ export const LessonFlashcardDeck: React.FC<LessonFlashcardDeckProps> = ({
   const [queue, setQueue] = useState<RichWordData[]>(words);
   const [idx, setIdx] = useState(0);
   const [flipped, setFlipped] = useState(false);
+  const [showFullDetail, setShowFullDetail] = useState(false);
   const [completed, setCompleted] = useState(false);
   const [wiggling, setWiggling] = useState(false);
   const [knownInSession, setKnownInSession] = useState(0);
@@ -85,6 +90,7 @@ export const LessonFlashcardDeck: React.FC<LessonFlashcardDeckProps> = ({
       setQueue(next);
       setIdx(0);
       setFlipped(false);
+      setShowFullDetail(false);
       setCompleted(false);
       setKnownInSession(0);
       setRequeuedInSession(0);
@@ -121,6 +127,7 @@ export const LessonFlashcardDeck: React.FC<LessonFlashcardDeckProps> = ({
     } else {
       setIdx((i) => i + 1);
       setFlipped(false);
+      setShowFullDetail(false);
     }
   }, [idx, queue.length, cuteEffects]);
 
@@ -128,6 +135,7 @@ export const LessonFlashcardDeck: React.FC<LessonFlashcardDeckProps> = ({
     if (idx > 0) {
       setIdx((i) => i - 1);
       setFlipped(false);
+      setShowFullDetail(false);
     }
   }, [idx]);
 
@@ -143,6 +151,7 @@ export const LessonFlashcardDeck: React.FC<LessonFlashcardDeckProps> = ({
     setQueue((prev) => [...prev, currentCard]);
     setIdx((i) => i + 1);
     setFlipped(false);
+    setShowFullDetail(false);
   }, [currentCard, masteredSet, onToggleMastered]);
 
   const handleMarkKnown = useCallback(() => {
@@ -366,7 +375,7 @@ export const LessonFlashcardDeck: React.FC<LessonFlashcardDeckProps> = ({
                   setFlipped(true);
                 }
               }}
-              className="sakura-card-lift min-h-[310px] sm:min-h-[340px] p-7 sm:p-10 flex flex-col items-center justify-center text-center cursor-pointer relative select-none"
+              className="sakura-card-lift min-h-[280px] sm:min-h-[300px] p-6 sm:p-8 flex flex-col items-center justify-center text-center cursor-pointer relative select-none"
             >
               <div className="absolute top-4 left-4 flex items-center gap-1.5">
                 {currentCard.orderNo !== undefined && (
@@ -415,25 +424,201 @@ export const LessonFlashcardDeck: React.FC<LessonFlashcardDeckProps> = ({
                 </div>
               )}
 
-              <div className="mt-8 text-[12.5px] text-[var(--ink-muted)] inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[var(--surface-tinted)]/80">
+              <div className="mt-7 text-[12.5px] text-[var(--ink-muted)] inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[var(--surface-tinted)]/80">
                 <RotateCcw className="w-3.5 h-3.5 text-[var(--sakura)]" />
-                <span>Chạm thẻ (hoặc Space) để lật xem nghĩa, cụm dùng, ví dụ & đồng nghĩa</span>
+                <span>Chạm thẻ (hoặc Space) để lật xem đáp án tóm tắt</span>
+              </div>
+            </div>
+          ) : !showFullDetail ? (
+            /* COMPACT SUMMARY BACK FACE — Fits cleanly on 1 screen with zero scrolling */
+            <div className="sakura-card min-h-[280px] sm:min-h-[300px] p-5 sm:p-6 flex flex-col justify-between gap-3.5">
+              <div className="space-y-3">
+                {/* Compact Header: Hanzi + Pinyin + POS + Audio + Flip back */}
+                <div className="flex items-start justify-between gap-2">
+                  <div className="flex items-center gap-2 flex-wrap">
+                    <h3 className="font-serif font-bold text-[26px] sm:text-[28px] leading-none text-[var(--ink-primary)]">
+                      {currentCard.hanzi}
+                    </h3>
+                    {currentCard.pinyin && (
+                      <span className="text-[14.5px] font-medium text-[var(--correct)]">
+                        {currentCard.pinyin}
+                      </span>
+                    )}
+                    {currentCard.pos && (
+                      <span className="px-2 py-0.5 rounded-full bg-[var(--review-bg)] text-[var(--review)] text-[11.5px] font-semibold">
+                        {currentCard.pos}
+                      </span>
+                    )}
+                    <button
+                      type="button"
+                      onClick={() => speakChinese(currentCard.hanzi)}
+                      aria-label={`Phát âm ${currentCard.hanzi}`}
+                      className="w-7 h-7 rounded-full bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] text-[var(--sakura)] flex items-center justify-center cursor-pointer"
+                    >
+                      <Volume2 className="w-3.5 h-3.5" />
+                    </button>
+                  </div>
+
+                  <button
+                    type="button"
+                    onClick={() => setFlipped(false)}
+                    className="text-[12px] font-medium text-[var(--ink-muted)] hover:text-[var(--sakura)] inline-flex items-center gap-1 shrink-0 cursor-pointer"
+                  >
+                    <RotateCcw className="w-3.5 h-3.5" />
+                    <span>Lật lại</span>
+                  </button>
+                </div>
+
+                {/* Meaning Vi + En */}
+                <div className="space-y-0.5">
+                  <div className="text-[17px] sm:text-[18px] font-bold text-[var(--ink-primary)] leading-snug">
+                    {currentCard.meaningVi}
+                  </div>
+                  {currentCard.meaningEn && (
+                    <div className="text-[12.5px] text-[var(--ink-muted)]">{currentCard.meaningEn}</div>
+                  )}
+                </div>
+
+                {/* Top 3 compact collocation pills */}
+                {currentCard.collocations && currentCard.collocations.length > 0 && (
+                  <div className="flex flex-wrap gap-1.5">
+                    {currentCard.collocations.slice(0, 3).map((col, ci) => (
+                      <button
+                        key={ci}
+                        type="button"
+                        onClick={() => speakChinese(col.zh.replace(/……/g, ''))}
+                        className="px-2.5 py-1 rounded-full bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] border border-[var(--border-subtle)] text-[12.5px] inline-flex items-center gap-1 cursor-pointer"
+                      >
+                        <span className="hanzi font-semibold text-[var(--sakura)]">{col.zh}</span>
+                        {col.vi && (
+                          <>
+                            <span className="text-[var(--ink-muted)]">·</span>
+                            <span className="text-[var(--ink-secondary)]">{col.vi}</span>
+                          </>
+                        )}
+                      </button>
+                    ))}
+                  </div>
+                )}
+
+                {/* 1 concise representative bilingual example */}
+                {currentCard.examples && currentCard.examples[0] && (
+                  <div className="rounded-[11px] bg-[var(--canvas)] border border-[var(--border-subtle)] px-3.5 py-2.5 space-y-1">
+                    <p className="hanzi text-[14.5px] text-[var(--ink-primary)] leading-snug">
+                      {currentCard.examples[0].zh}
+                      <button
+                        type="button"
+                        onClick={() => speakChinese(currentCard.examples![0].zh)}
+                        aria-label="Nghe ví dụ"
+                        className="inline-flex items-center justify-center align-middle ml-1.5 w-6 h-6 rounded-full bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] text-[var(--sakura)] cursor-pointer"
+                      >
+                        <Volume2 className="w-3 h-3" />
+                      </button>
+                    </p>
+                    {currentCard.examples[0].vi && (
+                      <p className="text-[12.5px] text-[var(--ink-secondary)] leading-snug">
+                        {currentCard.examples[0].vi}
+                      </p>
+                    )}
+                  </div>
+                )}
+
+                {/* Compact 1-line summary of Synonyms & Antonyms */}
+                {((currentCard.synonyms && currentCard.synonyms.length > 0) ||
+                  (currentCard.antonyms && currentCard.antonyms.length > 0)) && (
+                  <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-[12.5px]">
+                    {currentCard.synonyms && currentCard.synonyms.length > 0 && (
+                      <div className="flex items-center gap-1.5 flex-wrap">
+                        <span className="font-bold text-[var(--correct)]">Đồng nghĩa:</span>
+                        {currentCard.synonyms.slice(0, 2).map((s, si) => (
+                          <span
+                            key={si}
+                            className="px-2 py-0.5 rounded-[7px] bg-[var(--correct-bg)]/70 text-[var(--ink-primary)] hanzi font-medium"
+                          >
+                            {s.hanzi}{' '}
+                            <span className="text-[11px] text-[var(--correct)] font-sans">{s.pinyin}</span>
+                          </span>
+                        ))}
+                      </div>
+                    )}
+                    {currentCard.antonyms && currentCard.antonyms.length > 0 && (
+                      <div className="flex items-center gap-1.5 flex-wrap">
+                        <span className="font-bold text-[var(--sakura)]">Trái nghĩa:</span>
+                        {currentCard.antonyms.slice(0, 2).map((a, ai) => (
+                          <span
+                            key={ai}
+                            className="px-2 py-0.5 rounded-[7px] bg-[var(--surface-tinted)] text-[var(--ink-primary)] hanzi font-medium"
+                          >
+                            {a.hanzi}{' '}
+                            <span className="text-[11px] text-[var(--ink-muted)] font-sans">{a.pinyin}</span>
+                          </span>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                )}
+              </div>
+
+              {/* Compact Footer Bar */}
+              <div className="flex flex-wrap items-center justify-between gap-2 pt-2.5 border-t border-[var(--border-subtle)]">
+                <div className="flex items-center gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() => onOpenWritingPad(currentCard)}
+                    className="h-8 px-2.5 rounded-[9px] bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] text-[12px] font-semibold text-[var(--ink-primary)] inline-flex items-center gap-1 cursor-pointer"
+                  >
+                    <PenTool className="w-3.5 h-3.5 text-[var(--sakura)]" />
+                    <span>Tập viết</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => onSaveFlashcard(currentCard)}
+                    className="h-8 px-2.5 rounded-[9px] bg-[var(--surface-blush)] text-[var(--sakura)] text-[12px] font-semibold inline-flex items-center gap-1 cursor-pointer"
+                  >
+                    <Plus className="w-3.5 h-3.5" />
+                    <span>{savedCardId === currentCard.id ? 'Đã lưu SRS ✓' : 'Lưu SRS'}</span>
+                  </button>
+                </div>
+
+                <button
+                  type="button"
+                  onClick={() => setShowFullDetail(true)}
+                  className="h-8 px-2.5 rounded-[9px] text-[12px] font-semibold text-[var(--ink-secondary)] hover:text-[var(--sakura)] hover:bg-[var(--surface-tinted)] inline-flex items-center gap-1 cursor-pointer"
+                >
+                  <span>Xem chi tiết đầy đủ</span>
+                  <ChevronDown className="w-3.5 h-3.5" />
+                </button>
               </div>
             </div>
           ) : (
-            /* BACK FACE — Full Gold-Standard RichVocabCard */
-            <RichVocabCard
-              key={`${currentCard.id}-${idx}`}
-              word={currentCard}
-              isMastered={masteredSet.has(currentCard.id)}
-              savedFlashcard={savedCardId === currentCard.id}
-              noteText={wordNotes[currentCard.id] || ''}
-              onFlipBack={() => setFlipped(false)}
-              onToggleMastered={() => onToggleMastered(currentCard.id)}
-              onSaveNote={(txt) => onSaveNote(currentCard.id, txt)}
-              onOpenWritingPad={() => onOpenWritingPad(currentCard)}
-              onSaveFlashcard={() => onSaveFlashcard(currentCard)}
-            />
+            /* EXPANDED FULL DETAIL (only when user clicks "Xem chi tiết đầy đủ") */
+            <div className="space-y-2">
+              <div className="flex justify-end">
+                <button
+                  type="button"
+                  onClick={() => setShowFullDetail(false)}
+                  className="h-8 px-3 rounded-full bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] text-[12px] font-semibold text-[var(--sakura)] inline-flex items-center gap-1 cursor-pointer"
+                >
+                  <ChevronUp className="w-3.5 h-3.5" />
+                  <span>Thu gọn bản tóm tắt</span>
+                </button>
+              </div>
+              <RichVocabCard
+                key={`${currentCard.id}-${idx}`}
+                word={currentCard}
+                isMastered={masteredSet.has(currentCard.id)}
+                savedFlashcard={savedCardId === currentCard.id}
+                noteText={wordNotes[currentCard.id] || ''}
+                onFlipBack={() => {
+                  setShowFullDetail(false);
+                  setFlipped(false);
+                }}
+                onToggleMastered={() => onToggleMastered(currentCard.id)}
+                onSaveNote={(txt) => onSaveNote(currentCard.id, txt)}
+                onOpenWritingPad={() => onOpenWritingPad(currentCard)}
+                onSaveFlashcard={() => onSaveFlashcard(currentCard)}
+              />
+            </div>
           )}
 
           {/* Action / Navigation Bar */}
