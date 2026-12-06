@@ -134,7 +134,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                 <span>HSK 7–9 高等</span>
               </div>
               <h1 className="text-[24px] sm:text-[28px] font-bold tracking-tight leading-snug text-[var(--ink-primary)]">
-                Chào buổi học mới! Hôm nay luyện bài nào trước?
+                Bé iu ơi! Hôm nay hãy học thêm được nhiều bài nhé
               </h1>
               <p className="text-[14px] text-[var(--ink-secondary)] leading-relaxed">
                 Sẵn sàng <strong className="text-[var(--sakura)] tabular-nums">{vocabUnitsCount} Unit Từ vựng Tập 1–2</strong>,{' '}
