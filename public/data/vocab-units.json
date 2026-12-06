@@ -3,140 +3,268 @@
     "id": "unit-hsk79-tap1-u1",
     "bookId": "hsk79-tap1",
     "unitNumber": 1,
-    "title": "Tập 1 (上) · Unit 1 (第1单元)",
+    "title": "Tập 1 (上) · Unit 1 (第1单元 · Bản mẫu chuẩn 20 từ Phần 1)",
     "pageStart": 10,
     "words": [
       {
         "no": 1,
         "hanzi": "阿拉伯语",
-        "pinyin": "",
-        "pos": "",
-        "meaning": "Alaboyun.Arabic(language）",
+        "pinyin": "Ālābóyǔ",
+        "pos": "danh từ",
+        "meaning": "tiếng Ả Rập",
+        "meaningVi": "tiếng Ả Rập",
+        "meaningEn": "Arabic (language)",
         "collocations": "说阿拉伯语；学阿拉伯语",
         "collocationList": [
           {
-            "zh": "说阿拉伯语"
+            "zh": "说阿拉伯语",
+            "vi": "nói tiếng Ả Rập"
           },
           {
-            "zh": "学阿拉伯语"
+            "zh": "学阿拉伯语",
+            "vi": "học tiếng Ả Rập"
+          },
+          {
+            "zh": "阿拉伯语专业",
+            "vi": "chuyên ngành tiếng Ả Rập"
+          },
+          {
+            "zh": "翻译阿拉伯语",
+            "vi": "dịch tiếng Ả Rập"
           }
         ],
         "examples": [
           {
-            "zh": "在正式表达中，我们常常会用到“说阿拉伯语”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “说阿拉伯语”."
+            "zh": "阿拉伯语是联合国六种官方语言之一，使用人口遍布西亚和北非。",
+            "vi": "Tiếng Ả Rập là một trong sáu ngôn ngữ chính thức của Liên Hợp Quốc, có người sử dụng rộng khắp Tây Á và Bắc Phi."
+          },
+          {
+            "zh": "为了拓展中东地区的业务，他决定利用业余时间系统地学阿拉伯语。",
+            "vi": "Để mở rộng kinh doanh tại khu vực Trung Đông, anh ấy quyết định tranh thủ thời gian rảnh học tiếng Ả Rập một cách bài bản."
           }
         ],
         "synonyms": [
           {
-            "hanzi": "哎",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 1 (第1单元): “阿拉伯语” (Alaboyun.Arabic(language）) vs “哎” (aiint.)."
+            "hanzi": "阿语",
+            "pinyin": "Āyǔ",
+            "level": "Viết tắt",
+            "diff": "“阿语” là cách gọi viết tắt của “阿拉伯语”, thường gặp trong tên khoa/chuyên ngành đại học (như 阿语系, 阿语翻译) hoặc giao tiếp nội bộ; trong văn bản trang trọng hoặc khi lần đầu nhắc đến nên dùng đầy đủ “阿拉伯语”."
           }
-        ]
+        ],
+        "curated": true
       },
       {
         "no": 2,
         "hanzi": "哎",
-        "pinyin": "",
-        "pos": "",
-        "meaning": "aiint.",
-        "collocations": "",
-        "collocationList": [],
+        "pinyin": "āi",
+        "pos": "thán từ",
+        "meaning": "ơ, ôi, này (biểu thị ngạc nhiên, bất mãn hoặc gọi/nhắc nhở)",
+        "meaningVi": "ơ, ôi, này (tỏ ý ngạc nhiên, bất mãn hoặc dùng để gọi, nhắc nhở)",
+        "meaningEn": "conveying surprise/dissatisfaction; used as a reminder",
+        "collocations": "哎，你看；哎，怎么这么说；哎，别忘了",
+        "collocationList": [
+          {
+            "zh": "哎，你看",
+            "vi": "này, bạn xem kìa"
+          },
+          {
+            "zh": "哎，别忘了",
+            "vi": "này, đừng quên đấy"
+          },
+          {
+            "zh": "哎，怎么能这样",
+            "vi": "ơ, sao lại có thể như thế"
+          },
+          {
+            "zh": "哎，等一下",
+            "vi": "này, đợi một chút đã"
+          }
+        ],
         "examples": [
           {
-            "zh": "掌握“哎”的准确用法，对提升HSK7–9阅读与写作水平很有帮助。",
-            "vi": "Nắm chắc cách dùng của “哎” (aiint.) rất hữu ích cho Đọc & Viết HSK 7–9."
+            "zh": "哎，她怎么能这么说呢！明明不是你的错。",
+            "vi": "Ơ, sao cô ấy lại có thể nói như thế chứ! Rõ ràng đâu phải lỗi của bạn."
+          },
+          {
+            "zh": "哎，你看谁来了，那不是咱们大学时的班长吗？",
+            "vi": "Này, cậu nhìn xem ai đến kìa, kia chẳng phải lớp trưởng hồi đại học của bọn mình sao?"
           }
         ],
         "synonyms": [
           {
-            "hanzi": "哎呀",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 1 (第1单元): “哎” (aiint.) vs “哎呀” (aiya)."
+            "hanzi": "唉",
+            "pinyin": "ài",
+            "level": "HSK 7–9",
+            "diff": "Rất hay nhầm! “哎” (thanh 1: āi) dùng để gọi/nhắc ai đó hoặc tỏ ý bất ngờ, hơi bất mãn; còn “唉” (thanh 4: ài) mang âm điệu đi xuống, biểu thị tiếng thở dài buồn bã, tiếc nuối hay chán nản (唉，今天真倒霉！)."
+          },
+          {
+            "hanzi": "喂",
+            "pinyin": "wèi",
+            "level": "HSK 1",
+            "diff": "“喂” thường dùng khi gọi điện thoại (“Alo”) hoặc gọi người ở xa một cách hơi thẳng, ít thân mật; còn “哎” mềm mại, gần gũi hơn khi nhắc nhở hoặc thu hút sự chú ý của người quen."
           }
-        ]
+        ],
+        "curated": true
       },
       {
         "no": 3,
         "hanzi": "哎呀",
-        "pinyin": "",
-        "pos": "",
-        "meaning": "aiya",
-        "collocations": "",
-        "collocationList": [],
+        "pinyin": "āiyā",
+        "pos": "thán từ",
+        "meaning": "ôi chao, trời ơi, ái chà (tỏ ý ngạc nhiên, sốt ruột, tiếc nuối)",
+        "meaningVi": "ôi chao, trời ơi, ái chà (biểu thị ngạc nhiên, sốt ruột hoặc tiếc nuối)",
+        "meaningEn": "expressing surprise; expressing impatience, regret, etc.",
+        "collocations": "哎呀，太好了；哎呀，真可惜；哎呀，快点儿",
+        "collocationList": [
+          {
+            "zh": "哎呀，真可惜",
+            "vi": "ôi chao, tiếc quá đi mất"
+          },
+          {
+            "zh": "哎呀，忘了",
+            "vi": "trời ơi, quên mất rồi"
+          },
+          {
+            "zh": "哎呀，快点儿",
+            "vi": "ái chà, nhanh lên nào"
+          },
+          {
+            "zh": "哎呀，不得了",
+            "vi": "trời ơi, nguy to rồi"
+          }
+        ],
         "examples": [
           {
-            "zh": "掌握“哎呀”的准确用法，对提升HSK7–9阅读与写作水平很有帮助。",
-            "vi": "Nắm chắc cách dùng của “哎呀” (aiya) rất hữu ích cho Đọc & Viết HSK 7–9."
+            "zh": "哎呀！这个西瓜长得这么大啊，真少见！",
+            "vi": "Ôi chao! Quả dưa hấu này mọc to thế này cơ à, hiếm thấy thật đấy!"
+          },
+          {
+            "zh": "哎呀，又丢了一个球！再不集中精力就要输掉比赛了。",
+            "vi": "Trời ơi, lại để lọt thêm một quả nữa rồi! Không tập trung nữa là thua trận mất thôi."
           }
         ],
         "synonyms": [
           {
-            "hanzi": "哀求",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 1 (第1单元): “哎呀” (aiya) vs “哀求” (aiqiuvimplore)."
+            "hanzi": "天哪",
+            "pinyin": "tiān na",
+            "level": "HSK 6",
+            "diff": "“天哪” (Trời ơi!) biểu đạt mức độ kinh ngạc, choáng váng mạnh hơn nhiều so với “哎呀”; còn “哎呀” dùng linh hoạt hơn trong đời sống cho cả ngạc nhiên nhẹ, sốt ruột, đau nhẹ hoặc tiếc nuối."
+          },
+          {
+            "hanzi": "哎哟",
+            "pinyin": "āiyō",
+            "level": "Khẩu ngữ",
+            "diff": "“哎哟” đặc biệt hay dùng khi bất ngờ bị đau, giật mình hoặc than mệt (哎哟，好痛！); trong khi “哎呀” thiên nhiều về kinh ngạc, sốt ruột và tiếc nuối."
           }
-        ]
+        ],
+        "curated": true
       },
       {
         "no": 4,
         "hanzi": "哀求",
-        "pinyin": "",
-        "pos": "",
-        "meaning": "aiqiuvimplore",
+        "pinyin": "āiqiú",
+        "pos": "động từ",
+        "meaning": "van xin, cầu xin tha thiết, khẩn cầu",
+        "meaningVi": "van xin, cầu xin tha thiết, khẩn cầu",
+        "meaningEn": "implore",
         "collocations": "哀求着说；苦苦哀求",
         "collocationList": [
           {
-            "zh": "哀求着说"
+            "zh": "哀求着说",
+            "vi": "vừa van xin vừa nói"
           },
           {
-            "zh": "苦苦哀求"
+            "zh": "苦苦哀求",
+            "vi": "van xin tha thiết"
+          },
+          {
+            "zh": "低声哀求",
+            "vi": "nhỏ giọng van nài"
+          },
+          {
+            "zh": "百般哀求",
+            "vi": "hết lời van xin"
           }
         ],
         "examples": [
           {
-            "zh": "在正式表达中，我们常常会用到“哀求着说”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “哀求着说”."
+            "zh": "他苦苦哀求女朋友不要离开自己，承诺以后一定会改掉坏脾气。",
+            "vi": "Anh ấy van xin tha thiết bạn gái đừng rời bỏ mình, hứa sau này nhất định sẽ sửa tính nóng nảy."
+          },
+          {
+            "zh": "面对突如其来的变故，老人哀求着说希望能再宽限几天时间。",
+            "vi": "Trước biến cố bất ngờ, cụ già vừa van nài vừa nói hy vọng có thể nới rộng thêm vài ngày."
           }
         ],
         "synonyms": [
           {
-            "hanzi": "挨家挨户",
-            "pinyin": "aijia-aihufrom",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 1 (第1单元): “哀求” (aiqiuvimplore) vs “挨家挨户” (doortodoor)."
+            "hanzi": "请求",
+            "pinyin": "qǐngqiú",
+            "level": "HSK 4",
+            "diff": "“请求” là đề nghị, thỉnh cầu một cách lịch sự và bình đẳng (请求帮助/请求批准), không mang sắc thái bi thương; còn “哀求” mang màu sắc đau khổ, hạ mình cầu xin sự thương xót."
+          },
+          {
+            "hanzi": "恳求",
+            "pinyin": "kěnqiú",
+            "level": "HSK 6",
+            "diff": "“恳求” nhấn mạnh thái độ thành khẩn, tha thiết nhưng vẫn giữ được thể diện (恳求原谅); còn “哀求” (có chữ 哀 = bi ai) biểu đạt sự cầu xin trong cảnh cùng cực, đáng thương hơn hẳn."
+          },
+          {
+            "hanzi": "乞求",
+            "pinyin": "qǐqiú",
+            "level": "HSK 7–9",
+            "diff": "“乞求” nhấn mạnh sự cầu xin như người ăn xin, hạ thấp bản thân để xin ban ơn (乞求怜悯/乞求和平), đôi khi mang hàm ý chê trách; “哀求” tập trung vào vẻ đau buồn, van nài đầy cảm xúc."
           }
-        ]
+        ],
+        "antonyms": [
+          {
+            "hanzi": "命令",
+            "pinyin": "mìnglìng",
+            "meaningVi": "ra lệnh, bắt buộc (下达命令)"
+          },
+          {
+            "hanzi": "强迫",
+            "pinyin": "qiǎngpò",
+            "meaningVi": "cưỡng ép, ép buộc (强迫对方)"
+          }
+        ],
+        "curated": true
       },
       {
         "no": 5,
         "hanzi": "挨家挨户",
-        "pinyin": "aijia-aihufrom",
+        "pinyin": "āijiā-āihù",
         "pos": "thành ngữ",
-        "meaning": "doortodoor",
+        "meaning": "từng nhà một, đi khắp các hộ gia đình",
+        "meaningVi": "từng nhà một, đi khắp các hộ gia đình",
+        "meaningEn": "from door to door",
         "collocations": "挨家挨户询问；挨家挨户了解情况",
         "collocationList": [
           {
-            "zh": "挨家挨户通知",
-            "vi": "đi từng nhà thông báo"
+            "zh": "挨家挨户询问",
+            "vi": "hỏi thăm từng nhà một"
+          },
+          {
+            "zh": "挨家挨户了解情况",
+            "vi": "đến từng hộ tìm hiểu tình hình"
           },
           {
             "zh": "挨家挨户走访",
-            "vi": "đến từng hộ gia đình khảo sát"
+            "vi": "đi thăm hỏi từng hộ gia đình"
+          },
+          {
+            "zh": "挨家挨户通知",
+            "vi": "thông báo đến từng nhà"
           }
         ],
         "examples": [
           {
-            "zh": "社区志愿者挨家挨户上门提醒老人注意防寒保暖。",
-            "vi": "Tình nguyện viên khu phố đến từng nhà nhắc nhở người cao tuổi giữ ấm chống rét."
+            "zh": "台风来临前，社区工作人员挨家挨户通知居民做好防风准备。",
+            "vi": "Trước khi bão đổ bộ, nhân viên khu phố đi đến từng nhà thông báo cho cư dân chuẩn bị phòng chống gió bão."
           },
           {
-            "zh": "调查人员挨家挨户了解情况，收集了翔实的一手资料。",
-            "vi": "Nhân viên điều tra đi từng hộ tìm hiểu tình hình và thu thập được nguồn tư liệu thực tế đầy đủ."
+            "zh": "为了摸清留守老人的生活需求，志愿者们挨家挨户了解情况。",
+            "vi": "Để nắm rõ nhu cầu sinh hoạt của người cao tuổi neo đơn, các tình nguyện viên đã đến từng hộ tìm hiểu tình hình."
           }
         ],
         "synonyms": [
@@ -144,7 +272,13 @@
             "hanzi": "家家户户",
             "pinyin": "jiā jiā hù hù",
             "level": "HSK 5",
-            "diff": "“家家户户” là danh từ/chủ ngữ chỉ mọi gia đình (家家户户贴春联); “挨家挨户” là trạng ngữ chỉ hành động lần lượt đi qua từng nhà một."
+            "diff": "“家家户户” là cụm danh từ thường làm chủ ngữ chỉ mọi gia đình nói chung (家家户户贴春联); còn “挨家挨户” là thành ngữ làm trạng ngữ, nhấn mạnh hành động lần lượt đi qua từng nhà không bỏ sót."
+          },
+          {
+            "hanzi": "逐户",
+            "pinyin": "zhú hù",
+            "level": "HSK 7–9",
+            "diff": "“逐户” (từng hộ) rất ngắn gọn và đậm chất văn bản hành chính/báo cáo (逐户排查/逐户登记); còn “挨家挨户” sinh động, giàu hình ảnh hơn và dùng được trong cả văn nói lẫn văn viết."
           }
         ],
         "antonyms": [
@@ -153,417 +287,946 @@
             "pinyin": "zǒu mǎ guān huā",
             "meaningVi": "cưỡi ngựa xem hoa, khảo sát qua loa"
           }
-        ]
+        ],
+        "curated": true
       },
       {
         "no": 6,
         "hanzi": "癌",
-        "pinyin": "",
-        "pos": "",
-        "meaning": "áin.cancer",
+        "pinyin": "ái",
+        "pos": "danh từ",
+        "meaning": "ung thư (từ tố ghép tên các loại ung thư)",
+        "meaningVi": "ung thư (thường ghép tạo tên loại ung thư)",
+        "meaningEn": "cancer",
         "collocations": "胃癌；肺癌；致癌",
         "collocationList": [
           {
-            "zh": "胃癌"
+            "zh": "胃癌",
+            "vi": "ung thư dạ dày"
           },
           {
-            "zh": "肺癌"
+            "zh": "肺癌",
+            "vi": "ung thư phổi"
           },
           {
-            "zh": "致癌"
+            "zh": "致癌",
+            "vi": "gây ung thư"
+          },
+          {
+            "zh": "抗癌",
+            "vi": "chống ung thư"
           }
         ],
         "examples": [
           {
-            "zh": "在正式表达中，我们常常会用到“胃癌”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “胃癌”."
+            "zh": "长期吸烟不仅损害心血管，还会大幅增加患肺癌的风险。",
+            "vi": "Hút thuốc lâu dài không chỉ tổn hại tim mạch mà còn làm tăng mạnh nguy cơ mắc ung thư phổi."
+          },
+          {
+            "zh": "研究证实，反复高温油炸的食物中可能产生多种致癌物质。",
+            "vi": "Nghiên cứu xác nhận thực phẩm chiên đi chiên lại ở nhiệt độ cao có thể sinh ra nhiều chất gây ung thư."
           }
         ],
         "synonyms": [
           {
             "hanzi": "癌症",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 1 (第1单元): “癌” (áin.cancer) vs “癌症” (áizhengn.cancer)."
+            "pinyin": "áizhèng",
+            "level": "HSK 7–9",
+            "diff": "“癌” thường dùng làm từ tố ghép với bộ phận cơ thể hoặc động từ (肺癌, 胃癌, 致癌, 抗癌); còn “癌症” là danh từ 2 âm tiết đứng độc lập chỉ căn bệnh ung thư nói chung (治疗癌症, 预防癌症)."
+          },
+          {
+            "hanzi": "恶性肿瘤",
+            "pinyin": "èxìng zhǒngliú",
+            "level": "Y học",
+            "diff": "“恶性肿瘤” là thuật ngữ y học chuẩn xác chỉ khối u ác tính (rộng hơn “癌” một chút về mặt mô học), thường xuất hiện trong hồ sơ bệnh án và bài đọc khoa học HSK 7–9."
           }
-        ]
+        ],
+        "antonyms": [
+          {
+            "hanzi": "良性肿瘤",
+            "pinyin": "liángxìng zhǒngliú",
+            "meaningVi": "khối u lành tính"
+          }
+        ],
+        "curated": true
       },
       {
         "no": 7,
         "hanzi": "癌症",
-        "pinyin": "",
-        "pos": "",
-        "meaning": "áizhengn.cancer",
+        "pinyin": "áizhèng",
+        "pos": "danh từ",
+        "meaning": "bệnh ung thư",
+        "meaningVi": "bệnh ung thư",
+        "meaningEn": "cancer",
         "collocations": "治疗癌症；得（了）癌症",
         "collocationList": [
           {
-            "zh": "治疗癌症"
+            "zh": "治疗癌症",
+            "vi": "điều trị bệnh ung thư"
           },
           {
-            "zh": "得（了）癌症"
+            "zh": "得了癌症",
+            "vi": "mắc bệnh ung thư"
+          },
+          {
+            "zh": "早期癌症",
+            "vi": "ung thư giai đoạn sớm"
+          },
+          {
+            "zh": "癌症患者",
+            "vi": "bệnh nhân ung thư"
           }
         ],
         "examples": [
           {
-            "zh": "在正式表达中，我们常常会用到“治疗癌症”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “治疗癌症”."
+            "zh": "随着精准医疗的发展，许多早期癌症如今已经能够得到有效治疗。",
+            "vi": "Cùng với sự phát triển của y học chính xác, nhiều bệnh ung thư giai đoạn sớm hiện nay đã có thể được điều trị hiệu quả."
+          },
+          {
+            "zh": "得知自己得了癌症后，他并没有消沉，而是积极配合医生接受治疗。",
+            "vi": "Sau khi biết mình mắc bệnh ung thư, ông ấy không hề suy sụp mà tích cực phối hợp với bác sĩ để điều trị."
           }
         ],
         "synonyms": [
           {
-            "hanzi": "喉",
-            "pinyin": "ai",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 1 (第1单元): “癌症” (áizhengn.cancer) vs “喉” (expressing sadness or regret)."
+            "hanzi": "癌",
+            "pinyin": "ái",
+            "level": "HSK 7–9",
+            "diff": "“癌症” dùng độc lập khi nói chung về căn bệnh ung thư (预防癌症, 癌症患者); còn “癌” hay kết hợp trực tiếp thành danh từ chuyên biệt như 胃癌, 肝癌, 乳腺癌."
+          },
+          {
+            "hanzi": "绝症",
+            "pinyin": "juézhèng",
+            "level": "HSK 6",
+            "diff": "“绝症” chỉ bất kỳ căn bệnh nan y nào vô phương cứu chữa; trước đây nhiều người coi “癌症” là “绝症”, nhưng y học hiện đại đã chữa khỏi được nhiều dạng ung thư phát hiện sớm."
           }
-        ]
+        ],
+        "curated": true
       },
       {
         "no": 8,
-        "hanzi": "喉",
-        "pinyin": "ai",
-        "pos": "thán từ",
-        "meaning": "expressing sadness or regret",
-        "collocations": "医，今天真倒霉！",
-        "collocationList": [],
+        "hanzi": "艾滋病",
+        "pinyin": "àizībìng",
+        "pos": "danh từ",
+        "meaning": "bệnh AIDS (hội chứng suy giảm miễn dịch mắc phải)",
+        "meaningVi": "bệnh AIDS (hội chứng suy giảm miễn dịch mắc phải)",
+        "meaningEn": "AIDS",
+        "collocations": "治疗艾滋病；预防艾滋病",
+        "collocationList": [
+          {
+            "zh": "治疗艾滋病",
+            "vi": "điều trị bệnh AIDS"
+          },
+          {
+            "zh": "预防艾滋病",
+            "vi": "phòng ngừa bệnh AIDS"
+          },
+          {
+            "zh": "艾滋病病毒",
+            "vi": "virus HIV"
+          },
+          {
+            "zh": "艾滋病患者",
+            "vi": "bệnh nhân AIDS"
+          }
+        ],
         "examples": [
           {
-            "zh": "医，今天真倒霉！"
+            "zh": "每年12月1日是世界艾滋病日，旨在呼吁全社会共同关注并预防艾滋病。",
+            "vi": "Ngày 1 tháng 12 hằng năm là Ngày Thế giới phòng chống AIDS, nhằm kêu gọi toàn xã hội cùng quan tâm và phòng ngừa bệnh AIDS."
+          },
+          {
+            "zh": "科学普及告诉我们，日常握手、共餐并不会传播艾滋病病毒。",
+            "vi": "Kiến thức phổ cập khoa học cho thấy việc bắt tay hay dùng bữa chung hằng ngày hoàn toàn không lây truyền virus HIV."
           }
         ],
         "synonyms": [
           {
-            "hanzi": "爱不释手",
-            "pinyin": "aibushishoube",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 1 (第1单元): “喉” (expressing sadness or regret) vs “爱不释手” (so fond of sth.that one can hardly put it down)."
+            "hanzi": "获得性免疫缺陷综合征",
+            "pinyin": "huòdéxìng miǎnyì quēxiàn zōnghézhēng",
+            "level": "Y học",
+            "diff": "Đây là tên dịch nghĩa đầy đủ trong y khoa (Acquired Immunodeficiency Syndrome); còn “艾滋病” là cách gọi phiên âm ngắn gọn từ “AIDS”, dùng phổ biến trong báo chí và đời sống."
           }
-        ]
+        ],
+        "curated": true
       },
       {
         "no": 9,
-        "hanzi": "爱不释手",
-        "pinyin": "aibushishoube",
-        "pos": "thành ngữ",
-        "meaning": "so fond of sth.that one can hardly put it down",
-        "collocations": "对/让....",
+        "hanzi": "唉",
+        "pinyin": "ài",
+        "pos": "thán từ",
+        "meaning": "chao ôi, than ôi (thở dài, tỏ ý buồn bã hoặc tiếc nuối)",
+        "meaningVi": "chao ôi, than ôi (thở dài, biểu thị buồn bã hoặc tiếc nuối)",
+        "meaningEn": "expressing sadness or regret",
+        "collocations": "唉，今天真倒霉；唉声叹气",
         "collocationList": [
           {
-            "zh": "令人爱不释手",
-            "vi": "khiến người ta thích mê không rời tay"
+            "zh": "唉声叹气",
+            "vi": "than ngắn thở dài"
           },
           {
-            "zh": "对……爱不释手",
-            "vi": "mê mẩn (món đồ/cuốn sách) nào đó"
+            "zh": "唉，真倒霉",
+            "vi": "chao ôi, xui xẻo thật"
+          },
+          {
+            "zh": "唉，真可惜",
+            "vi": "than ôi, đáng tiếc quá"
+          },
+          {
+            "zh": "唉，没办法",
+            "vi": "chao ôi, đành chịu vậy"
           }
         ],
         "examples": [
           {
-            "zh": "这套设计精美的古籍绘本让每一位读者都爱不释手。",
-            "vi": "Bộ sách tranh cổ thiết kế tinh xảo này khiến độc giả nào cũng thích mê không nỡ rời tay."
+            "zh": "唉，今天真倒霉！刚出门就下大雨，还偏偏忘带伞了。",
+            "vi": "Chao ôi, hôm nay xui xẻo thật! Vừa ra khỏi cửa đã mưa to mà lại đúng lúc quên mang ô."
           },
           {
-            "zh": "他拿着刚买的新相机，反复把玩，简直爱不释手。",
-            "vi": "Anh ấy cầm chiếc máy ảnh mới mua ngắm nghía mãi, thật sự không nỡ đặt xuống."
+            "zh": "唉，要是当初多听取大家的意见，项目也不至于走到这一步。",
+            "vi": "Than ôi, giá mà lúc đầu chịu lắng nghe ý kiến mọi người hơn thì dự án đã chẳng đến nông nỗi này."
+          }
+        ],
+        "synonyms": [
+          {
+            "hanzi": "哎",
+            "pinyin": "āi",
+            "level": "HSK 7–9",
+            "diff": "“唉” (thanh 4: ài) luôn gắn với tiếng thở dài buồn bã, hối tiếc hoặc bất lực; trong khi “哎” (thanh 1: āi) thường dùng để gọi/nhắc nhở người khác hoặc biểu thị ngạc nhiên nhẹ."
+          },
+          {
+            "hanzi": "哎呀",
+            "pinyin": "āiyā",
+            "level": "HSK 7–9",
+            "diff": "“哎呀” mang cảm xúc đột ngột, sôi nổi (giật mình, sốt ruột, kinh ngạc); còn “唉” trầm lắng, chùng xuống như một tiếng thở dài cam chịu."
+          }
+        ],
+        "curated": true
+      },
+      {
+        "no": 10,
+        "hanzi": "爱不释手",
+        "pinyin": "àibúshìshǒu",
+        "pos": "thành ngữ",
+        "meaning": "thích mê, yêu thích đến mức không nỡ rời tay",
+        "meaningVi": "thích mê, yêu thích đến mức không nỡ rời tay",
+        "meaningEn": "be so fond of sth. that one can hardly put it down",
+        "collocations": "对……爱不释手；让……爱不释手",
+        "collocationList": [
+          {
+            "zh": "对……爱不释手",
+            "vi": "mê mẩn thứ gì không rời tay"
+          },
+          {
+            "zh": "让人爱不释手",
+            "vi": "khiến người ta thích mê"
+          },
+          {
+            "zh": "看得爱不释手",
+            "vi": "xem mê mẩn không nỡ bỏ xuống"
+          },
+          {
+            "zh": "玩得爱不释手",
+            "vi": "chơi mê say chẳng muốn rời"
+          }
+        ],
+        "examples": [
+          {
+            "zh": "他对新买的手机爱不释手，走到哪儿都要拿出来研究一番。",
+            "vi": "Cậu ấy thích mê chiếc điện thoại mới mua, đi tới đâu cũng lấy ra mày mò xem xét."
+          },
+          {
+            "zh": "这套融合了非遗工艺的文创茶具造型雅致，让许多游客爱不释手。",
+            "vi": "Bộ ấm trà sáng tạo kết hợp nghề thủ công di sản phi vật thể này có kiểu dáng thanh nhã, khiến nhiều du khách thích mê không nỡ rời tay."
           }
         ],
         "synonyms": [
           {
             "hanzi": "手不释卷",
             "pinyin": "shǒu bú shì juàn",
-            "level": "HSK 8",
-            "diff": "“手不释卷” chỉ riêng việc ham đọc sách không rời tay; “爱不释手” dùng cho mọi đồ vật, tác phẩm yêu thích."
+            "level": "HSK 7–9",
+            "diff": "“手不释卷” (tay không rời quyển sách) CHỈ dùng để khen người chăm chỉ ham đọc sách; còn “爱不释手” dùng cho mọi đồ vật mình yêu thích (sách, điện thoại, tranh ảnh, đồ thủ công…)."
+          },
+          {
+            "hanzi": "爱如珍宝",
+            "pinyin": "ài rú zhēnbǎo",
+            "level": "HSK 7–9",
+            "diff": "“爱如珍宝” nhấn mạnh sự trân quý, nâng niu như báu vật (có thể dùng cho cả người lẫn vật); “爱不释手” chỉ dùng cho đồ vật cầm nắm được và nhấn mạnh cảm giác thích thú muốn cầm ngắm mãi."
           },
           {
             "hanzi": "非常喜欢",
-            "pinyin": "fēi cháng xǐ huan",
+            "pinyin": "fēicháng xǐhuan",
             "level": "HSK 2",
-            "diff": "Khẩu ngữ cơ bản; “爱不释手” tạo hình ảnh sinh động hơn nhiều trong bài thi viết."
+            "diff": "“非常喜欢” là cách nói phổ thông dùng cho mọi đối tượng; khi miêu tả đồ vật hay tác phẩm cuốn hút trong bài viết/nói HSK 7–9, thay bằng “爱不释手” sẽ giàu hình ảnh và ăn điểm hơn nhiều."
           }
         ],
         "antonyms": [
           {
-            "hanzi": "弃如敝屣",
-            "pinyin": "qì rú bì xǐ",
-            "meaningVi": "vứt bỏ không thương tiếc như chiếc giày rách"
+            "hanzi": "不屑一顾",
+            "pinyin": "bú xiè yí gù",
+            "meaningVi": "khinh thường, không thèm liếc nhìn"
           },
           {
-            "hanzi": "厌恶",
-            "pinyin": "yàn wù",
-            "meaningVi": "chán ghét, ghê tởm"
+            "hanzi": "弃如敝屣",
+            "pinyin": "qì rú bì xǐ",
+            "meaningVi": "vứt bỏ không tiếc (như vứt đôi giày rách)"
           }
-        ]
+        ],
+        "curated": true
       },
       {
         "no": 11,
         "hanzi": "爱理不理",
-        "pinyin": "",
-        "pos": "cụm 4 chữ",
-        "meaning": "Từ vựng trọng tâm HSK 7–9",
-        "collocations": "里aill-bulibe cool/standoffish对....爱理不理",
+        "pinyin": "àilǐ-bùlǐ",
+        "pos": "thành ngữ",
+        "meaning": "lạnh nhạt, hờ hững, làm ngơ chẳng thèm để ý",
+        "meaningVi": "lạnh nhạt, hờ hững, chẳng thèm tiếp lời",
+        "meaningEn": "be cool/standoffish",
+        "collocations": "对……爱理不理",
         "collocationList": [
           {
-            "zh": "对人爱理不理",
-            "vi": "lạnh nhạt hờ hững với mọi người"
+            "zh": "对……爱理不理",
+            "vi": "tỏ thái độ lạnh nhạt với ai"
           },
           {
-            "zh": "一副爱理不理的样子",
-            "vi": "bộ dạng phớt lờ chẳng buồn tiếp lời"
+            "zh": "态度爱理不理",
+            "vi": "thái độ hờ hững, bất cần"
+          },
+          {
+            "zh": "爱理不理地回答",
+            "vi": "trả lời một cách miễn cưỡng"
+          },
+          {
+            "zh": "爱理不理的样子",
+            "vi": "vẻ mặt thờ ơ chẳng thèm để ý"
           }
         ],
         "examples": [
           {
-            "zh": "那个服务员对顾客的要求爱理不理的，结果被投诉了。",
-            "vi": "Nhân viên phục vụ kia cứ phớt lờ yêu cầu của khách nên cuối cùng bị khiếu nại."
+            "zh": "他今天对我爱理不理的，是不是我昨天说错什么话惹他不高兴了？",
+            "vi": "Hôm nay cậu ấy cứ lạnh nhạt chẳng thèm tiếp lời mình, hay là hôm qua mình nói sai gì khiến cậu ấy phật lòng?"
           },
           {
-            "zh": "他对人总是爱理不理，大家都渐渐跟他保持了距离。",
-            "vi": "Anh ta lúc nào cũng tỏ vẻ lạnh nhạt với mọi người nên ai cũng dần giữ khoảng cách."
+            "zh": "这家店的服务员对顾客总是爱理不理，难怪回头客越来越少。",
+            "vi": "Nhân viên cửa hàng này lúc nào cũng tỏ thái độ hờ hững với khách, thảo nào khách quay lại ngày càng ít."
           }
         ],
         "synonyms": [
           {
-            "hanzi": "冷淡",
-            "pinyin": "lěng dàn",
-            "level": "HSK 5",
-            "diff": "“冷淡” là tính từ chung chỉ sự lạnh nhạt; “爱理不理” miêu tả rất rõ hành vi giao tiếp khi người khác nói mà cố tình làm ngơ."
-          },
-          {
             "hanzi": "不理不睬",
             "pinyin": "bù lǐ bù cǎi",
-            "level": "HSK 7",
-            "diff": "“不理不睬” là hoàn toàn không thèm để ý; “爱理不理” là lúc thèm đáp lúc không, thái độ khinh khỉnh."
+            "level": "HSK 6",
+            "diff": "“不理不睬” mức độ mạnh hơn — hoàn toàn phớt lờ, không thèm trả lời hay nhìn tới; còn “爱理不理” là kiểu thích thì đáp qua loa, không thích thì mặc kệ, tạo cảm giác kiêu kỳ hoặc khó chịu."
+          },
+          {
+            "hanzi": "冷淡",
+            "pinyin": "lěngdàn",
+            "level": "HSK 5",
+            "diff": "“冷淡” dùng rộng hơn cho cả thái độ con người, tình cảm lẫn thị trường (态度冷淡, 市场冷淡); còn “爱理不理” mang sắc thái khẩu ngữ sinh động, chỉ riêng thái độ tiếp xúc giữa người với người."
           }
         ],
         "antonyms": [
           {
-            "hanzi": "热情周到",
-            "pinyin": "rè qíng zhōu dào",
-            "meaningVi": "nhiệt tình chu đáo"
+            "hanzi": "热情洋溢",
+            "pinyin": "rèqíng yángyì",
+            "meaningVi": "nhiệt tình tràn đầy, nồng hậu"
           },
           {
-            "hanzi": "平易近人",
-            "pinyin": "píng yì jìn rén",
-            "meaningVi": "hòa nhã dễ gần"
+            "hanzi": "彬彬有礼",
+            "pinyin": "bīn bīn yǒu lǐ",
+            "meaningVi": "lịch thiệp, nhã nhặn lễ phép"
           }
-        ]
+        ],
+        "curated": true
       },
       {
         "no": 12,
         "hanzi": "爱面子",
-        "pinyin": "di",
-        "pos": "",
-        "meaning": "mianzi have a strong sense of“face”",
-        "collocations": "他是一个很爱面子的人，做什么事",
-        "collocationList": [],
+        "pinyin": "ài miànzi",
+        "pos": "cụm động từ",
+        "meaning": "sĩ diện, coi trọng thể diện",
+        "meaningVi": "sĩ diện, rất coi trọng thể diện",
+        "meaningEn": "have a strong sense of \"face\"",
+        "collocations": "很爱面子；爱面子的人",
+        "collocationList": [
+          {
+            "zh": "很爱面子",
+            "vi": "rất sĩ diện"
+          },
+          {
+            "zh": "爱面子的人",
+            "vi": "người hay sĩ diện"
+          },
+          {
+            "zh": "太爱面子",
+            "vi": "quá coi trọng thể diện"
+          },
+          {
+            "zh": "因为爱面子",
+            "vi": "vì sĩ diện mà…"
+          }
+        ],
         "examples": [
           {
-            "zh": "他是一个很爱面子的人，做什么事"
+            "zh": "他是一个很爱面子的人，做什么事都喜欢争第一，绝不肯轻易认输。",
+            "vi": "Anh ấy là người rất sĩ diện, làm việc gì cũng thích tranh hạng nhất, quyết không chịu nhận thua dễ dàng."
+          },
+          {
+            "zh": "批评下属时最好私下沟通，毕竟大家都爱面子，当众指责反而适得其反。",
+            "vi": "Khi phê bình cấp dưới tốt nhất nên trao đổi riêng, dù sao ai cũng coi trọng thể diện, trách mắng trước đám đông ngược lại sẽ phản tác dụng."
           }
         ],
         "synonyms": [
           {
-            "hanzi": "爱惜",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 1 (第1单元): “爱面子” (mianzi have a strong sense of“face”) vs “爱惜” (dixivcherish)."
+            "hanzi": "好面子",
+            "pinyin": "hào miànzi",
+            "level": "HSK 7–9",
+            "diff": "Nghĩa gần như tương đương (lưu ý “好” đọc thanh 4: hào = ham thích). “爱面子” rất tự nhiên trong lời nói hằng ngày; “好面子” hơi nhấn mạnh bản tính ham giữ thể diện, hay gặp trong phân tích tâm lý hoặc bài viết xã hội."
+          },
+          {
+            "hanzi": "要强",
+            "pinyin": "yàoqiáng",
+            "level": "HSK 6",
+            "diff": "“要强” thiên về ý chí tự trọng, không chịu thua kém trong học tập/công việc (thường mang nghĩa tích cực); còn “爱面子” thiên về sợ mất mặt trước người khác, đôi khi dẫn đến làm quá sức hoặc ngại nhận sai."
           }
-        ]
+        ],
+        "antonyms": [
+          {
+            "hanzi": "厚脸皮",
+            "pinyin": "hòu liǎnpí",
+            "meaningVi": "mặt dày, không biết ngại"
+          },
+          {
+            "hanzi": "不拘小节",
+            "pinyin": "bù jū xiǎojié",
+            "meaningVi": "phóng khoáng, không câu nệ tiểu tiết"
+          }
+        ],
+        "curated": true
       },
       {
         "no": 13,
         "hanzi": "爱惜",
-        "pinyin": "",
-        "pos": "",
-        "meaning": "dixivcherish",
+        "pinyin": "àixī",
+        "pos": "động từ",
+        "meaning": "quý trọng, trân trọng, giữ gìn",
+        "meaningVi": "quý trọng, trân trọng, giữ gìn cẩn thận",
+        "meaningEn": "cherish",
         "collocations": "爱惜粮食；爱惜身体",
         "collocationList": [
           {
-            "zh": "爱惜粮食"
+            "zh": "爱惜粮食",
+            "vi": "quý trọng lương thực"
           },
           {
-            "zh": "爱惜身体"
+            "zh": "爱惜身体",
+            "vi": "giữ gìn sức khỏe"
+          },
+          {
+            "zh": "爱惜时间",
+            "vi": "quý trọng thời gian"
+          },
+          {
+            "zh": "爱惜羽毛",
+            "vi": "giữ gìn danh tiếng (nghĩa bóng)"
           }
         ],
         "examples": [
           {
-            "zh": "在正式表达中，我们常常会用到“爱惜粮食”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “爱惜粮食”."
+            "zh": "从小父母就教育我们要爱惜粮食，每一粒米都来之不易。",
+            "vi": "Từ nhỏ cha mẹ đã dạy chúng tôi phải quý trọng lương thực, từng hạt gạo đều không dễ gì có được."
+          },
+          {
+            "zh": "工作再忙也要爱惜身体，切忌长期熬夜透支健康。",
+            "vi": "Công việc có bận đến đâu cũng phải giữ gìn sức khỏe, tuyệt đối đừng thức khuya triền miên làm hao tổn thân thể."
           }
         ],
         "synonyms": [
           {
-            "hanzi": "碍事",
-            "pinyin": "ail/shibeinthe",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 1 (第1单元): “爱惜” (dixivcherish) vs “碍事” (way)."
+            "hanzi": "珍惜",
+            "pinyin": "zhēnxī",
+            "level": "HSK 4",
+            "diff": "“珍惜” chủ yếu đi với đối tượng trừu tượng, quý giá dễ mất (珍惜机会, 珍惜友谊, 珍惜青春); còn “爱惜” nhấn mạnh nâng niu, không nỡ lãng phí hay làm tổn hại, dùng tốt cho cả vật cụ thể lẫn sức khỏe, thanh danh (爱惜粮食, 爱惜公物, 爱惜身体)."
+          },
+          {
+            "hanzi": "爱护",
+            "pinyin": "àihù",
+            "level": "HSK 4",
+            "diff": "“爱护” mang nghĩa yêu thương, che chở và bảo vệ không để bị phá hoại (爱护儿童, 爱护环境, 爱护公物); còn “爱惜” nổi bật sắc thái “tiếc” — sợ lãng phí, uổng công."
           }
-        ]
+        ],
+        "antonyms": [
+          {
+            "hanzi": "糟蹋",
+            "pinyin": "zāotà",
+            "meaningVi": "phá hoại, lãng phí phung phí (糟蹋粮食)"
+          },
+          {
+            "hanzi": "挥霍",
+            "pinyin": "huīhuò",
+            "meaningVi": "tiêu xài hoang phí (挥霍无度)"
+          }
+        ],
+        "curated": true
       },
       {
         "no": 14,
         "hanzi": "碍事",
-        "pinyin": "ail/shibeinthe",
-        "pos": "",
-        "meaning": "way",
-        "collocations": "谁把桌子放到楼道里了？走着真碍事！",
-        "collocationList": [],
+        "pinyin": "ài//shì",
+        "pos": "động từ ly hợp",
+        "meaning": "vướng víu, cản trở; đáng ngại (khi dùng phủ định)",
+        "meaningVi": "vướng víu, cản trở; gây trở ngại",
+        "meaningEn": "be in the way",
+        "collocations": "走着真碍事；碍你什么事；不碍事",
+        "collocationList": [
+          {
+            "zh": "走着真碍事",
+            "vi": "đi lại vướng víu quá"
+          },
+          {
+            "zh": "碍你什么事",
+            "vi": "cản trở gì đến bạn đâu"
+          },
+          {
+            "zh": "不碍事",
+            "vi": "không sao đâu, không đáng ngại"
+          },
+          {
+            "zh": "放在这儿碍事",
+            "vi": "để ở đây vướng lối quá"
+          }
+        ],
         "examples": [
           {
-            "zh": "谁把桌子放到楼道里了？走着真碍事！"
+            "zh": "谁把桌子放到楼道里了？大家进出走着真碍事！",
+            "vi": "Ai đặt cái bàn ra ngoài hành lang thế? Mọi người đi lại thật sự rất vướng víu!"
+          },
+          {
+            "zh": "你推我干吗？我在这儿站着碍你什么事了？",
+            "vi": "Anh đẩy tôi làm gì? Tôi đứng ở đây có cản trở gì đến anh đâu?"
+          },
+          {
+            "zh": "医生检查后说只是轻微擦伤，不碍事，按时涂药很快就能好。",
+            "vi": "Bác sĩ kiểm tra xong bảo chỉ là trầy xước nhẹ, không đáng ngại, bôi thuốc đúng giờ là mau khỏi thôi."
           }
         ],
         "synonyms": [
           {
-            "hanzi": "安定",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 1 (第1单元): “碍事” (way) vs “安定” (andingadj.stable)."
+            "hanzi": "妨碍",
+            "pinyin": "fáng'ài",
+            "level": "HSK 5",
+            "diff": "“妨碍” là động từ văn viết mang trực tiếp tân ngữ phía sau (妨碍交通, 妨碍工作); còn “碍事” là động từ ly hợp khẩu ngữ, không nối tân ngữ trực tiếp mà tách ra ở giữa (碍你什么事) hoặc dùng riêng “不碍事” nghĩa là “không sao đâu”."
+          },
+          {
+            "hanzi": "挡路",
+            "pinyin": "dǎnglù",
+            "level": "Khẩu ngữ",
+            "diff": "“挡路” chỉ riêng việc chắn ngang đường đi; còn “碍事” rộng hơn, chỉ mọi sự vướng víu, cản trở công việc hoặc sinh hoạt."
           }
-        ]
+        ],
+        "antonyms": [
+          {
+            "hanzi": "方便",
+            "pinyin": "fāngbiàn",
+            "meaningVi": "thuận tiện, tiện lợi"
+          },
+          {
+            "hanzi": "顺手",
+            "pinyin": "shùnshǒu",
+            "meaningVi": "thuận tay, dễ thao tác"
+          }
+        ],
+        "curated": true
       },
       {
         "no": 15,
         "hanzi": "安定",
-        "pinyin": "",
-        "pos": "",
-        "meaning": "andingadj.stable",
-        "collocations": "安定的生活；情绪安定",
+        "pinyin": "āndìng",
+        "pos": "tính từ · động từ",
+        "meaning": "ổn định, yên ổn (tính từ); làm yên lòng, ổn định (động từ)",
+        "meaningVi": "ổn định, yên ổn; làm yên lòng, ổn định cục diện",
+        "meaningEn": "stable; stabilize",
+        "collocations": "安定的生活；情绪安定；安定人心；安定局面",
         "collocationList": [
           {
-            "zh": "安定的生活"
+            "zh": "安定的生活",
+            "vi": "cuộc sống yên ổn"
           },
           {
-            "zh": "情绪安定"
+            "zh": "情绪安定",
+            "vi": "tâm trạng ổn định"
+          },
+          {
+            "zh": "安定人心",
+            "vi": "làm yên lòng người"
+          },
+          {
+            "zh": "安定局面",
+            "vi": "ổn định cục diện"
           }
         ],
         "examples": [
           {
-            "zh": "在正式表达中，我们常常会用到“安定的生活”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “安定的生活”."
+            "zh": "历经多年漂泊后，他终于在这座安静的小城过上了安定的生活。",
+            "vi": "Sau nhiều năm bôn ba, cuối cùng anh ấy cũng có được cuộc sống yên ổn tại thành phố nhỏ thanh bình này."
+          },
+          {
+            "zh": "危机发生后，政府第一时间公开真实信息，有效起到了安定人心的作用。",
+            "vi": "Sau khi khủng hoảng xảy ra, chính phủ lập tức công khai thông tin xác thực, phát huy hiệu quả tác dụng làm yên lòng dân."
           }
         ],
         "synonyms": [
           {
-            "hanzi": "安抚",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 1 (第1单元): “安定” (andingadj.stable) vs “安抚” (anfu)."
+            "hanzi": "稳定",
+            "pinyin": "wěndìng",
+            "level": "HSK 5",
+            "diff": "“稳定” dùng rộng nhất cho kinh tế, giá cả, công việc, tính chất hóa học (物价稳定, 收入稳定); còn “安定” tập trung vào đời sống, trật tự xã hội và lòng người yên bình không biến loạn (社会安定, 安定人心)."
+          },
+          {
+            "hanzi": "安稳",
+            "pinyin": "ānwěn",
+            "level": "HSK 7–9",
+            "diff": "“安稳” chỉ làm tính từ, thiên về cảm giác êm ấm, ngủ ngon hoặc sống không sóng gió (睡得安稳, 过得安稳); còn “安定” có thể làm động từ mang tân ngữ như “安定人心, 安定局面”."
           }
-        ]
+        ],
+        "antonyms": [
+          {
+            "hanzi": "动荡",
+            "pinyin": "dòngdàng",
+            "meaningVi": "biến động, bất ổn (局势动荡)"
+          },
+          {
+            "hanzi": "混乱",
+            "pinyin": "hùnluàn",
+            "meaningVi": "hỗn loạn, rối ren (秩序混乱)"
+          }
+        ],
+        "curated": true
       },
       {
         "no": 16,
         "hanzi": "安抚",
-        "pinyin": "",
-        "pos": "",
-        "meaning": "anfu",
-        "collocations": "",
-        "collocationList": [],
+        "pinyin": "ānfǔ",
+        "pos": "động từ",
+        "meaning": "xoa dịu, trấn an, vỗ về",
+        "meaningVi": "xoa dịu, trấn an, vỗ về",
+        "meaningEn": "pacify",
+        "collocations": "安抚情绪；安抚孩子",
+        "collocationList": [
+          {
+            "zh": "安抚情绪",
+            "vi": "xoa dịu cảm xúc"
+          },
+          {
+            "zh": "安抚孩子",
+            "vi": "dỗ dành, vỗ về trẻ nhỏ"
+          },
+          {
+            "zh": "安抚民心",
+            "vi": "trấn an lòng dân"
+          },
+          {
+            "zh": "安抚受惊的人",
+            "vi": "trấn an người đang hoảng sợ"
+          }
+        ],
         "examples": [
           {
-            "zh": "掌握“安抚”的准确用法，对提升HSK7–9阅读与写作水平很有帮助。",
-            "vi": "Nắm chắc cách dùng của “安抚” (anfu) rất hữu ích cho Đọc & Viết HSK 7–9."
+            "zh": "妈妈轻轻唱起摇篮曲，耐心地安抚一直在哭闹的孩子。",
+            "vi": "Người mẹ khẽ hát bài hát ru, kiên nhẫn vỗ về đứa bé đang khóc mãi không thôi."
+          },
+          {
+            "zh": "航班因天气原因延误后，航空公司及时派员安抚滞留旅客的情绪。",
+            "vi": "Sau khi chuyến bay bị hoãn do thời tiết, hãng hàng không kịp thời cử nhân viên xoa dịu tâm trạng hành khách bị mắc kẹt."
           }
         ],
         "synonyms": [
           {
-            "hanzi": "安眠药",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 1 (第1单元): “安抚” (anfu) vs “安眠药” (anmianyaon.sleepingpill)."
+            "hanzi": "安慰",
+            "pinyin": "ānwèi",
+            "level": "HSK 4",
+            "diff": "“安慰” dùng thân mật hàng ngày để an ủi người buồn bã hay thất bại (安慰朋友); còn “安抚” trang trọng hơn, thường là bề trên, cha mẹ hoặc tổ chức xoa dịu sự kích động, bất mãn hay hoảng loạn (安抚情绪, 安抚群众)."
+          },
+          {
+            "hanzi": "抚慰",
+            "pinyin": "fǔwèi",
+            "level": "HSK 7–9",
+            "diff": "“抚慰” giàu chất văn học và cảm xúc, hay dùng cho nỗi đau tinh thần sâu sắc (抚慰心灵, 抚慰伤痛); còn “安抚” thiên về hành động xử lý tình huống để đối phương bình tĩnh lại."
           }
-        ]
+        ],
+        "antonyms": [
+          {
+            "hanzi": "激怒",
+            "pinyin": "jīnù",
+            "meaningVi": "chọc giận, làm nổi nóng"
+          },
+          {
+            "hanzi": "煽动",
+            "pinyin": "shāndòng",
+            "meaningVi": "kích động, xúi giục (煽动情绪)"
+          }
+        ],
+        "curated": true
       },
       {
         "no": 17,
         "hanzi": "安眠药",
-        "pinyin": "",
-        "pos": "",
-        "meaning": "anmianyaon.sleepingpill",
+        "pinyin": "ānmiányào",
+        "pos": "danh từ",
+        "meaning": "thuốc ngủ",
+        "meaningVi": "thuốc ngủ",
+        "meaningEn": "sleeping pill",
         "collocations": "一片安眠药；不能随便吃安眠药",
         "collocationList": [
           {
-            "zh": "一片安眠药"
+            "zh": "一片安眠药",
+            "vi": "một viên thuốc ngủ"
           },
           {
-            "zh": "不能随便吃安眠药"
+            "zh": "吃安眠药",
+            "vi": "uống thuốc ngủ"
+          },
+          {
+            "zh": "服用安眠药",
+            "vi": "sử dụng thuốc ngủ (trang trọng)"
+          },
+          {
+            "zh": "依赖安眠药",
+            "vi": "phụ thuộc vào thuốc ngủ"
           }
         ],
         "examples": [
           {
-            "zh": "在正式表达中，我们常常会用到“一片安眠药”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “一片安眠药”."
+            "zh": "医生反复叮嘱，失眠时不能随便吃安眠药，必须严格遵照医嘱。",
+            "vi": "Bác sĩ dặn đi dặn lại rằng khi mất ngủ không được tùy tiện uống thuốc ngủ mà phải tuân thủ nghiêm ngặt chỉ định của bác sĩ."
+          },
+          {
+            "zh": "按说他刚才吃了安眠药，现在应该能安稳地睡几个小时了。",
+            "vi": "Đúng lý ra anh ấy vừa uống thuốc ngủ xong thì giờ hẳn đã có thể ngủ yên vài tiếng rồi."
           }
         ],
         "synonyms": [
           {
-            "hanzi": "安宁",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 1 (第1单元): “安眠药” (anmianyaon.sleepingpill) vs “安宁” (anningadj.peaceful,calm)."
+            "hanzi": "催眠药",
+            "pinyin": "cuīmiányào",
+            "level": "Y học",
+            "diff": "“催眠药” là thuật ngữ dược học chuẩn trong y văn; còn “安眠药” là tên gọi thông dụng nhất trong giao tiếp hằng ngày và đề thi HSK."
+          },
+          {
+            "hanzi": "镇静剂",
+            "pinyin": "zhènjìngjì",
+            "level": "HSK 7–9",
+            "diff": "“镇静剂” là thuốc an thần nói chung, tác dụng làm dịu hệ thần kinh căng thẳng chứ không chỉ chuyên dùng để gây ngủ như “安眠药”."
           }
-        ]
+        ],
+        "antonyms": [
+          {
+            "hanzi": "兴奋剂",
+            "pinyin": "xīngfènjì",
+            "meaningVi": "chất kích thích, thuốc kích thích"
+          },
+          {
+            "hanzi": "提神药",
+            "pinyin": "tíshényào",
+            "meaningVi": "thuốc giúp tỉnh táo"
+          }
+        ],
+        "curated": true
       },
       {
         "no": 18,
         "hanzi": "安宁",
-        "pinyin": "",
-        "pos": "",
-        "meaning": "anningadj.peaceful,calm",
+        "pinyin": "ānníng",
+        "pos": "tính từ",
+        "meaning": "yên bình, thanh bình, an yên",
+        "meaningVi": "yên bình, thanh bình, an yên",
+        "meaningEn": "peaceful, calm",
         "collocations": "世界安宁；安宁的村庄",
         "collocationList": [
           {
-            "zh": "世界安宁"
+            "zh": "世界安宁",
+            "vi": "thế giới thanh bình"
           },
           {
-            "zh": "安宁的村庄"
+            "zh": "安宁的村庄",
+            "vi": "ngôi làng yên bình"
+          },
+          {
+            "zh": "内心安宁",
+            "vi": "tâm hồn an yên"
+          },
+          {
+            "zh": "不得安宁",
+            "vi": "không được yên ổn"
           }
         ],
         "examples": [
           {
-            "zh": "在正式表达中，我们常常会用到“世界安宁”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “世界安宁”."
+            "zh": "远离城市的喧嚣，这座群山环抱的安宁小村庄让人流连忘返。",
+            "vi": "Rời xa sự ồn ào phố thị, ngôi làng nhỏ yên bình giữa vòng tay núi non này khiến người ta lưu luyến chẳng muốn rời."
+          },
+          {
+            "zh": "无论外界环境多么浮躁，保持内心的安宁才能做出理智的判断。",
+            "vi": "Dù môi trường bên ngoài có xô bồ đến đâu, giữ được sự an yên trong nội tâm mới có thể đưa ra phán đoán sáng suốt."
           }
         ],
         "synonyms": [
           {
-            "hanzi": "安心",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 1 (第1单元): “安宁” (anningadj.peaceful,calm) vs “安心” (anxinadj.at ease/peace)."
+            "hanzi": "安静",
+            "pinyin": "ānjìng",
+            "level": "HSK 3",
+            "diff": "“安静” chỉ đơn giản là im ắng, không có tiếng ồn (教室很安静); còn “安宁” sâu sắc hơn, nhấn mạnh trạng thái hòa bình, ổn định, tâm trí hay môi trường không bị bất an quấy rối (社会安宁, 内心安宁)."
+          },
+          {
+            "hanzi": "宁静",
+            "pinyin": "níngjìng",
+            "level": "HSK 6",
+            "diff": "“宁静” thiên về vẻ đẹp tĩnh lặng, thanh tịnh của cảnh vật (宁静的夜晚, 宁静的湖面); còn “安宁” hay gắn với đời sống, gia đình, xã hội và sự bình an trong tâm hồn (给家人一个安宁的家)."
           }
-        ]
+        ],
+        "antonyms": [
+          {
+            "hanzi": "喧嚣",
+            "pinyin": "xuānxiāo",
+            "meaningVi": "ồn ào, náo nhiệt xô bồ"
+          },
+          {
+            "hanzi": "动乱",
+            "pinyin": "dòngluàn",
+            "meaningVi": "biến loạn, bất ổn (社会动乱)"
+          }
+        ],
+        "curated": true
+      },
+      {
+        "no": 19,
+        "hanzi": "安稳",
+        "pinyin": "ānwěn",
+        "pos": "tính từ",
+        "meaning": "êm ấm, yên ổn, bình yên vững vàng",
+        "meaningVi": "êm ấm, yên ổn, bình yên vững vàng",
+        "meaningEn": "smooth and steady",
+        "collocations": "睡得安稳；安稳的生活",
+        "collocationList": [
+          {
+            "zh": "睡得安稳",
+            "vi": "ngủ yên giấc, ngủ ngon lành"
+          },
+          {
+            "zh": "安稳的生活",
+            "vi": "cuộc sống êm ấm, yên ổn"
+          },
+          {
+            "zh": "过得安稳",
+            "vi": "sống yên bình, không sóng gió"
+          },
+          {
+            "zh": "安稳落地",
+            "vi": "hạ cánh êm ái / ổn thỏa"
+          }
+        ],
+        "examples": [
+          {
+            "zh": "卸下了压在心头多日的重担，她昨晚终于睡了一个安稳觉。",
+            "vi": "Trút bỏ được gánh nặng đè trong lòng suốt nhiều ngày, tối qua cô ấy cuối cùng cũng ngủ được một giấc thật yên bình."
+          },
+          {
+            "zh": "比起充满风险的高薪创业，他更向往一家人平平安安、安稳度日的生活。",
+            "vi": "So với việc khởi nghiệp lương cao đầy rủi ro, anh ấy hướng tới cuộc sống cả nhà bình an, sống yên ổn qua ngày hơn."
+          }
+        ],
+        "synonyms": [
+          {
+            "hanzi": "平稳",
+            "pinyin": "píngwěn",
+            "level": "HSK 5",
+            "diff": "“平稳” chỉ chuyển động, tốc độ hay xu hướng đều đặn không trồi sụt mạnh (经济平稳增长, 飞机平稳降落); còn “安稳” thiên về cảm nhận của con người về giấc ngủ và cuộc sống yên ấm không biến cố."
+          },
+          {
+            "hanzi": "踏实",
+            "pinyin": "tāshi",
+            "level": "HSK 5",
+            "diff": "“踏实” nhấn mạnh cảm giác vững tâm vì có cơ sở chắc chắn (心里踏实) hoặc tác phong làm việc cần mẫn; “安稳” nhấn mạnh trạng thái yên tĩnh, ổn định kéo dài."
+          }
+        ],
+        "antonyms": [
+          {
+            "hanzi": "动荡",
+            "pinyin": "dòngdàng",
+            "meaningVi": "bất ổn, chao đảo (动荡不安)"
+          },
+          {
+            "hanzi": "忐忑",
+            "pinyin": "tǎntè",
+            "meaningVi": "thấp thỏm, bồn chồn không yên"
+          }
+        ],
+        "curated": true
       },
       {
         "no": 20,
         "hanzi": "安心",
-        "pinyin": "",
-        "pos": "",
-        "meaning": "anxinadj.at ease/peace",
+        "pinyin": "ānxīn",
+        "pos": "tính từ",
+        "meaning": "yên tâm, an tâm",
+        "meaningVi": "yên tâm, an tâm",
+        "meaningEn": "at ease/peace",
         "collocations": "让人安心；感到安心",
         "collocationList": [
           {
-            "zh": "让人安心"
+            "zh": "让人安心",
+            "vi": "khiến người ta yên tâm"
           },
           {
-            "zh": "感到安心"
+            "zh": "感到安心",
+            "vi": "cảm thấy an tâm"
+          },
+          {
+            "zh": "安心学习",
+            "vi": "yên tâm học tập"
+          },
+          {
+            "zh": "安心养病",
+            "vi": "yên tâm dưỡng bệnh"
           }
         ],
         "examples": [
           {
-            "zh": "在正式表达中，我们常常会用到“让人安心”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “让人安心”."
+            "zh": "你在医院安心养病，家里的开支和琐事我来想办法处理。",
+            "vi": "Em cứ yên tâm dưỡng bệnh ở bệnh viện, chi tiêu và việc lặt vặt trong nhà cứ để anh lo liệu."
+          },
+          {
+            "zh": "看到孩子发来平安抵达的消息，父母悬着的心终于感到安心了。",
+            "vi": "Thấy con nhắn tin đã đến nơi bình an, nỗi lo treo lơ lửng trong lòng cha mẹ cuối cùng cũng được an tâm."
           }
         ],
         "synonyms": [
           {
-            "hanzi": "阿拉伯语",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 1 (第1单元): “安心” (anxinadj.at ease/peace) vs “阿拉伯语” (Alaboyun.Arabic(language）)."
+            "hanzi": "放心",
+            "pinyin": "fàngxīn",
+            "level": "HSK 3",
+            "diff": "“放心” nghĩa là bỏ xuống nỗi lo về một người hay việc cụ thể (我对你很放心 / 请放心); còn “安心” nhấn mạnh tâm trí bình ổn để chuyên tâm làm việc khác — ta nói “安心工作 / 安心学习” chứ không nói “放心工作”."
+          },
+          {
+            "hanzi": "踏实",
+            "pinyin": "tāshi",
+            "level": "HSK 5",
+            "diff": "“踏实” nghiêng về khẩu ngữ, diễn tả cảm giác vững bụng, chắc chắn sau khi đã có sự đảm bảo (听了你的话，我心里踏实多了); “安心” dùng phổ biến cả khi khuyên nhủ người khác chuyên tâm làm việc."
           }
-        ]
+        ],
+        "antonyms": [
+          {
+            "hanzi": "担心",
+            "pinyin": "dānxīn",
+            "meaningVi": "lo lắng, bận lòng"
+          },
+          {
+            "hanzi": "提心吊胆",
+            "pinyin": "tí xīn diào dǎn",
+            "meaningVi": "nơm nớp lo sợ, bất an"
+          }
+        ],
+        "curated": true
       }
     ],
     "exercises": [
@@ -888,20 +1551,8 @@
             "zh": "拜托她照顾一下儿孩子"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“拜托你一件事”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “拜托你一件事”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "扳",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “拜托” (baituovrequest(sb.to do sth.）) vs “扳” (banvpull;win back)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 62,
@@ -918,20 +1569,8 @@
             "zh": "扳回一局"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“扳动开关”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “扳动开关”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "颁布",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “扳” (banvpull;win back) vs “颁布” (banbuvpromulgate)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 63,
@@ -948,20 +1587,8 @@
             "zh": "颁布获奖结果"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“颁布法律”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “颁布法律”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "颁发",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “颁布” (banbuvpromulgate) vs “颁发” (banfa)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 64,
@@ -971,20 +1598,8 @@
         "meaning": "banfa",
         "collocations": "",
         "collocationList": [],
-        "examples": [
-          {
-            "zh": "掌握“颁发”的准确用法，对提升HSK7–9阅读与写作水平很有帮助。",
-            "vi": "Nắm chắc cách dùng của “颁发” (banfa) rất hữu ích cho Đọc & Viết HSK 7–9."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "颁奖",
-            "pinyin": "ban/jianggive",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “颁发” (banfa) vs “颁奖” (out an award)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 65,
@@ -1001,20 +1616,8 @@
             "zh": "校长给我颁过奖"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“给冠军颁奖”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “给冠军颁奖”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "斑点",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “颁奖” (out an award) vs “斑点” (bandiann.speckle)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 66,
@@ -1031,20 +1634,8 @@
             "zh": "小斑点"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“许多斑点”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “许多斑点”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "搬迁",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “斑点” (bandiann.speckle) vs “搬迁” (banqian)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 67,
@@ -1054,20 +1645,8 @@
         "meaning": "banqian",
         "collocations": "",
         "collocationList": [],
-        "examples": [
-          {
-            "zh": "掌握“搬迁”的准确用法，对提升HSK7–9阅读与写作水平很有帮助。",
-            "vi": "Nắm chắc cách dùng của “搬迁” (banqian) rất hữu ích cho Đọc & Viết HSK 7–9."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "板块",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “搬迁” (banqian) vs “板块” (bankudin.section;plate)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 68,
@@ -1084,20 +1663,8 @@
             "zh": "板块运动"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“词语学习板块”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “词语学习板块”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "办不到",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “板块” (bankudin.section;plate) vs “办不到” (banbiantiann.halfthe sky)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 69,
@@ -1114,20 +1681,8 @@
             "zh": "妇女能顶半边天"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“灯光照亮了半边天”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “灯光照亮了半边天”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "半边天",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “办不到” (banbiantiann.halfthe sky) vs “半边天” (banchongn.halfa game;half-court)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 70,
@@ -1144,20 +1699,8 @@
             "zh": "踢半场"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“上半场比赛”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “上半场比赛”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "半场",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “半边天” (banchongn.halfa game;half-court) vs “半场” (bandaon.peninsula)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 71,
@@ -1171,20 +1714,8 @@
             "zh": "阿拉伯半岛"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“阿拉伯半岛”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “阿拉伯半岛”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "半岛",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “半场” (bandaon.peninsula) vs “半岛” (Từ vựng trọng tâm HSK 7–9)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 72,
@@ -1198,20 +1729,8 @@
             "zh": "半路"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“半路”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “半路”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "半途而废",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “半岛” (Từ vựng trọng tâm HSK 7–9) vs “半途而废” (bantu'érfeigiveuphalfway)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 75,
@@ -1226,14 +1745,7 @@
             "zh": "做事情不能半途而废，坚持就是胜利。"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "半信半疑",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “半途而废” (bantu'érfeigiveuphalfway) vs “半信半疑” (banxin-banyinotquiteconvinced)."
-          }
-        ]
+        "synonyms": []
       },
       {
         "no": 76,
@@ -1248,14 +1760,7 @@
             "zh": "我对他的话半信半疑。"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "半真半假",
-            "pinyin": "banzhen-banjiahalf",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “半信半疑” (banxin-banyinotquiteconvinced) vs “半真半假” (trueand halffalse)."
-          }
-        ]
+        "synonyms": []
       },
       {
         "no": 77,
@@ -1270,14 +1775,7 @@
             "zh": "他的话半真半假，不能全信。"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "扮",
-            "pinyin": "banvdisguise",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “半真半假” (trueand halffalse) vs “扮” (oneselfas)."
-          }
-        ]
+        "synonyms": []
       },
       {
         "no": 78,
@@ -1294,20 +1792,8 @@
             "zh": "扮成了老太太"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“女扮男装”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “女扮男装”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "伴",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “扮” (oneselfas) vs “伴” (banvaccompany)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 79,
@@ -1324,20 +1810,8 @@
             "zh": "伴着歌声"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“相伴”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “相伴”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "伴随",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “伴” (banvaccompany) vs “伴随” (bansufvaccompany,follow)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 81,
@@ -1354,20 +1828,8 @@
             "zh": "伴随左右"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“伴随着欢乐的歌声”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “伴随着欢乐的歌声”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "伴奏",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “伴随” (bansufvaccompany,follow) vs “伴奏” (banzou)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 82,
@@ -1377,20 +1839,8 @@
         "meaning": "banzou",
         "collocations": "",
         "collocationList": [],
-        "examples": [
-          {
-            "zh": "掌握“伴奏”的准确用法，对提升HSK7–9阅读与写作水平很有帮助。",
-            "vi": "Nắm chắc cách dùng của “伴奏” (banzou) rất hữu ích cho Đọc & Viết HSK 7–9."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "帮手",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “伴奏” (banzou) vs “帮手” (bangshoun.helper)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 83,
@@ -1407,20 +1857,8 @@
             "zh": "找帮手"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“好帮手”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “好帮手”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "绑",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “帮手” (bangshoun.helper) vs “绑” (bangvbind)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 84,
@@ -1437,20 +1875,8 @@
             "zh": "绑紧绳子"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“绑起来”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “绑起来”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "绑架",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “绑” (bangvbind) vs “绑架” (bangjiavkidnap)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 86,
@@ -1467,20 +1893,8 @@
             "zh": "绑架者"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“被绑架”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “被绑架”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "榜样",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “绑架” (bangjiavkidnap) vs “榜样” (bängyangn.goodexample)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 87,
@@ -1497,20 +1911,8 @@
             "zh": "我们学习的榜样"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“好榜样”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “好榜样”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "棒球",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “榜样” (bängyangn.goodexample) vs “棒球” (bangqiun.baseball)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 88,
@@ -1527,20 +1929,8 @@
             "zh": "棒球比赛"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“打棒球”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “打棒球”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "磅",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “棒球” (bangqiun.baseball) vs “磅” (bangm.pound)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 89,
@@ -1557,20 +1947,8 @@
             "zh": "体重减了十磅"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“一磅糖”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “一磅糖”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "包袱",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “磅” (bangm.pound) vs “包袱” (baofun.(mental)burden)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 90,
@@ -1587,20 +1965,8 @@
             "zh": "成为包被"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“沉重的心理包袱”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “沉重的心理包袱”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "包容",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “包袱” (baofun.(mental)burden) vs “包容” (baorong)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 91,
@@ -1610,20 +1976,8 @@
         "meaning": "baorong",
         "collocations": "",
         "collocationList": [],
-        "examples": [
-          {
-            "zh": "掌握“包容”的准确用法，对提升HSK7–9阅读与写作水平很有帮助。",
-            "vi": "Nắm chắc cách dùng của “包容” (baorong) rất hữu ích cho Đọc & Viết HSK 7–9."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "包扎",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “包容” (baorong) vs “包扎” (baoza)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 92,
@@ -1633,20 +1987,8 @@
         "meaning": "baoza",
         "collocations": "",
         "collocationList": [],
-        "examples": [
-          {
-            "zh": "掌握“包扎”的准确用法，对提升HSK7–9阅读与写作水平很有帮助。",
-            "vi": "Nắm chắc cách dùng của “包扎” (baoza) rất hữu ích cho Đọc & Viết HSK 7–9."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "剥",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “包扎” (baoza) vs “剥” (bao)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 93,
@@ -1656,20 +1998,8 @@
         "meaning": "bao",
         "collocations": "",
         "collocationList": [],
-        "examples": [
-          {
-            "zh": "掌握“剥”的准确用法，对提升HSK7–9阅读与写作水平很有帮助。",
-            "vi": "Nắm chắc cách dùng của “剥” (bao) rất hữu ích cho Đọc & Viết HSK 7–9."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "煲",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “剥” (bao) vs “煲” (bao)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 94,
@@ -1679,20 +2009,8 @@
         "meaning": "bao",
         "collocations": "",
         "collocationList": [],
-        "examples": [
-          {
-            "zh": "掌握“煲”的准确用法，对提升HSK7–9阅读与写作水平很有帮助。",
-            "vi": "Nắm chắc cách dùng của “煲” (bao) rất hữu ích cho Đọc & Viết HSK 7–9."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "饱和",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “煲” (bao) vs “饱和” (baohé)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 95,
@@ -1702,20 +2020,8 @@
         "meaning": "baohé",
         "collocations": "",
         "collocationList": [],
-        "examples": [
-          {
-            "zh": "掌握“饱和”的准确用法，对提升HSK7–9阅读与写作水平很有帮助。",
-            "vi": "Nắm chắc cách dùng của “饱和” (baohé) rất hữu ích cho Đọc & Viết HSK 7–9."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "宝库",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “饱和” (baohé) vs “宝库” (baokun.treasury)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 97,
@@ -1732,20 +2038,8 @@
             "zh": "艺术宝库"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“知识宝库”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “知识宝库”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "宝藏",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “宝库” (baokun.treasury) vs “宝藏” (baozangn.treasure)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 98,
@@ -1762,20 +2056,8 @@
             "zh": "寻找宝藏"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“地下宝藏”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “地下宝藏”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "保管",
-            "pinyin": "baoguanvtakefor",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “宝藏” (baozangn.treasure) vs “保管” (safekeeping;assure)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 99,
@@ -1792,20 +2074,8 @@
             "zh": "保管能学会"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“保管工具”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “保管工具”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "保姆",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “保管” (safekeeping;assure) vs “保姆” (baomun.nanny)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 100,
@@ -1822,20 +2092,8 @@
             "zh": "找一个保姆"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“临时保姆”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “临时保姆”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "拜托",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 2 (第2单元): “保姆” (baomun.nanny) vs “拜托” (baituovrequest(sb.to do sth.）)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       }
     ],
     "exercises": [
@@ -2128,20 +2386,8 @@
             "zh": "暴躁的脾气"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“性格暴躁”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “性格暴躁”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "曝光",
-            "pinyin": "bao//guangmake",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “暴躁” (baozaoadj.irritable) vs “曝光” (public,laybare)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 122,
@@ -2158,20 +2404,8 @@
             "zh": "被媒体曝光"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“公开曝光”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “公开曝光”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "爆冷门",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “曝光” (public,laybare) vs “爆冷门” (Từ vựng trọng tâm HSK 7–9)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 123,
@@ -2186,14 +2420,7 @@
             "zh": "门bao léngménproduce an unexpected result这场比赛大爆冷门。"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "爆满",
-            "pinyin": "baoman",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “爆冷门” (Từ vựng trọng tâm HSK 7–9) vs “爆满” (v(of a theatre, stadium,etc.) be filled to capacity)."
-          }
-        ]
+        "synonyms": []
       },
       {
         "no": 124,
@@ -2210,20 +2437,8 @@
             "zh": "观众"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“天天爆满”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “天天爆满”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "爆竹",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “爆满” (v(of a theatre, stadium,etc.) be filled to capacity) vs “爆竹” (baozhun.firecracker)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 125,
@@ -2240,20 +2455,8 @@
             "zh": "爆竹声"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“放爆竹”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “放爆竹”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "卑鄙",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “爆竹” (baozhun.firecracker) vs “卑鄙” (beibiadj.mean,dirty)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 126,
@@ -2270,20 +2473,8 @@
             "zh": "卑鄙的手段"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“卑部的行为”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “卑部的行为”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "悲哀",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “卑鄙” (beibiadj.mean,dirty) vs “悲哀” (bei'aiadj.sad,grieved)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 127,
@@ -2300,20 +2491,8 @@
             "zh": "悲哀的一生"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“感到悲哀”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “感到悲哀”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "悲观",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “悲哀” (bei'aiadj.sad,grieved) vs “悲观” (Từ vựng trọng tâm HSK 7–9)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 128,
@@ -2332,14 +2511,7 @@
             "zh": "见beiguanadjpessimistic悲观情绪"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "有悲欢离合",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “悲观” (Từ vựng trọng tâm HSK 7–9) vs “有悲欢离合” (0)."
-          }
-        ]
+        "synonyms": []
       },
       {
         "no": 129,
@@ -2358,14 +2530,7 @@
             "zh": "悲痛beitongadj.grieved深感悲痛"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "悲痛",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “有悲欢离合” (0) vs “悲痛” (beitongadj.grieved)."
-          }
-        ]
+        "synonyms": []
       },
       {
         "no": 0,
@@ -2382,20 +2547,8 @@
             "zh": "令人悲痛的消息"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“深感悲痛”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “深感悲痛”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "碑",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “悲痛” (beitongadj.grieved) vs “碑” (bein.upright stone tablet,stela)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 130,
@@ -2412,20 +2565,8 @@
             "zh": "纪念碑"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“石碑”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “石碑”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "贝壳",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “碑” (bein.upright stone tablet,stela) vs “贝壳” (beikén.shell)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 132,
@@ -2442,20 +2583,8 @@
             "zh": "寻找贝壳"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“海边的贝壳”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “海边的贝壳”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "就备好课了",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “贝壳” (beikén.shell) vs “就备好课了” (，)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 133,
@@ -2469,20 +2598,8 @@
             "zh": "就等开学了"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“就等开学了”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “就等开学了”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "备受",
-            "pinyin": "beishouvreceivea",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “就备好课了” (，) vs “备受” (great dealof)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 134,
@@ -2502,20 +2619,8 @@
             "zh": "备受关注"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“备受欢迎”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “备受欢迎”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "备用",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “备受” (great dealof) vs “备用” (beiyongvreserve,standby)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 135,
@@ -2532,20 +2637,8 @@
             "zh": "备用衣物"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“备用材料”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “备用材料”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "背面",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “备用” (beiyongvreserve,standby) vs “背面” (beimiann.back)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 136,
@@ -2562,20 +2655,8 @@
             "zh": "照片背面"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“海报的背面”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “海报的背面”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "背叛",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “背面” (beimiann.back) vs “背叛” (beipanvbetray)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 137,
@@ -2592,20 +2673,8 @@
             "zh": "背叛国家"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“背叛朋友”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “背叛朋友”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "背诵",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “背叛” (beipanvbetray) vs “背诵” (beisongvrecite)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 138,
@@ -2622,20 +2691,8 @@
             "zh": "背诵诗歌"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“背诵课文”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “背诵课文”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "被捕",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “背诵” (beisongvrecite) vs “被捕” (140)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 139,
@@ -2657,14 +2714,7 @@
             "zh": "奔波benbovrush about四处奔波"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "奔波",
-            "pinyin": "benbovrush",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “被捕” (140) vs “奔波” (about)."
-          }
-        ]
+        "synonyms": []
       },
       {
         "no": 140,
@@ -2684,20 +2734,8 @@
             "zh": "为生活奔波"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“四处奔波”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “四处奔波”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "奔赴",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “奔波” (about) vs “奔赴” (benfuvrushto)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 141,
@@ -2714,20 +2752,8 @@
             "zh": "奔赴前线"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“奔赴战场”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “奔赴战场”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "本分",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “奔赴” (benfuvrushto) vs “本分” (benfenn.one's duty)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 142,
@@ -2744,20 +2770,8 @@
             "zh": "教书育人是老师的本分"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“尽本分”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “尽本分”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "本钱",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “本分” (benfenn.one's duty) vs “本钱” (benqiann.capital,principal)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 4,
@@ -2774,20 +2788,8 @@
             "zh": "开公司的本钱"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“有本钱”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “有本钱”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "本色",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “本钱” (benqiann.capital,principal) vs “本色” (Từ vựng trọng tâm HSK 7–9)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 145,
@@ -2806,14 +2808,7 @@
             "zh": "色bensen.inherentqualities,truefeatures英雄本色"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "本性",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “本色” (Từ vựng trọng tâm HSK 7–9) vs “本性” (Từ vựng trọng tâm HSK 7–9)."
-          }
-        ]
+        "synonyms": []
       },
       {
         "no": 146,
@@ -2832,14 +2827,7 @@
             "zh": "生benxingn.innate nature他的本性不坏"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "本意",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “本性” (Từ vựng trọng tâm HSK 7–9) vs “本意” (bényin.originalintention)."
-          }
-        ]
+        "synonyms": []
       },
       {
         "no": 147,
@@ -2854,14 +2842,7 @@
             "zh": "我的本意是想帮助你，不需要就算了。"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "本着",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “本意” (bényin.originalintention) vs “本着” (benzheprep.inline with)."
-          }
-        ]
+        "synonyms": []
       },
       {
         "no": 8,
@@ -2878,20 +2859,8 @@
             "zh": "本着友好合作的原则"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“本着为人民服务的精神”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “本着为人民服务的精神”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "奔",
-            "pinyin": "benvgo",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “本着” (benzheprep.inline with) vs “奔” (straight towards;(of one's age)approach)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 149,
@@ -2905,20 +2874,8 @@
             "zh": "他顺着小路直奔那座山"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“他顺着小路直奔那座山”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “他顺着小路直奔那座山”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "他是奔",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “奔” (straight towards;(of one's age)approach) vs “他是奔” (60)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 150,
@@ -2932,20 +2889,8 @@
             "zh": "岁的人了"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“岁的人了”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “岁的人了”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "笨蛋",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “他是奔” (60) vs “笨蛋” (bendann.idiot)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 0,
@@ -2962,20 +2907,8 @@
             "zh": "大笨蛋"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“一群笨蛋”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “一群笨蛋”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "崩溃",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “笨蛋” (bendann.idiot) vs “崩溃” (bengkuivcollapse)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 151,
@@ -2992,20 +2925,8 @@
             "zh": "精神崩溃"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“大坝崩溃”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “大坝崩溃”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "绷",
-            "pinyin": "beng",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “崩溃” (bengkuivcollapse) vs “绷” (vstretch tight,strain;(ofa dress,a piece of cloth,etc.)tight)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 152,
@@ -3019,20 +2940,8 @@
             "zh": "把绳子绷紧"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“把绳子绷紧”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “把绳子绷紧”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "这件衣服有点儿小",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “绷” (vstretch tight,strain;(ofa dress,a piece of cloth,etc.)tight) vs “这件衣服有点儿小” (，)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 153,
@@ -3046,20 +2955,8 @@
             "zh": "绷在身上很难受"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“绷在身上很难受”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “绷在身上很难受”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "绷带",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “这件衣服有点儿小” (，) vs “绷带” (bengdain.bandage)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 154,
@@ -3076,20 +2973,8 @@
             "zh": "干净的绷带"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“用绷带包扎”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “用绷带包扎”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "蹦",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “绷带” (bengdain.bandage) vs “蹦” (bengvjump)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 155,
@@ -3106,20 +2991,8 @@
             "zh": "蹦来蹦去"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“蹦起来”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “蹦起来”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "逼近",
-            "pinyin": "bijinvpress",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “蹦” (bengvjump) vs “逼近” (on towards,approach)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 156,
@@ -3139,20 +3012,8 @@
             "zh": "温度已逼"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“逼近敌人”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “逼近敌人”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "逼迫",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “逼近” (on towards,approach) vs “逼迫” (bipovforce)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 157,
@@ -3169,20 +3030,8 @@
             "zh": "逼迫别人"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“在敌人的逼迫下”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “在敌人的逼迫下”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "逼真",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “逼迫” (bipovforce) vs “逼真” (bizhenadj.lifelike)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 158,
@@ -3199,20 +3048,8 @@
             "zh": "演得很逼真"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“画得十分逼真”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “画得十分逼真”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "鼻涕",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “逼真” (bizhenadj.lifelike) vs “鼻涕” (bitin.snot)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 159,
@@ -3229,20 +3066,8 @@
             "zh": "擦鼻涕"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“流鼻涕”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “流鼻涕”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "比比皆是",
-            "pinyin": "bibi-jieshicanbeseen",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “鼻涕” (bitin.snot) vs “比比皆是” (everywhere)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 0,
@@ -3257,14 +3082,7 @@
             "zh": "好人好事比比皆是。"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "暴躁",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 3 (第3单元): “比比皆是” (everywhere) vs “暴躁” (baozaoadj.irritable)."
-          }
-        ]
+        "synonyms": []
       }
     ],
     "exercises": [
@@ -3525,20 +3343,8 @@
             "zh": "编造理由"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“编造故事”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “编造故事”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "鞭策",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “编造” (out of imagination;fabricate) vs “鞭策” (biancevspuron)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 182,
@@ -3553,14 +3359,7 @@
             "zh": "不断鞭策自己努力学习。"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "鞭炮",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “鞭策” (biancevspuron) vs “鞭炮” (bianpao)."
-          }
-        ]
+        "synonyms": []
       },
       {
         "no": 183,
@@ -3570,20 +3369,8 @@
         "meaning": "bianpao",
         "collocations": "",
         "collocationList": [],
-        "examples": [
-          {
-            "zh": "掌握“鞭炮”的准确用法，对提升HSK7–9阅读与写作水平很有帮助。",
-            "vi": "Nắm chắc cách dùng của “鞭炮” (bianpao) rất hữu ích cho Đọc & Viết HSK 7–9."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "贬值",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “鞭炮” (bianpao) vs “贬值” (bianzhi)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 184,
@@ -3593,20 +3380,8 @@
         "meaning": "bianzhi",
         "collocations": "",
         "collocationList": [],
-        "examples": [
-          {
-            "zh": "掌握“贬值”的准确用法，对提升HSK7–9阅读与写作水平很有帮助。",
-            "vi": "Nắm chắc cách dùng của “贬值” (bianzhi) rất hữu ích cho Đọc & Viết HSK 7–9."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "变革",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “贬值” (bianzhi) vs “变革” (biangévtransform)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 185,
@@ -3623,20 +3398,8 @@
             "zh": "历史变革"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“社会变革”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “社会变革”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "变幻莫测",
-            "pinyin": "bianhuan-moceso",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “变革” (biangévtransform) vs “变幻莫测” (changeable as to be unpredictable)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 186,
@@ -3653,20 +3416,8 @@
             "zh": "变"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“天气变幻莫测”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “天气变幻莫测”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "变迁",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “变幻莫测” (changeable as to be unpredictable) vs “变迁” (Từ vựng trọng tâm HSK 7–9)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 187,
@@ -3685,14 +3436,7 @@
             "zh": "王bianqianvchange时代变迁"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "变异",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “变迁” (Từ vựng trọng tâm HSK 7–9) vs “变异” (bianyivmutate)."
-          }
-        ]
+        "synonyms": []
       },
       {
         "no": 188,
@@ -3709,20 +3453,8 @@
             "zh": "病毒变异"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“植物变异”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “植物变异”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "变质",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “变异” (bianyivmutate) vs “变质” (bian//zh）deteriorate)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 189,
@@ -3739,20 +3471,8 @@
             "zh": "不能吃变了质的蛋糕"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“变质的食物”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “变质的食物”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "便道",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “变质” (bian//zh）deteriorate) vs “便道” (biandao)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 190,
@@ -3762,20 +3482,8 @@
         "meaning": "biandao",
         "collocations": "",
         "collocationList": [],
-        "examples": [
-          {
-            "zh": "掌握“便道”的准确用法，对提升HSK7–9阅读与写作水平很有帮助。",
-            "vi": "Nắm chắc cách dùng của “便道” (biandao) rất hữu ích cho Đọc & Viết HSK 7–9."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "便捷",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “便道” (biandao) vs “便捷” (Từ vựng trọng tâm HSK 7–9)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 192,
@@ -3789,20 +3497,8 @@
             "zh": "便利店"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“便利店”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “便利店”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "遍布",
-            "pinyin": "bianbuvspread",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “便捷” (Từ vựng trọng tâm HSK 7–9) vs “遍布” (all over)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 194,
@@ -3819,20 +3515,8 @@
             "zh": "遍布全身"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“遍布全国”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “遍布全国”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "辨别",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “遍布” (all over) vs “辨别” (bianbié)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 195,
@@ -3842,20 +3526,8 @@
         "meaning": "bianbié",
         "collocations": "",
         "collocationList": [],
-        "examples": [
-          {
-            "zh": "掌握“辨别”的准确用法，对提升HSK7–9阅读与写作水平很有帮助。",
-            "vi": "Nắm chắc cách dùng của “辨别” (bianbié) rất hữu ích cho Đọc & Viết HSK 7–9."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "辨认",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “辨别” (bianbié) vs “辨认” (bianrenvidentify)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 196,
@@ -3872,20 +3544,8 @@
             "zh": "辨认不清"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“辨认凶手”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “辨认凶手”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "辩",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “辨认” (bianrenvidentify) vs “辩” (bianvargue)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 197,
@@ -3900,14 +3560,7 @@
             "zh": "真理越辩越明。"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "辩护",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “辩” (bianvargue) vs “辩护” (bianhuv.defend)."
-          }
-        ]
+        "synonyms": []
       },
       {
         "no": 198,
@@ -3924,20 +3577,8 @@
             "zh": "辩护律师"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“为....辩护”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “为....辩护”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "辩解",
-            "pinyin": "bianjievmake",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “辩护” (bianhuv.defend) vs “辩解” (an explanation,try to defend oneself)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 199,
@@ -3951,20 +3592,8 @@
             "zh": "不要为你的错误行为辩"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“不要为你的错误行为辩”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “不要为你的错误行为辩”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "辫子",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “辩解” (an explanation,try to defend oneself) vs “辫子” (bianzin.braid)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 200,
@@ -3981,20 +3610,8 @@
             "zh": "两条长长的辨子"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“扎辨子”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “扎辨子”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "标",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “辫子” (bianzin.braid) vs “标” (biaovmark)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 201,
@@ -4011,20 +3628,8 @@
             "zh": "标出生词"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“标价”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “标价”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "标榜",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “标” (biaovmark) vs “标榜” (biaobängvadvocate,advertise;boast,praise excessively)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 202,
@@ -4041,20 +3646,8 @@
             "zh": "自我标榜"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“标榜自由”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “标榜自由”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "标本",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “标榜” (biaobängvadvocate,advertise;boast,praise excessively) vs “标本” (biaobenn.specimen)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 203,
@@ -4071,20 +3664,8 @@
             "zh": "植物标本"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“制作标本”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “制作标本”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "标签",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “标本” (biaobenn.specimen) vs “标签” (biaoqiann.label)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 204,
@@ -4101,20 +3682,8 @@
             "zh": "价格标签"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“贴标签”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “贴标签”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "标示",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “标签” (biaoqiann.label) vs “标示” (biaoshiv.mark,indicate)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 205,
@@ -4131,20 +3700,8 @@
             "zh": "用.....标示"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“标示距离”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “标示距离”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "标语",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “标示” (biaoshiv.mark,indicate) vs “标语” (biaoyun.slogan)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 206,
@@ -4161,20 +3718,8 @@
             "zh": "写标语"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“一条标语”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “一条标语”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "标致",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “标语” (biaoyun.slogan) vs “标致” (biao·zhiadj.(usuallyofwomen)beautiful)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 207,
@@ -4191,20 +3736,8 @@
             "zh": "漂亮标致"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“长得很标致”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “长得很标致”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "升",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “标致” (biao·zhiadj.(usuallyofwomen)beautiful) vs “升” (biaoshengv（of price,amount,etc.)skyrocket)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 208,
@@ -4221,20 +3754,8 @@
             "zh": "股价一路飙升"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“价格升”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “价格升”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "表白",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “升” (biaoshengv（of price,amount,etc.)skyrocket) vs “表白” (bidobaivprofess)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 209,
@@ -4251,20 +3772,8 @@
             "zh": "向...表白"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“表白爱意”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “表白爱意”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "表决",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “表白” (bidobaivprofess) vs “表决” (bidojuévvote)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 210,
@@ -4281,20 +3790,8 @@
             "zh": "举手表决"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“表决通过”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “表决通过”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "表述",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “表决” (bidojuévvote) vs “表述” (bidoshuvformulate)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 211,
@@ -4311,20 +3808,8 @@
             "zh": "表述得很清楚"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“表述看法”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “表述看法”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "表率",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “表述” (bidoshuvformulate) vs “表率” (bidoshuain.example)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 212,
@@ -4341,20 +3826,8 @@
             "zh": "起表率作用"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“做表率”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “做表率”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "处理",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “表率” (bidoshuain.example) vs “处理” (Từ vựng trọng tâm HSK 7–9)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 213,
@@ -4368,20 +3841,8 @@
             "zh": "表彰"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“表彰”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “表彰”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "憋",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “处理” (Từ vựng trọng tâm HSK 7–9) vs “憋” (bievholdback)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 215,
@@ -4398,20 +3859,8 @@
             "zh": "憋着一口气"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“憋住不说”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “憋住不说”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "别具匠心",
-            "pinyin": "biéju-jiangxinshow",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “憋” (bievholdback) vs “别具匠心” (distinctive ingenuity)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 216,
@@ -4428,20 +3877,8 @@
             "zh": "别具匠心的"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“别具匠心的安排”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “别具匠心的安排”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "别看",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “别具匠心” (distinctive ingenuity) vs “别看” (biékanconj.in spite of)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 217,
@@ -4456,14 +3893,7 @@
             "zh": "别看他年纪小，但他很懂事。"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "别墅",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “别看” (biékanconj.in spite of) vs “别墅” (biéshun.villa)."
-          }
-        ]
+        "synonyms": []
       },
       {
         "no": 218,
@@ -4480,20 +3910,8 @@
             "zh": "度假别墅"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“一座大别墅”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “一座大别墅”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "别说",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “别墅” (biéshun.villa) vs “别说” (biéshuoconj.let alone; used at the beginning of a sentence to acknowledge the)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 219,
@@ -4503,20 +3921,8 @@
         "meaning": "biéshuoconj.let alone; used at the beginning of a sentence to acknowledge the",
         "collocations": "",
         "collocationList": [],
-        "examples": [
-          {
-            "zh": "掌握“别说”的准确用法，对提升HSK7–9阅读与写作水平很有帮助。",
-            "vi": "Nắm chắc cách dùng của “别说” (biéshuoconj.let alone; used at the beginning of a sentence to acknowledge the) rất hữu ích cho Đọc & Viết HSK 7–9."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "别提了",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “别说” (biéshuoconj.let alone; used at the beginning of a sentence to acknowledge the) vs “别提了” (biétiledon'tmentionit)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 220,
@@ -4531,14 +3937,7 @@
             "zh": "别提了，比赛又输了！"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "编造",
-            "pinyin": "bianzaovcreate",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 1 (上) · Unit 4 (第4单元): “别提了” (biétiledon'tmentionit) vs “编造” (out of imagination;fabricate)."
-          }
-        ]
+        "synonyms": []
       }
     ],
     "exercises": [
@@ -4813,20 +4212,8 @@
             "zh": "美观大方"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“造型美观”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “造型美观”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "美化",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 48 (第48单元): “美观” (meiguanadj.beautiful,artistic) vs “美化” (meihuavbeautify)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2822,
@@ -4846,20 +4233,8 @@
             "zh": "全面美化"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“美化环境”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “美化环境”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "美景",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 48 (第48单元): “美化” (meihuavbeautify) vs “美景” (meijingn.beautiful scenery)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2823,
@@ -4879,20 +4254,8 @@
             "zh": "草原的美景"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“欣赏美景”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “欣赏美景”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "美满",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 48 (第48单元): “美景” (meijingn.beautiful scenery) vs “美满” (Từ vựng trọng tâm HSK 7–9)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2824,
@@ -4914,14 +4277,7 @@
             "zh": "青meimanadj.happy美满的结局"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "美妙",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 48 (第48单元): “美满” (Từ vựng trọng tâm HSK 7–9) vs “美妙” (Từ vựng trọng tâm HSK 7–9)."
-          }
-        ]
+        "synonyms": []
       },
       {
         "no": 2825,
@@ -4940,14 +4296,7 @@
             "zh": "少meimidoadj.wonderful美妙的音乐"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "美人",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 48 (第48单元): “美妙” (Từ vựng trọng tâm HSK 7–9) vs “美人” (meirénn.beauty)."
-          }
-        ]
+        "synonyms": []
       },
       {
         "no": 2826,
@@ -4964,20 +4313,8 @@
             "zh": "睡美人"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“大美人”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “大美人”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "美味",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 48 (第48单元): “美人” (meirénn.beauty) vs “美味” (meiwein.delicacy)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2827,
@@ -4994,20 +4331,8 @@
             "zh": "品尝美味（佳肴）"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“特色美味”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “特色美味”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "美中不足",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 48 (第48单元): “美味” (meiwein.delicacy) vs “美中不足” (méizhong-buzuaflyintheointment)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2828,
@@ -5024,20 +4349,8 @@
             "zh": "有点儿美中不足"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“美中不足之处”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “美中不足之处”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "美滋滋",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 48 (第48单元): “美中不足” (méizhong-buzuaflyintheointment) vs “美滋滋” (meiziziadj.very pleased with oneself)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2829,
@@ -5054,20 +4367,8 @@
             "zh": "感到美滋滋的"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“心里美滋滋的”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “心里美滋滋的”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "魅力",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 48 (第48单元): “美滋滋” (meiziziadj.very pleased with oneself) vs “魅力” (meilin.charm)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2830,
@@ -5084,20 +4385,8 @@
             "zh": "个人魅力"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“富有魅力”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “富有魅力”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "闷",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 48 (第48单元): “魅力” (meilin.charm) vs “闷” (menadj.stuffy,suffocating)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2831,
@@ -5116,14 +4405,7 @@
             "zh": "窗和门都关着，房间里很闷"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "门当户对",
-            "pinyin": "mendang-huduia",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 48 (第48单元): “闷” (menadj.stuffy,suffocating) vs “门当户对” (marriage between families of equal social rank)."
-          }
-        ]
+        "synonyms": []
       },
       {
         "no": 2832,
@@ -5133,20 +4415,8 @@
         "meaning": "marriage between families of equal social rank",
         "collocations": "",
         "collocationList": [],
-        "examples": [
-          {
-            "zh": "掌握“门当户对”的准确用法，对提升HSK7–9阅读与写作水平很有帮助。",
-            "vi": "Nắm chắc cách dùng của “门当户对” (marriage between families of equal social rank) rất hữu ích cho Đọc & Viết HSK 7–9."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "门槛",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 48 (第48单元): “门当户对” (marriage between families of equal social rank) vs “门槛” (Từ vựng trọng tâm HSK 7–9)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2833,
@@ -5164,14 +4434,7 @@
             "zh": "这家公司门槛高，入职难度很大"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "门铃",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 48 (第48单元): “门槛” (Từ vựng trọng tâm HSK 7–9) vs “门铃” (menlingn.doorbell)."
-          }
-        ]
+        "synonyms": []
       },
       {
         "no": 2834,
@@ -5188,20 +4451,8 @@
             "zh": "门铃响了"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“按门铃”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “按门铃”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "门路",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 48 (第48单元): “门铃” (menlingn.doorbell) vs “门路” (menlun.social connections;way(to do sth.）)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2835,
@@ -5218,20 +4469,8 @@
             "zh": "找到解决资金问题的"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“走门路”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “走门路”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "阔",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 48 (第48单元): “门路” (menlun.social connections;way(to do sth.）) vs “阔” (menadj.bored)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2836,
@@ -5245,20 +4484,8 @@
             "zh": "心里闷得慌"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“心里闷得慌”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “心里闷得慌”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "萌发",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 48 (第48单元): “阔” (menadj.bored) vs “萌发” (méngfavgerminate;emerge)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2837,
@@ -5278,20 +4505,8 @@
             "zh": "理想在心中萌发"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“萌发新叶”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “萌发新叶”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "萌芽",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 48 (第48单元): “萌发” (méngfavgerminate;emerge) vs “萌芽” (méngyavsprout)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2838,
@@ -5305,20 +4520,8 @@
             "zh": "小草萌芽了"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“小草萌芽了”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “小草萌芽了”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "盟友",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 48 (第48单元): “萌芽” (méngyavsprout) vs “盟友” (méngyoun.ally)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2839,
@@ -5335,20 +4538,8 @@
             "zh": "重要的盟友"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“强大的盟友”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “强大的盟友”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "朦胧",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 48 (第48单元): “盟友” (méngyoun.ally) vs “朦胧” (ménglongadjhazy;obscure)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2840,
@@ -5368,20 +4559,8 @@
             "zh": "朦胧的轮廓"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“月色朦胧”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “月色朦胧”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "美观",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 48 (第48单元): “朦胧” (ménglongadjhazy;obscure) vs “美观” (meiguanadj.beautiful,artistic)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       }
     ],
     "exercises": [
@@ -5667,20 +4846,8 @@
             "zh": "瞄准市场"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“举枪瞄准”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “举枪瞄准”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "渺小",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 49 (第49单元): “瞄准” (mibo//zhunaim) vs “渺小” (miboxiäoadj.tiny)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2882,
@@ -5697,20 +4864,8 @@
             "zh": "渺小的人物"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“力量渺小”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “力量渺小”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "庙",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 49 (第49单元): “渺小” (miboxiäoadj.tiny) vs “庙” (miaon.temple)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2883,
@@ -5727,20 +4882,8 @@
             "zh": "寺庙"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“一座庙”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “一座庙”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "庙会",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 49 (第49单元): “庙” (miaon.temple) vs “庙会” (Từ vựng trọng tâm HSK 7–9)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2884,
@@ -5759,14 +4902,7 @@
             "zh": "会midohuin.templefair逛庙会"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "灭绝",
-            "pinyin": "miejuévlose",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 49 (第49单元): “庙会” (Từ vựng trọng tâm HSK 7–9) vs “灭绝” (completely;exterminate,become extinct)."
-          }
-        ]
+        "synonyms": []
       },
       {
         "no": 2885,
@@ -5783,20 +4919,8 @@
             "zh": "恐龙灭绝"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“灭绝人性”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “灭绝人性”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "灭亡",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 49 (第49单元): “灭绝” (completely;exterminate,become extinct) vs “灭亡” (miewangvperish)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2886,
@@ -5816,20 +4940,8 @@
             "zh": "走向灭亡"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“加速灭亡”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “加速灭亡”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "民办",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 49 (第49单元): “灭亡” (miewangvperish) vs “民办” (minbanadjprivately-run)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2887,
@@ -5846,20 +4958,8 @@
             "zh": "民办企业"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“民办学校”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “民办学校”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "民俗",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 49 (第49单元): “民办” (minbanadjprivately-run) vs “民俗” (minsun.folkcustom)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2888,
@@ -5876,20 +4976,8 @@
             "zh": "尊重民俗"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“民俗文化”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “民俗文化”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "民用",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 49 (第49单元): “民俗” (minsun.folkcustom) vs “民用” (minyongadj.civil)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2889,
@@ -5906,20 +4994,8 @@
             "zh": "民用无人机"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“民用机场”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “民用机场”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "民众",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 49 (第49单元): “民用” (minyongadj.civil) vs “民众” (minzhongn.the masses)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2890,
@@ -5939,20 +5015,8 @@
             "zh": "脱离民众"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“民众的利益”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “民众的利益”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "敏捷",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 49 (第49单元): “民众” (minzhongn.the masses) vs “敏捷” (minjiéadj.quick,agile)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2891,
@@ -5972,20 +5036,8 @@
             "zh": "敏捷地扑了上去"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“动作敏捷”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “动作敏捷”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "敏锐",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 49 (第49单元): “敏捷” (minjiéadj.quick,agile) vs “敏锐” (minruiadjkeen,sharp)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2892,
@@ -6005,20 +5057,8 @@
             "zh": "敏锐地发现了问题的"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“敏锐的见解”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “敏锐的见解”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "名副其实",
-            "pinyin": "mingfuqishibe",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 49 (第49单元): “敏锐” (minruiadjkeen,sharp) vs “名副其实” (worthy ofthe name)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2893,
@@ -6032,20 +5072,8 @@
             "zh": "名副其实的音乐家"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“名副其实的音乐家”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “名副其实的音乐家”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "名贵",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 49 (第49单元): “名副其实” (worthy ofthe name) vs “名贵” (mingguiadj.precious,valuable)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2894,
@@ -6062,20 +5090,8 @@
             "zh": "极其名贵"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“名贵的手表”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “名贵的手表”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "名利",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 49 (第49单元): “名贵” (mingguiadj.precious,valuable) vs “名利” (minglin.fame and wealth)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2895,
@@ -6092,20 +5108,8 @@
             "zh": "名利双收"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“追求名利”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “追求名利”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "名气",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 49 (第49单元): “名利” (minglin.fame and wealth) vs “名气” (mingqin.fame)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2896,
@@ -6122,20 +5126,8 @@
             "zh": "名气很大"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“有点儿名气”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “有点儿名气”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "名声",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 49 (第49单元): “名气” (mingqin.fame) vs “名声” (mingshengn.reputation)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2897,
@@ -6152,20 +5144,8 @@
             "zh": "维护名声"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“好名声”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “好名声”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "名言",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 49 (第49单元): “名声” (mingshengn.reputation) vs “名言” (mingyann.well-known saying)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2898,
@@ -6182,20 +5162,8 @@
             "zh": "励志名言"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“人生名言”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “人生名言”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "名著",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 49 (第49单元): “名言” (mingyann.well-known saying) vs “名著” (mingzhun.masterpiece)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2899,
@@ -6212,20 +5180,8 @@
             "zh": "世界名著"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“文学名著”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “文学名著”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "明朗",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 49 (第49单元): “名著” (mingzhun.masterpiece) vs “明朗” (minglangadj.bright and clear;unequivocal)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2900,
@@ -6245,20 +5201,8 @@
             "zh": "态度"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“明朗的天空”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “明朗的天空”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "瞄准",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 49 (第49单元): “明朗” (minglangadj.bright and clear;unequivocal) vs “瞄准” (mibo//zhunaim)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       }
     ],
     "exercises": [
@@ -6584,20 +5528,8 @@
             "zh": "使用沐浴露"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“一瓶沐浴露”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “一瓶沐浴露”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "牧场",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “沐浴露” (muyulun.shower gel) vs “牧场” (muchängn.pasture)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2943,
@@ -6614,20 +5546,8 @@
             "zh": "家庭牧场"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“天然牧场”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “天然牧场”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "牧民",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “牧场” (muchängn.pasture) vs “牧民” (muminn.herdsman)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2944,
@@ -6644,20 +5564,8 @@
             "zh": "周围的牧民"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“牧场的牧民”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “牧场的牧民”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "募捐",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “牧民” (muminn.herdsman) vs “募捐” (Từ vựng trọng tâm HSK 7–9)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2945,
@@ -6676,14 +5584,7 @@
             "zh": "卑mubein.tombstone一座墓碑"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "墓碑",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “募捐” (Từ vựng trọng tâm HSK 7–9) vs “墓碑” (2947)."
-          }
-        ]
+        "synonyms": []
       },
       {
         "no": 2946,
@@ -6702,14 +5603,7 @@
             "zh": "墓地mudin.cemetery一片墓地"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "墓地",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “墓碑” (2947) vs “墓地” (mudin.cemetery)."
-          }
-        ]
+        "synonyms": []
       },
       {
         "no": 2947,
@@ -6726,20 +5620,8 @@
             "zh": "公共墓地"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“一片墓地”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “一片墓地”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "幕",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “墓地” (mudin.cemetery) vs “幕” (mun.curtain)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2948,
@@ -6759,20 +5641,8 @@
             "zh": "闭幕"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“幕布”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “幕布”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "幕后",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “幕” (mun.curtain) vs “幕后” (muhoun.behindthescenes)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2949,
@@ -6792,20 +5662,8 @@
             "zh": "幕后交易"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“幕后人物”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “幕后人物”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "穆斯林",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “幕后” (muhoun.behindthescenes) vs “穆斯林” (musilinn.Muslim)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2950,
@@ -6819,20 +5677,8 @@
             "zh": "穆斯林家庭"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“穆斯林家庭”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “穆斯林家庭”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "拿手",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “穆斯林” (musilinn.Muslim) vs “拿手” (nashouadj.adept)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2951,
@@ -6852,20 +5698,8 @@
             "zh": "拿手好戏"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“拿手的莱”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “拿手的莱”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "哪知道",
-            "pinyin": "na",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “拿手” (nashouadj.adept) vs “哪知道” (zhidaowho wouldhave known)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2952,
@@ -6880,14 +5714,7 @@
             "zh": "都下班了，哪知道他会来。大家都"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "呐喊",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “哪知道” (zhidaowho wouldhave known) vs “呐喊” (nahanvshout)."
-          }
-        ]
+        "synonyms": []
       },
       {
         "no": 2953,
@@ -6907,20 +5734,8 @@
             "zh": "发出呐喊"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“一声呐喊”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “一声呐喊”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "纳闷儿",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “呐喊” (nahanvshout) vs “纳闷儿” (na//menrfeelpuzzled,wonder)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2954,
@@ -6937,20 +5752,8 @@
             "zh": "一直很纳闷儿"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“感到纳闷儿”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “感到纳闷儿”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "纳入",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “纳闷儿” (na//menrfeelpuzzled,wonder) vs “纳入” (naruvbringinto)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2955,
@@ -6967,20 +5770,8 @@
             "zh": "纳入课程体系"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“纳入计划”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “纳入计划”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "纳税",
-            "pinyin": "na//shuipay",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “纳入” (naruvbringinto) vs “纳税” (taxes)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2956,
@@ -6997,20 +5788,8 @@
             "zh": "依法纳税"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“纳税金额”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “纳税金额”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "纳税人",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “纳税” (taxes) vs “纳税人” (nashuirenn.taxpayer)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2957,
@@ -7024,20 +5803,8 @@
             "zh": "纳税人的合法权益"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“纳税人的合法权益”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “纳税人的合法权益”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "乃",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “纳税人” (nashuirenn.taxpayer) vs “乃” (naiadvbe(indeed）)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2958,
@@ -7052,14 +5819,7 @@
             "zh": "失败乃成功之母。"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "乃至",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “乃” (naiadvbe(indeed）) vs “乃至” (noizhiconj.andeven)."
-          }
-        ]
+        "synonyms": []
       },
       {
         "no": 2959,
@@ -7074,14 +5834,7 @@
             "zh": "这项事业对中华民族乃至全人类都具有深远的意义。"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "耐",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “乃至” (noizhiconj.andeven) vs “耐” (naivendure)."
-          }
-        ]
+        "synonyms": []
       },
       {
         "no": 2960,
@@ -7101,20 +5854,8 @@
             "zh": "吃苦耐劳"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“耐穿”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “耐穿”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "耐人寻味",
-            "pinyin": "nairenxunweiprovide",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “耐” (naivendure) vs “耐人寻味” (much fod for thought,be thought-provoking)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2961,
@@ -7128,20 +5869,8 @@
             "zh": "耐人"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“耐人”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “耐人”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "耐性",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “耐人寻味” (much fod for thought,be thought-provoking) vs “耐性” (naixingn.patience)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2962,
@@ -7161,20 +5890,8 @@
             "zh": "失去耐性"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“有耐性”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “有耐性”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "南瓜",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “耐性” (naixingn.patience) vs “南瓜” (nan·guan.pumpkin)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2963,
@@ -7191,20 +5908,8 @@
             "zh": "种南瓜"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“南瓜灯”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “南瓜灯”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "难处",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “南瓜” (nan·guan.pumpkin) vs “难处” (nanchun.difficulty)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2964,
@@ -7221,20 +5926,8 @@
             "zh": "父母的难处"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“有难处”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “有难处”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "难得一见",
-            "pinyin": "nandé",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “难处” (nanchun.difficulty) vs “难得一见” (yi jianrare to see)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2965,
@@ -7251,20 +5944,8 @@
             "zh": "难得一见的精品"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“难得一见的景象”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “难得一见的景象”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "难点",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “难得一见” (yi jianrare to see) vs “难点” (nandiann.difficult point)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2966,
@@ -7281,20 +5962,8 @@
             "zh": "工作中的难点"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“教学难点”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “教学难点”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "难怪",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “难点” (nandiann.difficult point) vs “难怪” (nanguaiadv.no wonder)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2967,
@@ -7309,14 +5978,7 @@
             "zh": "难怪这么冷，原来下雪了。"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "难关",
-            "pinyin": "nanguan",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “难怪” (nanguaiadv.no wonder) vs “难关” (difficulty,barrier)."
-          }
-        ]
+        "synonyms": []
       },
       {
         "no": 2968,
@@ -7333,20 +5995,8 @@
             "zh": "渡过难关"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“一道难关”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “一道难关”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "难堪",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “难关” (difficulty,barrier) vs “难堪” (nankanvcannotundertake,cannot bear)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2969,
@@ -7363,20 +6013,8 @@
             "zh": "痛苦难堪"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“难堪大任”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “难堪大任”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "难说",
-            "pinyin": "nonshuovhard",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “难堪” (nankanvcannotundertake,cannot bear) vs “难说” (to say)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2970,
@@ -7391,14 +6029,7 @@
             "zh": "目前还很难说结局会是什么样。"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "难为情",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “难说” (to say) vs “难为情” (nanweiqingadj.ashamed,embarrassed)."
-          }
-        ]
+        "synonyms": []
       },
       {
         "no": 2971,
@@ -7418,20 +6049,8 @@
             "zh": "难"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“感到难为情”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “感到难为情”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "难以置信",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “难为情” (nanweiqingadj.ashamed,embarrassed) vs “难以置信” (nanyi-zhixinunbelievable)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2973,
@@ -7448,20 +6067,8 @@
             "zh": "令人难以置信的结果"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“简直难以置信”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “简直难以置信”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "挠",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “难以置信” (nanyi-zhixinunbelievable) vs “挠” (náovscratch)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2974,
@@ -7478,20 +6085,8 @@
             "zh": "挠耳朵"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“挠头”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “挠头”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "恼羞成怒",
-            "pinyin": "naoxiu-chengnubecome",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “挠” (náovscratch) vs “恼羞成怒” (angry out of shame)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2975,
@@ -7505,20 +6100,8 @@
             "zh": "被人当众说破了阴谋，他"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“被人当众说破了阴谋，他”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “被人当众说破了阴谋，他”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "脑海",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “恼羞成怒” (angry out of shame) vs “脑海” (naohain.mind)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2976,
@@ -7535,20 +6118,8 @@
             "zh": "在他的脑海中"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“印入脑海”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “印入脑海”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "脑筋",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “脑海” (naohain.mind) vs “脑筋” (naojinn.brains,mind)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2977,
@@ -7565,20 +6136,8 @@
             "zh": "脑筋简单"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“开动脑筋”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “开动脑筋”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "闹事",
-            "pinyin": "nao//shimake",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “脑筋” (naojinn.brains,mind) vs “闹事” (trouble)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2978,
@@ -7598,20 +6157,8 @@
             "zh": "闹事的人"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“爱闹事”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “爱闹事”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "闹着玩儿",
-            "pinyin": "ndozhewanr",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “闹事” (trouble) vs “闹着玩儿” (joke;treat a serious matter lightly)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2979,
@@ -7628,20 +6175,8 @@
             "zh": "这可不是"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“跟你闹着玩儿”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “跟你闹着玩儿”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "内存",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “闹着玩儿” (joke;treat a serious matter lightly) vs “内存” (neicunn.internal storage,memory)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 2980,
@@ -7661,20 +6196,8 @@
             "zh": "足够的电脑内存"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“手机内存”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “手机内存”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "目中无人",
-            "pinyin": "muzhong-wurénbe",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 50 (第50单元): “内存” (neicunn.internal storage,memory) vs “目中无人” (Coi trời bằng vung, không coi ai ra gì (supercilious))."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       }
     ],
     "exercises": [
@@ -7960,20 +6483,8 @@
             "zh": "服务年限"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“使用年限”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “使用年限”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "年薪",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “年限” (nianxiann.fixed numberofyears) vs “年薪” (nianxinn.annual salary)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3002,
@@ -7990,20 +6501,8 @@
             "zh": "年薪百万"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“平均年薪”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “平均年薪”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "年夜饭",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “年薪” (nianxinn.annual salary) vs “年夜饭” (nianyefann.familyreunion dinner)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3003,
@@ -8023,20 +6522,8 @@
             "zh": "吃年夜饭"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“一顿年夜饭”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “一顿年夜饭”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "年终",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “年夜饭” (nianyefann.familyreunion dinner) vs “年终” (nianzhongn.year-end)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3004,
@@ -8053,20 +6540,8 @@
             "zh": "年终奖金"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“年终总结”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “年终总结”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "念念不忘",
-            "pinyin": "niannian-buwangnever",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “年终” (nianzhongn.year-end) vs “念念不忘” (forget,always remember)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3006,
@@ -8083,20 +6558,8 @@
             "zh": "一直念"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“对他念念不忘”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “对他念念不忘”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "念书",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “念念不忘” (forget,always remember) vs “念书” (nian//shuread;attend school)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3007,
@@ -8116,20 +6579,8 @@
             "zh": "去国外念书"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“给孩子们念书”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “给孩子们念书”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "念头",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “念书” (nian//shuread;attend school) vs “念头” (niantoun.idea)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3008,
@@ -8149,20 +6600,8 @@
             "zh": "闪过一个念头"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“结婚的念头”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “结婚的念头”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "娘",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “念头” (niantoun.idea) vs “娘” (niángn.mother)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3009,
@@ -8179,20 +6618,8 @@
             "zh": "亲娘"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“爹娘”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “爹娘”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "酿造",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “娘” (niángn.mother) vs “酿造” (niangzaovmake(wine,vinegar,etc.),brew(beer,etc.）)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3010,
@@ -8209,20 +6636,8 @@
             "zh": "酿造"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“酿造葡萄酒”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “酿造葡萄酒”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "鸟巢",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “酿造” (niangzaovmake(wine,vinegar,etc.),brew(beer,etc.）) vs “鸟巢” (niaocháon.bird'snest)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3011,
@@ -8239,20 +6654,8 @@
             "zh": "树上的鸟巢"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“一个鸟巢”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “一个鸟巢”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "尿",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “鸟巢” (niaocháon.bird'snest) vs “尿” (nidovurinate)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3012,
@@ -8269,20 +6672,8 @@
             "zh": "尿血"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“尿尿”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “尿尿”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "捏",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “尿” (nidovurinate) vs “捏” (nievpinch;mould,knead with the fingers;hold;be together)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3013,
@@ -8299,20 +6690,8 @@
             "zh": "捏泥人"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“捏鼻子”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “捏鼻子”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "拧",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “捏” (nievpinch;mould,knead with the fingers;hold;be together) vs “拧” (ningvtwist,wring;vigorously pinch)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3014,
@@ -8335,20 +6714,8 @@
             "zh": "拧他的脸"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“拧成绳子”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “拧成绳子”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "凝固",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “拧” (ningvtwist,wring;vigorously pinch) vs “凝固” (ningguvcoagulate,curdle;berigid)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3015,
@@ -8368,20 +6735,8 @@
             "zh": "思想凝固"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“血液凝固”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “血液凝固”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "凝聚",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “凝固” (ningguvcoagulate,curdle;berigid) vs “凝聚” (ningjuvgather,accumulate)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3016,
@@ -8401,20 +6756,8 @@
             "zh": "凝聚在心中"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“凝聚人心”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “凝聚人心”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "宁可",
-            "pinyin": "ningkeadvwould",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “凝聚” (ningjuvgather,accumulate) vs “宁可” (rather)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3018,
@@ -8437,20 +6780,8 @@
             "zh": "宁可错过"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“宁可步行”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “宁可步行”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "宁愿",
-            "pinyin": "ningyuanadvwould",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “宁可” (rather) vs “宁愿” (rather,prefer)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3019,
@@ -8465,14 +6796,7 @@
             "zh": "宁愿步行，也不坐他的车。"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "扭曲",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “宁愿” (rather,prefer) vs “扭曲” (niquvcontort;distort)."
-          }
-        ]
+        "synonyms": []
       },
       {
         "no": 3020,
@@ -8489,20 +6813,8 @@
             "zh": "扭曲历史"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“严重扭曲”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “严重扭曲”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "扭头",
-            "pinyin": "niu//touturn",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “扭曲” (niquvcontort;distort) vs “扭头” (one'shead away;turn round)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3021,
@@ -8519,20 +6831,8 @@
             "zh": "扭头就走"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“扭头看”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “扭头看”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "扭转",
-            "pinyin": "niuzhuonvturn",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “扭头” (one'shead away;turn round) vs “扭转” (round;reverse)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3022,
@@ -8552,20 +6852,8 @@
             "zh": "扭转失败的"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“扭转身体”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “扭转身体”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "纽带",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “扭转” (round;reverse) vs “纽带” (niudain.link,bond)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3023,
@@ -8585,20 +6873,8 @@
             "zh": "家庭纽带"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“城乡之间的纽带”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “城乡之间的纽带”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "纽扣",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “纽带” (niudain.link,bond) vs “纽扣” (niukoun.button)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3024,
@@ -8618,20 +6894,8 @@
             "zh": "系纽扣"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“一颗纽扣”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “一颗纽扣”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "农场",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “纽扣” (niukoun.button) vs “农场” (nongchängn.farm)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3025,
@@ -8651,20 +6915,8 @@
             "zh": "经营农场"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“当地的农场”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “当地的农场”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "农历",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “农场” (nongchängn.farm) vs “农历” (nonglin.lunarcalendar)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3026,
@@ -8681,20 +6933,8 @@
             "zh": "农历生日"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“农历中国新年”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “农历中国新年”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "农民工",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “农历” (nonglin.lunarcalendar) vs “农民工” (nongmingongn.migrant worker)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3027,
@@ -8714,20 +6954,8 @@
             "zh": "尊重农"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“一个农民工”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “一个农民工”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "农作物",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “农民工” (nongmingongn.migrant worker) vs “农作物” (nongzuowun.crops)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3028,
@@ -8747,20 +6975,8 @@
             "zh": "农作物种植"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“经济农作物”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “经济农作物”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "浓厚",
-            "pinyin": "nonghou",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “农作物” (nongzuowun.crops) vs “浓厚” (thick (smoke,clouds,etc.);heavy (color,consciousness,)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3029,
@@ -8770,20 +6986,8 @@
         "meaning": "thick (smoke,clouds,etc.);heavy (color,consciousness,",
         "collocations": "",
         "collocationList": [],
-        "examples": [
-          {
-            "zh": "掌握“浓厚”的准确用法，对提升HSK7–9阅读与写作水平很有帮助。",
-            "vi": "Nắm chắc cách dùng của “浓厚” (thick (smoke,clouds,etc.);heavy (color,consciousness,) rất hữu ích cho Đọc & Viết HSK 7–9."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "浓缩",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “浓厚” (thick (smoke,clouds,etc.);heavy (color,consciousness,) vs “浓缩” (nongsuovconcentrate,condense)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3030,
@@ -8803,20 +7007,8 @@
             "zh": "浓缩了大量信息"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“浓缩液”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “浓缩液”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "浓郁",
-            "pinyin": "nongyu",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “浓缩” (nongsuovconcentrate,condense) vs “浓郁” (strong; heavy (color, emotion,atmosphere); great (interest）)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3031,
@@ -8830,20 +7022,8 @@
             "zh": "浓郁"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“浓郁”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “浓郁”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "浓重",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “浓郁” (strong; heavy (color, emotion,atmosphere); great (interest）) vs “浓重” (nongzhongadj.thick,strong)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3032,
@@ -8860,20 +7040,8 @@
             "zh": "浓重的口音"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“色彩浓重”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “色彩浓重”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "弄虚作假",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “浓重” (nongzhongadj.thick,strong) vs “弄虚作假” (nongxu-zuojiadefraud,practice fraud)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3033,
@@ -8890,20 +7058,8 @@
             "zh": "弄虚作假的"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“在比赛中弄虚作假”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “在比赛中弄虚作假”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "奴隶",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “弄虚作假” (nongxu-zuojiadefraud,practice fraud) vs “奴隶” (nulin.slave)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3034,
@@ -8920,20 +7076,8 @@
             "zh": "解放奴隶"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“奴隶制度”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “奴隶制度”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "女婿",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “奴隶” (nulin.slave) vs “女婿” (nuxun.son-in-law)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3035,
@@ -8950,20 +7094,8 @@
             "zh": "未来女婿"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“女儿和女婿”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “女儿和女婿”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "暖烘烘",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “女婿” (nuxun.son-in-law) vs “暖烘烘” (nuanhonghongadj.warm)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3036,
@@ -8983,20 +7115,8 @@
             "zh": "感到暖烘"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“屋里暖烘烘的”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “屋里暖烘烘的”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "虐待",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “暖烘烘” (nuanhonghongadj.warm) vs “虐待” (nuedaiv.maltreat,abuse)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3037,
@@ -9013,20 +7133,8 @@
             "zh": "虐待动物"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“遭受虐待”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “遭受虐待”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "挪",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “虐待” (nuedaiv.maltreat,abuse) vs “挪” (nuovmove)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3038,
@@ -9046,20 +7154,8 @@
             "zh": "往前挪"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“挪地方”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “挪地方”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "诺言",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “挪” (nuovmove) vs “诺言” (nuoyann.promise)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3039,
@@ -9076,20 +7172,8 @@
             "zh": "遵守诺言"
           }
         ],
-        "examples": [
-          {
-            "zh": "在正式表达中，我们常常会用到“履行诺言”这样的搭配。",
-            "vi": "Trong diễn đạt trang trọng, ta thường dùng cụm kết hợp “履行诺言”."
-          }
-        ],
-        "synonyms": [
-          {
-            "hanzi": "哦",
-            "pinyin": "。",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “诺言” (nuoyann.promise) vs “哦” (used to indicate understanding/realization)."
-          }
-        ]
+        "examples": [],
+        "synonyms": []
       },
       {
         "no": 3040,
@@ -9104,14 +7188,7 @@
             "zh": "哦，我懂了。"
           }
         ],
-        "synonyms": [
-          {
-            "hanzi": "年限",
-            "pinyin": "",
-            "level": "Cùng Unit",
-            "diff": "So sánh từ gần vị trí bảng chữ cái trong Tập 2 (下) · Unit 51 (第51单元): “哦” (used to indicate understanding/realization) vs “年限” (nianxiann.fixed numberofyears)."
-          }
-        ]
+        "synonyms": []
       }
     ],
     "exercises": [

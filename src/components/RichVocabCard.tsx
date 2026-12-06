@@ -19,6 +19,7 @@ import { speakChinese } from '../utils/study';
 
 export interface RichWordData {
   id: string;
+  orderNo?: number;
   hanzi: string;
   pinyin: string;
   pos?: string;
@@ -43,21 +44,62 @@ interface RichVocabCardProps {
   onOpenWritingPad: () => void;
 }
 
-/** Highlight occurrences of the target Chinese word inside collocations & example sentences */
+function escapeRegExp(str: string): string {
+  return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+/** Seamlessly highlight occurrences of the target Chinese word (including separable verbs like 碍…事) */
 function highlightKeyword(sentence: string, keyword: string): React.ReactNode {
-  const cleanKey = keyword.replace(/[（）()·\s]/g, '');
-  if (!cleanKey || !sentence.includes(cleanKey)) return sentence;
-  const parts = sentence.split(cleanKey);
-  return parts.map((part, i) => (
-    <React.Fragment key={i}>
-      {part}
-      {i < parts.length - 1 && (
-        <span className="font-bold text-[var(--sakura)] bg-[var(--surface-blush)]/75 px-1 rounded-[5px]">
-          {cleanKey}
-        </span>
-      )}
-    </React.Fragment>
-  ));
+  const cleanKey = keyword.replace(/[（）()·/\s…]/g, '');
+  if (!cleanKey) return sentence;
+
+  if (sentence.includes(cleanKey)) {
+    const parts = sentence.split(cleanKey);
+    return parts.map((part, i) => (
+      <React.Fragment key={i}>
+        {part}
+        {i < parts.length - 1 && (
+          <span className="font-bold text-[var(--sakura)]">{cleanKey}</span>
+        )}
+      </React.Fragment>
+    ));
+  }
+
+  // Handle separable 2-char verbs (离合词) such as 碍事 -> 碍你什么事, 熬夜 -> 熬不了夜
+  if (cleanKey.length === 2) {
+    const [c1, c2] = [cleanKey[0], cleanKey[1]];
+    const rx = new RegExp(`(${escapeRegExp(c1)})([^，。！？；,.!?\\s]{1,5})(${escapeRegExp(c2)})`, 'g');
+    if (rx.test(sentence)) {
+      rx.lastIndex = 0;
+      const nodes: React.ReactNode[] = [];
+      let last = 0;
+      let match: RegExpExecArray | null;
+      let k = 0;
+      while ((match = rx.exec(sentence)) !== null) {
+        if (match.index > last) {
+          nodes.push(<React.Fragment key={`t-${k++}`}>{sentence.slice(last, match.index)}</React.Fragment>);
+        }
+        nodes.push(
+          <span key={`a-${k++}`} className="font-bold text-[var(--sakura)]">
+            {match[1]}
+          </span>
+        );
+        nodes.push(<React.Fragment key={`m-${k++}`}>{match[2]}</React.Fragment>);
+        nodes.push(
+          <span key={`b-${k++}`} className="font-bold text-[var(--sakura)]">
+            {match[3]}
+          </span>
+        );
+        last = rx.lastIndex;
+      }
+      if (last < sentence.length) {
+        nodes.push(<React.Fragment key={`e-${k++}`}>{sentence.slice(last)}</React.Fragment>);
+      }
+      return nodes;
+    }
+  }
+
+  return sentence;
 }
 
 export const RichVocabCard: React.FC<RichVocabCardProps> = ({
@@ -71,10 +113,19 @@ export const RichVocabCard: React.FC<RichVocabCardProps> = ({
   onSaveNote,
   onOpenWritingPad,
 }) => {
-  const [openSynIdx, setOpenSynIdx] = useState<number | null>(null);
+  const [openSynSet, setOpenSynSet] = useState<Set<number>>(new Set());
   const [showNoteBox, setShowNoteBox] = useState(false);
   const [draftNote, setDraftNote] = useState(noteText);
   const [flipped, setFlipped] = useState(!flipMode);
+
+  const toggleSynonym = (idx: number) => {
+    setOpenSynSet((prev) => {
+      const next = new Set(prev);
+      if (next.has(idx)) next.delete(idx);
+      else next.add(idx);
+      return next;
+    });
+  };
 
   // Compact front card when flipMode is active and card is not yet flipped
   if (flipMode && !flipped) {
@@ -89,8 +140,13 @@ export const RichVocabCard: React.FC<RichVocabCardProps> = ({
             setFlipped(true);
           }
         }}
-        className="sakura-card-lift min-h-[260px] p-7 flex flex-col items-center justify-center text-center cursor-pointer relative select-none"
+        className="sakura-card-lift min-h-[280px] p-8 flex flex-col items-center justify-center text-center cursor-pointer relative select-none"
       >
+        {word.orderNo !== undefined && (
+          <span className="absolute top-4 left-4 px-2.5 py-0.5 rounded-full bg-[var(--surface-tinted)] text-[var(--ink-muted)] text-[11.5px] font-semibold tabular-nums">
+            #{String(word.orderNo).padStart(2, '0')}
+          </span>
+        )}
         <button
           type="button"
           onClick={(e) => {
@@ -104,7 +160,7 @@ export const RichVocabCard: React.FC<RichVocabCardProps> = ({
         </button>
 
         {word.pos && (
-          <span className="px-2.5 py-0.5 rounded-full bg-[var(--surface-blush)] text-[var(--sakura)] text-[11.5px] font-semibold mb-3">
+          <span className="px-2.5 py-0.5 rounded-full bg-[var(--review-bg)] text-[var(--review)] text-[11.5px] font-semibold mb-3">
             {word.pos}
           </span>
         )}
@@ -112,11 +168,11 @@ export const RichVocabCard: React.FC<RichVocabCardProps> = ({
           {word.hanzi}
         </div>
         {word.pinyin && (
-          <div className="text-[16px] text-[var(--sakura)] font-medium mt-2">{word.pinyin}</div>
+          <div className="text-[16.5px] text-[var(--sakura)] font-medium mt-2">{word.pinyin}</div>
         )}
         <div className="mt-7 text-[12.5px] text-[var(--ink-muted)] inline-flex items-center gap-1.5">
           <RotateCcw className="w-3.5 h-3.5" />
-          <span>Bấm để mở chi tiết ví dụ, đồng nghĩa & trái nghĩa</span>
+          <span>Bấm để mở nghĩa, cụm dùng, ví dụ, đồng nghĩa & trái nghĩa</span>
         </div>
       </div>
     );
@@ -128,18 +184,20 @@ export const RichVocabCard: React.FC<RichVocabCardProps> = ({
         isMastered ? 'ring-1 ring-[var(--correct)]/40' : 'border border-[var(--border-subtle)]'
       }`}
     >
-      {/* 1. Header: Hanzi + Pinyin + POS Pill + Audio */}
+      {/* 1. Header: [Chữ Trung] [Phiên âm] [Loại từ] [Loa] + Nghĩa tiếng Việt + Nghĩa tiếng Anh */}
       <div className="flex items-start justify-between gap-3">
-        <div className="space-y-1.5 min-w-0">
+        <div className="space-y-1.5 min-w-0 flex-1">
           <div className="flex items-center gap-2.5 flex-wrap">
-            <h3 className="font-serif font-bold text-[26px] sm:text-[30px] leading-none text-[var(--ink-primary)]">
+            <h3 className="font-serif font-bold text-[28px] sm:text-[32px] leading-none text-[var(--ink-primary)]">
               {word.hanzi}
             </h3>
             {word.pinyin && (
-              <span className="text-[14.5px] font-medium text-[var(--sakura)]">{word.pinyin}</span>
+              <span className="text-[15px] sm:text-[15.5px] font-medium text-[var(--correct)]">
+                {word.pinyin}
+              </span>
             )}
             {word.pos && (
-              <span className="px-2.5 py-0.5 rounded-full bg-[var(--review-bg)] text-[var(--review)] text-[11.5px] font-semibold">
+              <span className="px-2.5 py-0.5 rounded-full bg-[var(--review-bg)] text-[var(--review)] text-[12px] font-semibold leading-tight">
                 {word.pos}
               </span>
             )}
@@ -152,50 +210,63 @@ export const RichVocabCard: React.FC<RichVocabCardProps> = ({
               type="button"
               onClick={() => speakChinese(word.hanzi)}
               aria-label={`Phát âm ${word.hanzi}`}
+              title="Nghe phát âm"
               className="w-8 h-8 rounded-full bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] text-[var(--sakura)] flex items-center justify-center cursor-pointer"
             >
               <Volume2 className="w-4 h-4" />
             </button>
           </div>
 
-          <div className="text-[16px] font-bold text-[var(--ink-primary)] leading-snug">
+          {/* Nghĩa tiếng Việt */}
+          <div className="text-[16.5px] sm:text-[17.5px] font-bold text-[var(--ink-primary)] leading-snug pt-0.5">
             {word.meaningVi}
           </div>
+
+          {/* Nghĩa tiếng Anh */}
           {word.meaningEn && (
-            <div className="text-[12.5px] text-[var(--ink-muted)] italic">{word.meaningEn}</div>
+            <div className="text-[13px] sm:text-[13.5px] text-[var(--ink-muted)] leading-snug">
+              {word.meaningEn}
+            </div>
           )}
         </div>
 
-        <button
-          type="button"
-          onClick={onToggleMastered}
-          className={`h-8 px-3 rounded-full text-[11.5px] font-semibold inline-flex items-center gap-1 shrink-0 cursor-pointer ${
-            isMastered
-              ? 'bg-[var(--correct-bg)] text-[var(--correct)]'
-              : 'bg-[var(--surface-tinted)] text-[var(--ink-secondary)] hover:text-[var(--sakura)]'
-          }`}
-        >
-          <Check className="w-3.5 h-3.5" />
-          <span>{isMastered ? 'Đã nhớ' : 'Đánh dấu'}</span>
-        </button>
+        <div className="flex items-center gap-1.5 shrink-0">
+          {word.orderNo !== undefined && (
+            <span className="px-2 py-1 rounded-[8px] bg-[var(--surface-tinted)] text-[var(--ink-muted)] text-[11.5px] font-semibold tabular-nums">
+              #{String(word.orderNo).padStart(2, '0')}
+            </span>
+          )}
+          <button
+            type="button"
+            onClick={onToggleMastered}
+            className={`h-8 px-3 rounded-full text-[11.5px] font-semibold inline-flex items-center gap-1 cursor-pointer ${
+              isMastered
+                ? 'bg-[var(--correct-bg)] text-[var(--correct)]'
+                : 'bg-[var(--surface-tinted)] text-[var(--ink-secondary)] hover:text-[var(--sakura)]'
+            }`}
+          >
+            <Check className="w-3.5 h-3.5" />
+            <span>{isMastered ? 'Đã nhớ' : 'Đánh dấu'}</span>
+          </button>
+        </div>
       </div>
 
-      {/* 2. Collocation Chips (Cụm từ kết hợp) */}
+      {/* 2. Cách dùng / Cụm từ hay đi kèm (Collocations) */}
       {word.collocations && word.collocations.length > 0 && (
         <div className="flex flex-wrap gap-2">
           {word.collocations.map((col, idx) => (
             <button
               key={idx}
               type="button"
-              onClick={() => speakChinese(col.zh)}
+              onClick={() => speakChinese(col.zh.replace(/……/g, ''))}
               title="Bấm để nghe cụm từ"
-              className="px-3 py-1.5 rounded-[10px] bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] border border-[var(--border-subtle)] text-[13px] text-[var(--ink-primary)] inline-flex items-center gap-1.5 cursor-pointer text-left"
+              className="px-3.5 py-1.5 rounded-full bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] border border-[var(--border-subtle)] text-[13.5px] text-[var(--ink-primary)] inline-flex items-center gap-1.5 cursor-pointer text-left transition-colors"
             >
               <span className="hanzi font-medium">{highlightKeyword(col.zh, word.hanzi)}</span>
               {col.vi && (
                 <>
                   <span className="text-[var(--ink-muted)]">·</span>
-                  <span className="text-[12.5px] text-[var(--ink-secondary)]">{col.vi}</span>
+                  <span className="text-[13px] text-[var(--ink-secondary)]">{col.vi}</span>
                 </>
               )}
             </button>
@@ -203,44 +274,43 @@ export const RichVocabCard: React.FC<RichVocabCardProps> = ({
         </div>
       )}
 
-      {/* 3. Bilingual Example Sentences with Audio */}
+      {/* 3. Ví dụ song ngữ (ít nhất 2 ví dụ, có nút loa) */}
       {word.examples && word.examples.length > 0 && (
         <div className="space-y-2.5">
           {word.examples.map((ex, idx) => (
             <div
               key={idx}
-              className="rounded-[13px] bg-[var(--canvas)] border border-[var(--border-subtle)] px-4 py-3 space-y-1"
+              className="rounded-[12px] bg-[var(--canvas)] border border-[var(--border-subtle)] px-4 py-3.5 space-y-1.5"
             >
-              <div className="flex items-start justify-between gap-2.5">
-                <p className="hanzi text-[15.5px] text-[var(--ink-primary)] leading-relaxed">
-                  {highlightKeyword(ex.zh, word.hanzi)}
-                </p>
+              <p className="hanzi text-[15.5px] sm:text-[16px] text-[var(--ink-primary)] leading-relaxed">
+                {highlightKeyword(ex.zh, word.hanzi)}
                 <button
                   type="button"
                   onClick={() => speakChinese(ex.zh)}
                   aria-label="Nghe câu ví dụ"
-                  className="w-8 h-8 rounded-full bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] text-[var(--sakura)] flex items-center justify-center shrink-0 cursor-pointer"
+                  title="Nghe câu ví dụ"
+                  className="inline-flex items-center justify-center align-middle ml-2 w-7 h-7 rounded-full bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] text-[var(--sakura)] cursor-pointer"
                 >
-                  <Volume2 className="w-4 h-4" />
+                  <Volume2 className="w-3.5 h-3.5" />
                 </button>
-              </div>
+              </p>
               {ex.vi && (
-                <p className="text-[13px] text-[var(--ink-secondary)] leading-relaxed">{ex.vi}</p>
+                <p className="text-[13.5px] text-[var(--ink-secondary)] leading-relaxed">{ex.vi}</p>
               )}
             </div>
           ))}
         </div>
       )}
 
-      {/* 4. Synonyms (Đồng nghĩa · khác nhau ở đâu?) */}
+      {/* 4. Từ đồng nghĩa (không chỉ gói gọn trong sách, bấm để xem khác nhau ở đâu) */}
       {word.synonyms && word.synonyms.length > 0 && (
         <div className="space-y-2 pt-1">
-          <div className="text-[12px] font-bold text-[var(--correct)]">
-            Đồng nghĩa (gần nghĩa & phân biệt)
+          <div className="text-[12.5px] font-bold text-[var(--correct)]">
+            Đồng nghĩa (cấp thấp hơn & cùng nghĩa)
           </div>
           <div className="space-y-1.5">
             {word.synonyms.map((syn, idx) => {
-              const expanded = openSynIdx === idx;
+              const expanded = openSynSet.has(idx);
               return (
                 <div
                   key={idx}
@@ -248,17 +318,21 @@ export const RichVocabCard: React.FC<RichVocabCardProps> = ({
                 >
                   <button
                     type="button"
-                    onClick={() => setOpenSynIdx(expanded ? null : idx)}
-                    className="w-full px-3.5 py-2.5 flex items-center justify-between gap-2 text-left cursor-pointer hover:bg-[var(--surface-blush)]/60"
+                    onClick={() => toggleSynonym(idx)}
+                    className="w-full px-3.5 py-2.5 flex items-center justify-between gap-2 text-left cursor-pointer hover:bg-[var(--surface-blush)]/60 transition-colors"
                   >
                     <div className="flex items-center gap-2 flex-wrap text-[13.5px]">
                       {expanded ? (
-                        <ChevronDown className="w-4 h-4 text-[var(--sakura)] shrink-0" />
+                        <ChevronDown className="w-4 h-4 text-[var(--correct)] shrink-0" />
                       ) : (
-                        <ChevronRight className="w-4 h-4 text-[var(--sakura)] shrink-0" />
+                        <ChevronRight className="w-4 h-4 text-[var(--correct)] shrink-0" />
                       )}
                       <span className="hanzi font-bold text-[var(--ink-primary)]">{syn.hanzi}</span>
-                      <span className="text-[12.5px] text-[var(--ink-secondary)]">{syn.pinyin}</span>
+                      {syn.pinyin && (
+                        <span className="text-[13px] text-[var(--correct)] font-medium">
+                          {syn.pinyin}
+                        </span>
+                      )}
                       {syn.level && (
                         <span className="px-2 py-0.5 rounded-[6px] bg-[var(--correct-bg)] text-[var(--correct)] text-[11px] font-bold">
                           {syn.level}
@@ -268,8 +342,17 @@ export const RichVocabCard: React.FC<RichVocabCardProps> = ({
                     </div>
                   </button>
                   {expanded && (
-                    <div className="px-4 pb-3 pt-1 text-[13px] text-[var(--ink-secondary)] leading-relaxed border-t border-[var(--border-subtle)]/70">
-                      {syn.diff}
+                    <div className="px-4 pb-3.5 pt-2.5 text-[13.5px] text-[var(--ink-secondary)] leading-relaxed border-t border-[var(--border-subtle)]/70 flex items-start justify-between gap-3 bg-[var(--surface)]/55">
+                      <p className="flex-1">{syn.diff}</p>
+                      <button
+                        type="button"
+                        onClick={() => speakChinese(syn.hanzi)}
+                        aria-label={`Nghe ${syn.hanzi}`}
+                        title={`Nghe phát âm ${syn.hanzi}`}
+                        className="w-7 h-7 rounded-full bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] text-[var(--sakura)] flex items-center justify-center shrink-0 cursor-pointer"
+                      >
+                        <Volume2 className="w-3.5 h-3.5" />
+                      </button>
                     </div>
                   )}
                 </div>
@@ -279,21 +362,22 @@ export const RichVocabCard: React.FC<RichVocabCardProps> = ({
         </div>
       )}
 
-      {/* 5. Antonyms (Trái nghĩa) */}
+      {/* 5. Từ trái nghĩa */}
       {word.antonyms && word.antonyms.length > 0 && (
         <div className="space-y-2 pt-0.5">
-          <div className="text-[12px] font-bold text-[var(--sakura)]">Trái nghĩa</div>
+          <div className="text-[12.5px] font-bold text-[var(--correct)]">Trái nghĩa</div>
           <div className="flex flex-wrap gap-2">
             {word.antonyms.map((ant, idx) => (
               <button
                 key={idx}
                 type="button"
                 onClick={() => speakChinese(ant.hanzi)}
-                className="px-3 py-1.5 rounded-[10px] bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] border border-[var(--border-subtle)] text-[13px] inline-flex items-center gap-1.5 flex-wrap text-left cursor-pointer"
+                title={`Bấm để nghe ${ant.hanzi}`}
+                className="px-3.5 py-1.5 rounded-full bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] border border-[var(--border-subtle)] text-[13px] inline-flex items-center gap-1.5 flex-wrap text-left cursor-pointer transition-colors"
               >
                 <span className="hanzi font-bold text-[var(--ink-primary)]">{ant.hanzi}</span>
                 {ant.pinyin && (
-                  <span className="text-[12px] text-[var(--correct)] font-medium">{ant.pinyin}</span>
+                  <span className="text-[12.5px] text-[var(--correct)] font-medium">{ant.pinyin}</span>
                 )}
                 <span className="text-[var(--ink-muted)]">·</span>
                 <span className="text-[12.5px] text-[var(--ink-secondary)]">{ant.meaningVi}</span>
@@ -343,13 +427,13 @@ export const RichVocabCard: React.FC<RichVocabCardProps> = ({
         </div>
       )}
 
-      {/* 7. Bottom Action Bar: Luyện viết · Ghi chú · Flashcard · Lật lại */}
+      {/* 7. Bottom Action Bar: Luyện viết · Ghi chú · Flashcard · Bấm để lật lại */}
       <div className="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-[var(--border-subtle)]">
         <div className="flex flex-wrap items-center gap-2">
           <button
             type="button"
             onClick={onOpenWritingPad}
-            className="h-9 px-3 rounded-[10px] bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] text-[12.5px] font-semibold text-[var(--ink-primary)] inline-flex items-center gap-1.5 cursor-pointer"
+            className="h-9 px-3.5 rounded-[10px] bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] text-[12.5px] font-semibold text-[var(--ink-primary)] inline-flex items-center gap-1.5 cursor-pointer"
           >
             <PenTool className="w-3.5 h-3.5 text-[var(--sakura)]" />
             <span>Luyện viết</span>
@@ -360,7 +444,7 @@ export const RichVocabCard: React.FC<RichVocabCardProps> = ({
               setDraftNote(noteText);
               setShowNoteBox((s) => !s);
             }}
-            className="h-9 px-3 rounded-[10px] bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] text-[12.5px] font-semibold text-[var(--ink-primary)] inline-flex items-center gap-1.5 cursor-pointer"
+            className="h-9 px-3.5 rounded-[10px] bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] text-[12.5px] font-semibold text-[var(--ink-primary)] inline-flex items-center gap-1.5 cursor-pointer"
           >
             <StickyNote className="w-3.5 h-3.5 text-[var(--sakura)]" />
             <span>{noteText ? 'Sửa ghi chú' : 'Ghi chú'}</span>
@@ -368,7 +452,7 @@ export const RichVocabCard: React.FC<RichVocabCardProps> = ({
           <button
             type="button"
             onClick={onSaveFlashcard}
-            className="h-9 px-3 rounded-[10px] bg-[var(--surface-blush)] text-[var(--sakura)] text-[12.5px] font-semibold inline-flex items-center gap-1 cursor-pointer"
+            className="h-9 px-3.5 rounded-[10px] bg-[var(--surface-blush)] text-[var(--sakura)] text-[12.5px] font-semibold inline-flex items-center gap-1 cursor-pointer"
           >
             <Plus className="w-3.5 h-3.5" />
             <span>{savedFlashcard ? 'Đã lưu SRS ✓' : 'Flashcard SRS'}</span>
@@ -379,7 +463,7 @@ export const RichVocabCard: React.FC<RichVocabCardProps> = ({
           <button
             type="button"
             onClick={() => setFlipped(false)}
-            className="text-[12px] font-medium text-[var(--ink-muted)] hover:text-[var(--sakura)] inline-flex items-center gap-1 cursor-pointer"
+            className="text-[12.5px] font-medium text-[var(--ink-muted)] hover:text-[var(--sakura)] inline-flex items-center gap-1.5 cursor-pointer"
           >
             <span>Bấm để lật lại</span>
             <RotateCcw className="w-3.5 h-3.5" />

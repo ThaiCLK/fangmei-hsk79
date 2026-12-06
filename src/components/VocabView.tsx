@@ -276,7 +276,7 @@ export const VocabView: React.FC<VocabViewProps> = ({
             </div>
 
             {cardDisplayMode === 'flip' && filteredWords.length > 0 ? (
-              <div className="max-w-2xl mx-auto space-y-3">
+              <div className="max-w-3xl mx-auto space-y-3">
                 <div className="flex items-center justify-between text-[12.5px] text-[var(--ink-muted)] tabular-nums px-1">
                   <span>Thẻ {Math.min(flipIndex + 1, filteredWords.length)} / {filteredWords.length}</span>
                   <div className="flex gap-2">
@@ -327,7 +327,7 @@ export const VocabView: React.FC<VocabViewProps> = ({
                 })()}
               </div>
             ) : (
-              <div className="grid grid-cols-1 xl:grid-cols-2 gap-4">
+              <div className="max-w-4xl mx-auto space-y-4">
                 {filteredWords.map((w) => (
                   <RichVocabCard
                     key={w.id}
@@ -588,6 +588,8 @@ export const VocabView: React.FC<VocabViewProps> = ({
                 setLessonMode('study');
                 setUnitAnswers({});
                 setUnitSubmitted(false);
+                setSearch('');
+                setFlipIndex(0);
               }}
               className="w-9 h-9 rounded-[10px] bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] flex items-center justify-center shrink-0 cursor-pointer"
             >
@@ -636,58 +638,149 @@ export const VocabView: React.FC<VocabViewProps> = ({
           </div>
         </div>
 
-        {lessonMode === 'study' ? (
-          <>
-            <div className="grid grid-cols-1 xl:grid-cols-2 gap-4">
-              {activeUnit.words.map((w) => {
-                const wid = `${activeUnit.id}-w${w.no}`;
-                return (
-                  <RichVocabCard
-                    key={wid}
-                    word={{
-                      id: wid,
-                      hanzi: w.hanzi,
-                      pinyin: w.pinyin,
-                      pos: w.pos,
-                      meaningVi: w.meaning,
-                      collocations: w.collocationList,
-                      examples: w.examples,
-                      synonyms: w.synonyms,
-                      antonyms: w.antonyms,
-                    }}
-                    isMastered={masteredSet.has(wid)}
-                    savedFlashcard={savedCardId === wid}
-                    noteText={wordNotes[wid] || ''}
-                    onToggleMastered={() => onToggleMastered(wid)}
-                    onSaveNote={(txt) => onSaveWordNote(wid, txt)}
-                    onOpenWritingPad={() =>
-                      setWritingWord({ hanzi: w.hanzi, pinyin: w.pinyin, meaningVi: w.meaning })
-                    }
-                    onSaveFlashcard={async () => {
-                      await onCreateFlashcard({
-                        hanzi: w.hanzi,
-                        pinyin: w.pinyin,
-                        meaningVi: w.meaning,
-                        exampleZh: w.examples?.[0]?.zh || w.collocations,
-                        deck: activeUnit.title,
-                      });
-                      setSavedCardId(wid);
-                      window.setTimeout(() => setSavedCardId(null), 1600);
-                    }}
-                  />
-                );
-              })}
-            </div>
-            {writingWord && (
-              <WritingPadModal
-                hanzi={writingWord.hanzi}
-                pinyin={writingWord.pinyin}
-                meaningVi={writingWord.meaningVi}
-                onClose={() => setWritingWord(null)}
+        {lessonMode === 'study' ? (() => {
+          const filteredUnitWords = activeUnit.words.filter((w) => {
+            if (!search.trim()) return true;
+            const q = search.toLowerCase();
+            return (
+              w.hanzi.includes(q) ||
+              (w.pinyin || '').toLowerCase().includes(q) ||
+              (w.meaningVi || w.meaning || '').toLowerCase().includes(q) ||
+              (w.meaningEn || '').toLowerCase().includes(q)
+            );
+          });
+
+          const renderUnitWordCard = (w: (typeof activeUnit.words)[number], isFlip: boolean) => {
+            const wid = `${activeUnit.id}-w${w.no}`;
+            const viMeaning = w.meaningVi || w.meaning;
+            return (
+              <RichVocabCard
+                key={wid}
+                flipMode={isFlip}
+                word={{
+                  id: wid,
+                  orderNo: w.no,
+                  hanzi: w.hanzi,
+                  pinyin: w.pinyin,
+                  pos: w.pos,
+                  meaningVi: viMeaning,
+                  meaningEn: w.meaningEn,
+                  collocations: w.collocationList,
+                  examples: w.examples,
+                  synonyms: w.synonyms,
+                  antonyms: w.antonyms,
+                }}
+                isMastered={masteredSet.has(wid)}
+                savedFlashcard={savedCardId === wid}
+                noteText={wordNotes[wid] || ''}
+                onToggleMastered={() => onToggleMastered(wid)}
+                onSaveNote={(txt) => onSaveWordNote(wid, txt)}
+                onOpenWritingPad={() =>
+                  setWritingWord({ hanzi: w.hanzi, pinyin: w.pinyin, meaningVi: viMeaning })
+                }
+                onSaveFlashcard={async () => {
+                  await onCreateFlashcard({
+                    hanzi: w.hanzi,
+                    pinyin: w.pinyin,
+                    meaningVi: viMeaning,
+                    exampleZh: w.examples?.[0]?.zh || w.collocations,
+                    deck: activeUnit.title,
+                  });
+                  setSavedCardId(wid);
+                  window.setTimeout(() => setSavedCardId(null), 1600);
+                }}
               />
-            )}
-          </>
-        ) : (
+            );
+          };
+
+          return (
+            <div className="space-y-4">
+              <div className="flex flex-col sm:flex-row gap-2.5 max-w-4xl mx-auto">
+                <div className="relative flex-1">
+                  <Search className="w-4 h-4 text-[var(--ink-muted)] absolute left-3.5 top-1/2 -translate-y-1/2" />
+                  <input
+                    type="text"
+                    value={search}
+                    onChange={(e) => {
+                      setSearch(e.target.value);
+                      setFlipIndex(0);
+                    }}
+                    placeholder="Tìm nhanh chữ Hán, Pinyin, nghĩa Việt hoặc tiếng Anh..."
+                    className="sakura-input w-full h-10 pl-10 pr-4 text-[13.5px]"
+                  />
+                </div>
+                <div className="inline-flex p-1 rounded-[11px] bg-[var(--surface-tinted)] border border-[var(--border-subtle)] shrink-0 self-start">
+                  <button
+                    onClick={() => setCardDisplayMode('list')}
+                    className={`px-3.5 py-1 rounded-[8px] text-[12px] font-semibold cursor-pointer ${
+                      cardDisplayMode === 'list'
+                        ? 'bg-[var(--surface)] text-[var(--sakura)] shadow-[var(--shadow-card)]'
+                        : 'text-[var(--ink-secondary)]'
+                    }`}
+                  >
+                    Chi tiết
+                  </button>
+                  <button
+                    onClick={() => {
+                      setCardDisplayMode('flip');
+                      setFlipIndex(0);
+                    }}
+                    className={`px-3.5 py-1 rounded-[8px] text-[12px] font-semibold cursor-pointer ${
+                      cardDisplayMode === 'flip'
+                        ? 'bg-[var(--surface)] text-[var(--sakura)] shadow-[var(--shadow-card)]'
+                        : 'text-[var(--ink-secondary)]'
+                    }`}
+                  >
+                    Lật thẻ
+                  </button>
+                </div>
+              </div>
+
+              {cardDisplayMode === 'flip' && filteredUnitWords.length > 0 ? (
+                <div className="max-w-3xl mx-auto space-y-3">
+                  <div className="flex items-center justify-between text-[12.5px] text-[var(--ink-muted)] tabular-nums px-1">
+                    <span>
+                      Thẻ {Math.min(flipIndex + 1, filteredUnitWords.length)} / {filteredUnitWords.length}
+                    </span>
+                    <div className="flex gap-2">
+                      <button
+                        disabled={flipIndex <= 0}
+                        onClick={() => setFlipIndex((i) => Math.max(0, i - 1))}
+                        className="h-8 px-3 rounded-[9px] bg-[var(--surface)] shadow-[var(--shadow-card)] disabled:opacity-40 text-[12px] font-semibold text-[var(--ink-secondary)] cursor-pointer"
+                      >
+                        ← Từ trước
+                      </button>
+                      <button
+                        disabled={flipIndex >= filteredUnitWords.length - 1}
+                        onClick={() => setFlipIndex((i) => Math.min(filteredUnitWords.length - 1, i + 1))}
+                        className="h-8 px-3 rounded-[9px] bg-[var(--surface-blush)] disabled:opacity-40 text-[12px] font-semibold text-[var(--sakura)] cursor-pointer"
+                      >
+                        Từ tiếp →
+                      </button>
+                    </div>
+                  </div>
+                  {renderUnitWordCard(
+                    filteredUnitWords[Math.min(flipIndex, filteredUnitWords.length - 1)],
+                    true
+                  )}
+                </div>
+              ) : (
+                <div className="max-w-4xl mx-auto space-y-4">
+                  {filteredUnitWords.map((w) => renderUnitWordCard(w, false))}
+                </div>
+              )}
+
+              {writingWord && (
+                <WritingPadModal
+                  hanzi={writingWord.hanzi}
+                  pinyin={writingWord.pinyin}
+                  meaningVi={writingWord.meaningVi}
+                  onClose={() => setWritingWord(null)}
+                />
+              )}
+            </div>
+          );
+        })() : (
           /* Interactive Unit Quick Practice (速练) */
           <div className="space-y-4">
             {unitSubmitted && (

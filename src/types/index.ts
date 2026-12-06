@@ -174,11 +174,14 @@ export interface VocabUnitWord {
   pinyin: string;
   pos: string;
   meaning: string;
+  meaningVi?: string;
+  meaningEn?: string;
   collocations: string;
   collocationList?: VocabCollocation[];
   examples?: VocabExample[];
   synonyms?: VocabSynonym[];
   antonyms?: VocabAntonym[];
+  curated?: boolean;
 }
 
 export interface VocabExerciseMCQ {
