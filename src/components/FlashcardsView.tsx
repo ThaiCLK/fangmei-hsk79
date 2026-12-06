@@ -9,6 +9,7 @@ import {
   EyeOff,
   Sparkles,
   Search,
+  Shuffle,
 } from 'lucide-react';
 import type { FlashcardItem } from '../types';
 import { scheduleSM2, speakChinese } from '../utils/study';
@@ -19,6 +20,7 @@ interface FlashcardsViewProps {
   cards: FlashcardItem[];
   showPinyin: boolean;
   cuteEffects: boolean;
+  embedded?: boolean;
   onTogglePinyin: () => void;
   onReviewCard: (updated: FlashcardItem) => Promise<void>;
   onAddCard: (data: {
@@ -36,6 +38,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
   cards,
   showPinyin,
   cuteEffects,
+  embedded = false,
   onTogglePinyin,
   onReviewCard,
   onAddCard,
@@ -43,6 +46,8 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
 }) => {
   const [tab, setTab] = useState<'study' | 'manage'>('study');
   const [selectedDeck, setSelectedDeck] = useState<string>('ALL');
+  const [shuffled, setShuffled] = useState(false);
+  const [shuffleSeed, setShuffleSeed] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const [wiggling, setWiggling] = useState(false);
   const [mascotMood, setMascotMood] = useState<MascotMood>('happy');
@@ -70,10 +75,17 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
 
   const dueQueue = useMemo(() => {
     const now = Date.now();
-    return deckCards
+    const list = deckCards
       .filter((c) => c.dueDate <= now)
       .sort((a, b) => a.dueDate - b.dueDate);
-  }, [deckCards]);
+    if (!shuffled) return list;
+    // Deterministic-per-seed shuffle so order stays stable until user clicks reshuffle
+    return [...list].sort((a, b) => {
+      const ha = (a.id.charCodeAt(a.id.length - 1) * 31 + shuffleSeed * 17 + a.hanzi.charCodeAt(0)) % 997;
+      const hb = (b.id.charCodeAt(b.id.length - 1) * 31 + shuffleSeed * 17 + b.hanzi.charCodeAt(0)) % 997;
+      return ha - hb;
+    });
+  }, [deckCards, shuffled, shuffleSeed]);
 
   const activeCard = dueQueue[0] ?? null;
 
@@ -157,14 +169,25 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
     <div className="space-y-6">
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-        <div>
-          <h1 className="text-[24px] font-bold tracking-tight text-[var(--ink-primary)]">
-            Flashcard & Ôn Tập Ngắt Quãng · 间隔重复词卡
-          </h1>
-          <p className="text-[13.5px] text-[var(--ink-secondary)] mt-1">
-            Thuật toán SM-2 tự động hẹn lịch ôn thành ngữ, từ vựng và cấu trúc HSK 7–9 đúng lúc sắp quên.
-          </p>
-        </div>
+        {!embedded ? (
+          <div>
+            <h1 className="text-[24px] font-bold tracking-tight text-[var(--ink-primary)]">
+              Flashcard & Ôn Tập Ngắt Quãng · 间隔重复词卡
+            </h1>
+            <p className="text-[13.5px] text-[var(--ink-secondary)] mt-1">
+              Thuật toán SM-2 tự động hẹn lịch ôn thành ngữ, từ vựng và cấu trúc HSK 7–9 đúng lúc sắp quên.
+            </p>
+          </div>
+        ) : (
+          <div>
+            <h2 className="text-[17px] font-bold text-[var(--ink-primary)]">
+              Kho thẻ SRS cá nhân · 间隔重复词卡
+            </h2>
+            <p className="text-[13px] text-[var(--ink-secondary)] mt-0.5">
+              Các từ bạn lưu từ từng bài học sẽ tự động hẹn lịch ôn SM-2 đúng lúc sắp quên.
+            </p>
+          </div>
+        )}
 
         <div className="flex items-center gap-2 self-start">
           <div className="inline-flex p-1 rounded-[13px] bg-[var(--surface-tinted)] border border-[var(--border-subtle)]">
@@ -259,6 +282,21 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                   <span>{activeCard.deck}</span>
                 </span>
                 <div className="flex items-center gap-3">
+                  <button
+                    onClick={() => {
+                      setShuffled((s) => !s);
+                      setShuffleSeed((n) => n + 1);
+                      setFlipped(false);
+                    }}
+                    className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[12px] font-semibold cursor-pointer ${
+                      shuffled
+                        ? 'bg-[var(--sakura)] text-white'
+                        : 'bg-[var(--surface-tinted)] text-[var(--ink-secondary)] hover:text-[var(--sakura)]'
+                    }`}
+                  >
+                    <Shuffle className="w-3.5 h-3.5" />
+                    <span>{shuffled ? 'Đang xáo trộn' : 'Xáo trộn'}</span>
+                  </button>
                   <button
                     onClick={onTogglePinyin}
                     className="inline-flex items-center gap-1 text-[var(--ink-secondary)] hover:text-[var(--sakura)] cursor-pointer"

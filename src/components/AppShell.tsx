@@ -4,7 +4,6 @@ import {
   FileCheck2,
   BookOpen,
   BookMarked,
-  Layers,
   Settings,
   Moon,
   Sun,
@@ -28,7 +27,6 @@ const NAV_ITEMS: { id: NavTab; label: string; shortLabel: string; chinese: strin
   { id: 'vocab', label: 'Từ vựng HSK 7–9', shortLabel: 'Từ vựng', chinese: '词汇', icon: BookOpen },
   { id: 'grammar', label: 'Ngữ pháp cao cấp', shortLabel: 'Ngữ pháp', chinese: '语法', icon: BookMarked },
   { id: 'exams', label: 'Phòng thi thử', shortLabel: 'Luyện đề', chinese: '模考', icon: FileCheck2 },
-  { id: 'flashcards', label: 'Flashcard SRS', shortLabel: 'Thẻ từ', chinese: '词卡', icon: Layers },
   { id: 'settings', label: 'Đồng bộ & Cài đặt', shortLabel: 'Cài đặt', chinese: '设置', icon: Settings },
 ];
 
@@ -78,7 +76,7 @@ export const AppShell: React.FC<AppShellProps> = ({
             const Icon = item.icon;
             const active = activeTab === item.id;
             const badge =
-              item.id === 'flashcards' && dueCardsCount > 0
+              item.id === 'vocab' && dueCardsCount > 0
                 ? dueCardsCount
                 : item.id === 'exams' && mistakesCount > 0
                 ? mistakesCount
@@ -226,11 +224,11 @@ export const AppShell: React.FC<AppShellProps> = ({
         aria-label="Thanh điều hướng dưới"
         className="lg:hidden fixed bottom-0 inset-x-0 z-40 safe-bottom bg-[var(--surface)]/95 backdrop-blur-lg border-t border-[var(--border-subtle)]"
       >
-        <div className="grid grid-cols-5 max-w-xl mx-auto px-1.5 pt-1.5 pb-1">
+        <div className="grid grid-cols-4 max-w-xl mx-auto px-1.5 pt-1.5 pb-1">
           {MOBILE_BOTTOM_TABS.map((item) => {
             const Icon = item.icon;
             const active = activeTab === item.id;
-            const badge = item.id === 'flashcards' && dueCardsCount > 0 ? dueCardsCount : 0;
+            const badge = item.id === 'vocab' && dueCardsCount > 0 ? dueCardsCount : 0;
             return (
               <button
                 key={item.id}

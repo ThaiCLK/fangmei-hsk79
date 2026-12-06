@@ -16,10 +16,9 @@ import { db, DEFAULT_PREFS, initDatabaseIfNeeded, savePrefs } from './db/databas
 import { assetUrl } from './utils/study';
 import { AppShell } from './components/AppShell';
 import { DashboardView } from './components/DashboardView';
-import { VocabView } from './components/VocabView';
+import { VocabView, type VocabSourceTab } from './components/VocabView';
 import { GrammarView } from './components/GrammarView';
 import { ExamRoomView } from './components/ExamRoomView';
-import { FlashcardsView } from './components/FlashcardsView';
 import { SettingsView } from './components/SettingsView';
 import { BlossomFX } from './components/BlossomFX';
 
@@ -42,6 +41,7 @@ export function App() {
   const [bookProgress, setBookProgress] = useState<BookProgressRecord[]>([]);
 
   const [selectedExamId, setSelectedExamId] = useState<string | null>(null);
+  const [vocabInitialTab, setVocabInitialTab] = useState<VocabSourceTab>('topics');
   const [ready, setReady] = useState(false);
 
   const reloadLocalData = useCallback(async () => {
@@ -212,9 +212,17 @@ export function App() {
     <>
       <BlossomFX enabled={prefs.cuteEffects} />
       <AppShell
-        activeTab={activeTab}
+        activeTab={activeTab === 'flashcards' ? 'vocab' : activeTab}
         onTabChange={(tab) => {
-          setActiveTab(tab);
+          if (tab === 'flashcards') {
+            setVocabInitialTab('srs');
+            setActiveTab('vocab');
+          } else {
+            if (tab === 'vocab' && activeTab !== 'vocab') {
+              setVocabInitialTab('topics');
+            }
+            setActiveTab(tab);
+          }
           if (tab !== 'exams') setSelectedExamId(null);
         }}
         prefs={prefs}
@@ -237,7 +245,15 @@ export function App() {
             vocabUnitsCount={vocabUnitIndex.length}
             grammarPointsTotal={grammarData.points.length}
             masteredIds={masteredIds}
-            onNavigate={setActiveTab}
+            onNavigate={(tab) => {
+              if (tab === 'flashcards') {
+                setVocabInitialTab('srs');
+                setActiveTab('vocab');
+              } else {
+                if (tab === 'vocab') setVocabInitialTab('topics');
+                setActiveTab(tab);
+              }
+            }}
             onStartExam={(examId) => {
               setSelectedExamId(examId);
               setActiveTab('exams');
@@ -245,17 +261,23 @@ export function App() {
           />
         )}
 
-        {activeTab === 'vocab' && (
+        {(activeTab === 'vocab' || activeTab === 'flashcards') && (
           <VocabView
             topics={vocabTopics}
             unitIndex={vocabUnitIndex}
+            flashcards={flashcards}
+            showPinyin={prefs.showPinyin}
+            initialSourceTab={vocabInitialTab}
             masteredIds={masteredIds}
             wordNotes={prefs.wordNotes ?? {}}
             cuteEffects={prefs.cuteEffects}
             bookProgressList={bookProgress}
+            onTogglePinyin={() => handleUpdatePrefs({ showPinyin: !prefs.showPinyin })}
             onToggleMastered={handleToggleMastered}
             onSaveWordNote={handleSaveWordNote}
             onSaveBookProgress={handleSaveBookProgress}
+            onReviewCard={handleReviewCard}
+            onDeleteCard={handleDeleteFlashcard}
             onCreateFlashcard={handleCreateFlashcard}
           />
         )}
@@ -286,18 +308,6 @@ export function App() {
             onAddQuickFlashcard={(hanzi, meaningVi, deck) =>
               handleCreateFlashcard({ hanzi, pinyin: '', meaningVi, deck })
             }
-          />
-        )}
-
-        {activeTab === 'flashcards' && (
-          <FlashcardsView
-            cards={flashcards}
-            showPinyin={prefs.showPinyin}
-            cuteEffects={prefs.cuteEffects}
-            onTogglePinyin={() => handleUpdatePrefs({ showPinyin: !prefs.showPinyin })}
-            onReviewCard={handleReviewCard}
-            onAddCard={handleCreateFlashcard}
-            onDeleteCard={handleDeleteFlashcard}
           />
         )}
 

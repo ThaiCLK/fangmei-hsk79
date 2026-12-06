@@ -1,4 +1,4 @@
-import React, { useMemo, useRef, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   Volume2,
   CheckCircle2,
@@ -12,9 +12,11 @@ import {
   FileText,
   Trophy,
   Loader2,
+  Layers,
 } from 'lucide-react';
 import type {
   BookProgressRecord,
+  FlashcardItem,
   VocabBookUnit,
   VocabSearchItem,
   VocabTopicLesson,
@@ -26,24 +28,35 @@ import { PdfBookReader } from './PdfBookReader';
 import { MochiMascot } from './MochiMascot';
 import { triggerBlossomShower } from './BlossomFX';
 import { RichVocabCard } from './RichVocabCard';
+import { LessonFlashcardDeck } from './LessonFlashcardDeck';
+import { FlashcardsView } from './FlashcardsView';
 import { WritingPadModal } from './WritingPadModal';
 import { assetUrl, speakChinese } from '../utils/study';
+
+export type VocabSourceTab = 'topics' | 'units' | 'srs';
 
 interface VocabViewProps {
   topics: VocabTopicLesson[];
   unitIndex: VocabUnitIndexEntry[];
+  flashcards: FlashcardItem[];
+  showPinyin: boolean;
+  initialSourceTab?: VocabSourceTab;
   masteredIds: string[];
   wordNotes: Record<string, string>;
   cuteEffects: boolean;
   bookProgressList: BookProgressRecord[];
+  onTogglePinyin: () => void;
   onToggleMastered: (id: string) => void;
   onSaveWordNote: (wordId: string, note: string) => void;
   onSaveBookProgress: (next: BookProgressRecord) => Promise<void>;
+  onReviewCard: (updated: FlashcardItem) => Promise<void>;
+  onDeleteCard: (id: string) => Promise<void>;
   onCreateFlashcard: (data: {
     hanzi: string;
     pinyin: string;
     meaningVi: string;
     exampleZh?: string;
+    exampleVi?: string;
     deck: string;
   }) => Promise<void>;
 }
@@ -79,30 +92,42 @@ function buildTopicQuiz(lesson: VocabTopicLesson, allWords: VocabTopicWord[], co
 export const VocabView: React.FC<VocabViewProps> = ({
   topics,
   unitIndex,
+  flashcards,
+  showPinyin,
+  initialSourceTab,
   masteredIds,
   wordNotes,
   cuteEffects,
   bookProgressList,
+  onTogglePinyin,
   onToggleMastered,
   onSaveWordNote,
   onSaveBookProgress,
+  onReviewCard,
+  onDeleteCard,
   onCreateFlashcard,
 }) => {
-  const [sourceTab, setSourceTab] = useState<'topics' | 'units'>('topics');
+  const [sourceTab, setSourceTab] = useState<VocabSourceTab>(initialSourceTab ?? 'topics');
   const [unitBookFilter, setUnitBookFilter] = useState<'hsk79-tap1' | 'hsk79-tap2'>('hsk79-tap1');
   const [selectedTopicId, setSelectedTopicId] = useState<string | null>(null);
   const [activeUnit, setActiveUnit] = useState<VocabBookUnit | null>(null);
   const [loadingUnitId, setLoadingUnitId] = useState<string | null>(null);
   const [unitPartFilter, setUnitPartFilter] = useState<0 | 1 | 2 | 3>(0);
-  const [lessonMode, setLessonMode] = useState<'study' | 'practice'>('study');
-  const [cardDisplayMode, setCardDisplayMode] = useState<'list' | 'flip'>('list');
-  const [flipIndex, setFlipIndex] = useState(0);
+  const [lessonMode, setLessonMode] = useState<'study' | 'flashcards' | 'practice'>('study');
   const [writingWord, setWritingWord] = useState<{ hanzi: string; pinyin?: string; meaningVi?: string } | null>(null);
   const [search, setSearch] = useState('');
   const [globalQuery, setGlobalQuery] = useState('');
   const [searchIndex, setSearchIndex] = useState<VocabSearchItem[] | null>(null);
   const [loadingSearch, setLoadingSearch] = useState(false);
   const [savedCardId, setSavedCardId] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (initialSourceTab) {
+      setSourceTab(initialSourceTab);
+      setSelectedTopicId(null);
+      setActiveUnit(null);
+    }
+  }, [initialSourceTab]);
 
   const unitCacheRef = useRef<Record<string, VocabBookUnit>>({});
 
@@ -131,14 +156,13 @@ export const VocabView: React.FC<VocabViewProps> = ({
 
   const openUnit = async (
     entry: VocabUnitIndexEntry,
-    mode: 'study' | 'practice',
+    mode: 'study' | 'flashcards' | 'practice',
     initialSearch = ''
   ) => {
     setLessonMode(mode);
     setUnitAnswers({});
     setUnitSubmitted(false);
     setSearch(initialSearch);
-    setFlipIndex(0);
     setUnitPartFilter(0);
 
     const cached = unitCacheRef.current[entry.id];
@@ -267,10 +291,10 @@ export const VocabView: React.FC<VocabViewProps> = ({
             </div>
           </div>
 
-          <div className="inline-flex p-1 rounded-[12px] bg-[var(--surface-tinted)] border border-[var(--border-subtle)]">
+          <div className="inline-flex p-1 rounded-[12px] bg-[var(--surface-tinted)] border border-[var(--border-subtle)] flex-wrap">
             <button
               onClick={() => setLessonMode('study')}
-              className={`px-3.5 py-1.5 rounded-[9px] text-[12.5px] font-semibold cursor-pointer ${
+              className={`px-3 py-1.5 rounded-[9px] text-[12.5px] font-semibold cursor-pointer ${
                 lessonMode === 'study'
                   ? 'bg-[var(--surface)] text-[var(--sakura)] shadow-[var(--shadow-card)]'
                   : 'text-[var(--ink-secondary)]'
@@ -279,150 +303,127 @@ export const VocabView: React.FC<VocabViewProps> = ({
               Học từ ({activeTopic.words.length})
             </button>
             <button
+              onClick={() => setLessonMode('flashcards')}
+              className={`px-3 py-1.5 rounded-[9px] text-[12.5px] font-semibold inline-flex items-center gap-1 cursor-pointer ${
+                lessonMode === 'flashcards'
+                  ? 'bg-[var(--surface)] text-[var(--sakura)] shadow-[var(--shadow-card)]'
+                  : 'text-[var(--ink-secondary)]'
+              }`}
+            >
+              <Layers className="w-3.5 h-3.5" />
+              <span>Flashcard</span>
+            </button>
+            <button
               onClick={() => startTopicQuiz(activeTopic, quizKind)}
-              className={`px-3.5 py-1.5 rounded-[9px] text-[12.5px] font-semibold cursor-pointer ${
+              className={`px-3 py-1.5 rounded-[9px] text-[12.5px] font-semibold cursor-pointer ${
                 lessonMode === 'practice'
                   ? 'bg-[var(--surface)] text-[var(--sakura)] shadow-[var(--shadow-card)]'
                   : 'text-[var(--ink-secondary)]'
               }`}
             >
-              Làm bài luyện tập
+              Bài tập
             </button>
           </div>
         </div>
 
-        {lessonMode === 'study' ? (
+        {lessonMode === 'flashcards' ? (
+          <>
+            <LessonFlashcardDeck
+              lessonKey={activeTopic.id}
+              lessonTitle={`${activeTopic.titleZh} · ${activeTopic.titleVi}`}
+              words={activeTopic.words}
+              showPinyin={showPinyin}
+              cuteEffects={cuteEffects}
+              masteredSet={masteredSet}
+              savedCardId={savedCardId}
+              wordNotes={wordNotes}
+              onTogglePinyin={onTogglePinyin}
+              onToggleMastered={onToggleMastered}
+              onSaveNote={onSaveWordNote}
+              onOpenWritingPad={(w) =>
+                setWritingWord({ hanzi: w.hanzi, pinyin: w.pinyin, meaningVi: w.meaningVi })
+              }
+              onSaveFlashcard={async (w) => {
+                await onCreateFlashcard({
+                  hanzi: w.hanzi,
+                  pinyin: w.pinyin,
+                  meaningVi: w.meaningVi,
+                  exampleZh: w.examples?.[0]?.zh || '',
+                  exampleVi: w.examples?.[0]?.vi || '',
+                  deck: activeTopic.titleVi,
+                });
+                setSavedCardId(w.id);
+                window.setTimeout(() => setSavedCardId(null), 1800);
+              }}
+            />
+            {writingWord && (
+              <WritingPadModal
+                hanzi={writingWord.hanzi}
+                pinyin={writingWord.pinyin}
+                meaningVi={writingWord.meaningVi}
+                onClose={() => setWritingWord(null)}
+              />
+            )}
+          </>
+        ) : lessonMode === 'study' ? (
           <div className="space-y-4">
-            <div className="flex flex-col sm:flex-row gap-2.5">
+            <div className="flex flex-col sm:flex-row gap-2.5 max-w-4xl mx-auto">
               <div className="relative flex-1">
                 <Search className="w-4 h-4 text-[var(--ink-muted)] absolute left-3.5 top-1/2 -translate-y-1/2" />
                 <input
                   type="text"
                   value={search}
-                  onChange={(e) => {
-                    setSearch(e.target.value);
-                    setFlipIndex(0);
-                  }}
+                  onChange={(e) => setSearch(e.target.value)}
                   placeholder="Tìm nhanh chữ Hán, Pinyin hoặc nghĩa tiếng Việt trong bài..."
                   className="sakura-input w-full h-10 pl-10 pr-4 text-[13.5px]"
                 />
               </div>
               <div className="flex items-center gap-2 shrink-0">
-                <div className="inline-flex p-1 rounded-[11px] bg-[var(--surface-tinted)] border border-[var(--border-subtle)]">
-                  <button
-                    onClick={() => setCardDisplayMode('list')}
-                    className={`px-3 py-1 rounded-[8px] text-[12px] font-semibold cursor-pointer ${
-                      cardDisplayMode === 'list'
-                        ? 'bg-[var(--surface)] text-[var(--sakura)] shadow-[var(--shadow-card)]'
-                        : 'text-[var(--ink-secondary)]'
-                    }`}
-                  >
-                    Chi tiết
-                  </button>
-                  <button
-                    onClick={() => {
-                      setCardDisplayMode('flip');
-                      setFlipIndex(0);
-                    }}
-                    className={`px-3 py-1 rounded-[8px] text-[12px] font-semibold cursor-pointer ${
-                      cardDisplayMode === 'flip'
-                        ? 'bg-[var(--surface)] text-[var(--sakura)] shadow-[var(--shadow-card)]'
-                        : 'text-[var(--ink-secondary)]'
-                    }`}
-                  >
-                    Lật thẻ
-                  </button>
-                </div>
+                <button
+                  onClick={() => setLessonMode('flashcards')}
+                  className="h-10 px-4 rounded-[11px] bg-[var(--surface-blush)] hover:bg-[var(--sakura)] hover:text-white text-[var(--sakura)] text-[13px] font-semibold inline-flex items-center justify-center gap-1.5 cursor-pointer"
+                >
+                  <Layers className="w-4 h-4" />
+                  <span>Học Flashcard</span>
+                </button>
                 <button
                   onClick={() => startTopicQuiz(activeTopic, 'zh2vi')}
                   className="h-10 px-4 rounded-[11px] bg-[var(--sakura)] hover:bg-[var(--sakura-hover)] text-white text-[13px] font-semibold inline-flex items-center justify-center gap-1.5 cursor-pointer"
                 >
                   <Sparkles className="w-4 h-4" />
-                  <span>Luyện bài tập</span>
+                  <span>Làm bài tập</span>
                 </button>
               </div>
             </div>
 
-            {cardDisplayMode === 'flip' && filteredWords.length > 0 ? (
-              <div className="max-w-3xl mx-auto space-y-3">
-                <div className="flex items-center justify-between text-[12.5px] text-[var(--ink-muted)] tabular-nums px-1">
-                  <span>Thẻ {Math.min(flipIndex + 1, filteredWords.length)} / {filteredWords.length}</span>
-                  <div className="flex gap-2">
-                    <button
-                      disabled={flipIndex <= 0}
-                      onClick={() => setFlipIndex((i) => Math.max(0, i - 1))}
-                      className="h-8 px-3 rounded-[9px] bg-[var(--surface)] shadow-[var(--shadow-card)] disabled:opacity-40 text-[12px] font-semibold text-[var(--ink-secondary)] cursor-pointer"
-                    >
-                      ← Từ trước
-                    </button>
-                    <button
-                      disabled={flipIndex >= filteredWords.length - 1}
-                      onClick={() => setFlipIndex((i) => Math.min(filteredWords.length - 1, i + 1))}
-                      className="h-8 px-3 rounded-[9px] bg-[var(--surface-blush)] disabled:opacity-40 text-[12px] font-semibold text-[var(--sakura)] cursor-pointer"
-                    >
-                      Từ tiếp →
-                    </button>
-                  </div>
-                </div>
-                {(() => {
-                  const w = filteredWords[Math.min(flipIndex, filteredWords.length - 1)];
-                  return (
-                    <RichVocabCard
-                      key={w.id}
-                      word={w}
-                      flipMode
-                      isMastered={masteredSet.has(w.id)}
-                      savedFlashcard={savedCardId === w.id}
-                      noteText={wordNotes[w.id] || ''}
-                      onToggleMastered={() => onToggleMastered(w.id)}
-                      onSaveNote={(txt) => onSaveWordNote(w.id, txt)}
-                      onOpenWritingPad={() =>
-                        setWritingWord({ hanzi: w.hanzi, pinyin: w.pinyin, meaningVi: w.meaningVi })
-                      }
-                      onSaveFlashcard={async () => {
-                        await onCreateFlashcard({
-                          hanzi: w.hanzi,
-                          pinyin: w.pinyin,
-                          meaningVi: w.meaningVi,
-                          exampleZh: w.examples?.[0]?.zh || '',
-                          deck: activeTopic.titleVi,
-                        });
-                        setSavedCardId(w.id);
-                        window.setTimeout(() => setSavedCardId(null), 1800);
-                      }}
-                    />
-                  );
-                })()}
-              </div>
-            ) : (
-              <div className="max-w-4xl mx-auto space-y-4">
-                {filteredWords.map((w) => (
-                  <RichVocabCard
-                    key={w.id}
-                    word={w}
-                    isMastered={masteredSet.has(w.id)}
-                    savedFlashcard={savedCardId === w.id}
-                    noteText={wordNotes[w.id] || ''}
-                    onToggleMastered={() => onToggleMastered(w.id)}
-                    onSaveNote={(txt) => onSaveWordNote(w.id, txt)}
-                    onOpenWritingPad={() =>
-                      setWritingWord({ hanzi: w.hanzi, pinyin: w.pinyin, meaningVi: w.meaningVi })
-                    }
-                    onSaveFlashcard={async () => {
-                      await onCreateFlashcard({
-                        hanzi: w.hanzi,
-                        pinyin: w.pinyin,
-                        meaningVi: w.meaningVi,
-                        exampleZh: w.examples?.[0]?.zh || '',
-                        deck: activeTopic.titleVi,
-                      });
-                      setSavedCardId(w.id);
-                      window.setTimeout(() => setSavedCardId(null), 1800);
-                    }}
-                  />
-                ))}
-              </div>
-            )}
+            <div className="max-w-4xl mx-auto space-y-4">
+              {filteredWords.map((w) => (
+                <RichVocabCard
+                  key={w.id}
+                  word={w}
+                  isMastered={masteredSet.has(w.id)}
+                  savedFlashcard={savedCardId === w.id}
+                  noteText={wordNotes[w.id] || ''}
+                  onToggleMastered={() => onToggleMastered(w.id)}
+                  onSaveNote={(txt) => onSaveWordNote(w.id, txt)}
+                  onOpenWritingPad={() =>
+                    setWritingWord({ hanzi: w.hanzi, pinyin: w.pinyin, meaningVi: w.meaningVi })
+                  }
+                  onSaveFlashcard={async () => {
+                    await onCreateFlashcard({
+                      hanzi: w.hanzi,
+                      pinyin: w.pinyin,
+                      meaningVi: w.meaningVi,
+                      exampleZh: w.examples?.[0]?.zh || '',
+                      exampleVi: w.examples?.[0]?.vi || '',
+                      deck: activeTopic.titleVi,
+                    });
+                    setSavedCardId(w.id);
+                    window.setTimeout(() => setSavedCardId(null), 1800);
+                  }}
+                />
+              ))}
+            </div>
 
             {writingWord && (
               <WritingPadModal
@@ -657,7 +658,6 @@ export const VocabView: React.FC<VocabViewProps> = ({
                 setUnitAnswers({});
                 setUnitSubmitted(false);
                 setSearch('');
-                setFlipIndex(0);
                 setUnitPartFilter(0);
               }}
               className="w-9 h-9 rounded-[10px] bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] flex items-center justify-center shrink-0 cursor-pointer"
@@ -682,7 +682,7 @@ export const VocabView: React.FC<VocabViewProps> = ({
               <FileText className="w-3.5 h-3.5 text-[var(--sakura)]" />
               <span>Xem sách gốc (Tr. {activeUnit.pageStart})</span>
             </button>
-            <div className="inline-flex p-1 rounded-[12px] bg-[var(--surface-tinted)] border border-[var(--border-subtle)]">
+            <div className="inline-flex p-1 rounded-[12px] bg-[var(--surface-tinted)] border border-[var(--border-subtle)] flex-wrap">
               <button
                 onClick={() => setLessonMode('study')}
                 className={`px-3 py-1.5 rounded-[9px] text-[12.5px] font-semibold cursor-pointer ${
@@ -692,6 +692,17 @@ export const VocabView: React.FC<VocabViewProps> = ({
                 }`}
               >
                 Từ vựng ({activeUnit.words.length})
+              </button>
+              <button
+                onClick={() => setLessonMode('flashcards')}
+                className={`px-3 py-1.5 rounded-[9px] text-[12.5px] font-semibold inline-flex items-center gap-1 cursor-pointer ${
+                  lessonMode === 'flashcards'
+                    ? 'bg-[var(--surface)] text-[var(--sakura)] shadow-[var(--shadow-card)]'
+                    : 'text-[var(--ink-secondary)]'
+                }`}
+              >
+                <Layers className="w-3.5 h-3.5" />
+                <span>Flashcard</span>
               </button>
               <button
                 onClick={() => setLessonMode('practice')}
@@ -707,7 +718,82 @@ export const VocabView: React.FC<VocabViewProps> = ({
           </div>
         </div>
 
-        {lessonMode === 'study' ? (() => {
+        {lessonMode === 'flashcards' ? (() => {
+          const partOptions =
+            activeUnit.words.length > 20
+              ? [
+                  { value: 0 as const, label: `Tất cả (${activeUnit.words.length})` },
+                  { value: 1 as const, label: 'Phần 1 · 20 từ đầu' },
+                  { value: 2 as const, label: 'Phần 2 · 20 từ giữa' },
+                  ...(activeUnit.words.length > 40
+                    ? [{ value: 3 as const, label: `Phần 3 · ${activeUnit.words.length - 40} từ cuối` }]
+                    : []),
+                ]
+              : undefined;
+
+          const partSliced =
+            unitPartFilter === 0
+              ? activeUnit.words
+              : activeUnit.words.slice((unitPartFilter - 1) * 20, unitPartFilter * 20);
+
+          const deckWords = partSliced.map((w) => ({
+            id: `${activeUnit.id}-w${w.no}`,
+            orderNo: w.no,
+            hanzi: w.hanzi,
+            pinyin: w.pinyin,
+            pos: w.pos,
+            meaningVi: w.meaningVi || w.meaning,
+            meaningEn: w.meaningEn,
+            collocations: w.collocationList,
+            examples: w.examples,
+            synonyms: w.synonyms,
+            antonyms: w.antonyms,
+          }));
+
+          return (
+            <>
+              <LessonFlashcardDeck
+                lessonKey={activeUnit.id}
+                lessonTitle={activeUnit.title}
+                words={deckWords}
+                showPinyin={showPinyin}
+                cuteEffects={cuteEffects}
+                masteredSet={masteredSet}
+                savedCardId={savedCardId}
+                wordNotes={wordNotes}
+                partOptions={partOptions}
+                activePart={unitPartFilter}
+                onChangePart={setUnitPartFilter}
+                onTogglePinyin={onTogglePinyin}
+                onToggleMastered={onToggleMastered}
+                onSaveNote={onSaveWordNote}
+                onOpenWritingPad={(w) =>
+                  setWritingWord({ hanzi: w.hanzi, pinyin: w.pinyin, meaningVi: w.meaningVi })
+                }
+                onSaveFlashcard={async (w) => {
+                  await onCreateFlashcard({
+                    hanzi: w.hanzi,
+                    pinyin: w.pinyin,
+                    meaningVi: w.meaningVi,
+                    exampleZh: w.examples?.[0]?.zh || '',
+                    exampleVi: w.examples?.[0]?.vi || '',
+                    deck: activeUnit.title,
+                  });
+                  setSavedCardId(w.id);
+                  window.setTimeout(() => setSavedCardId(null), 1600);
+                }}
+              />
+              {writingWord && (
+                <WritingPadModal
+                  hanzi={writingWord.hanzi}
+                  pinyin={writingWord.pinyin}
+                  meaningVi={writingWord.meaningVi}
+                  onClose={() => setWritingWord(null)}
+                />
+              )}
+            </>
+          );
+        })() : lessonMode === 'study' ? (() => {
           const partSliced =
             unitPartFilter === 0 || search.trim()
               ? activeUnit.words
@@ -724,13 +810,12 @@ export const VocabView: React.FC<VocabViewProps> = ({
             );
           });
 
-          const renderUnitWordCard = (w: (typeof activeUnit.words)[number], isFlip: boolean) => {
+          const renderUnitWordCard = (w: (typeof activeUnit.words)[number]) => {
             const wid = `${activeUnit.id}-w${w.no}`;
             const viMeaning = w.meaningVi || w.meaning;
             return (
               <RichVocabCard
                 key={wid}
-                flipMode={isFlip}
                 word={{
                   id: wid,
                   orderNo: w.no,
@@ -758,6 +843,7 @@ export const VocabView: React.FC<VocabViewProps> = ({
                     pinyin: w.pinyin,
                     meaningVi: viMeaning,
                     exampleZh: w.examples?.[0]?.zh || w.collocations,
+                    exampleVi: w.examples?.[0]?.vi || '',
                     deck: activeUnit.title,
                   });
                   setSavedCardId(wid);
@@ -775,39 +861,18 @@ export const VocabView: React.FC<VocabViewProps> = ({
                   <input
                     type="text"
                     value={search}
-                    onChange={(e) => {
-                      setSearch(e.target.value);
-                      setFlipIndex(0);
-                    }}
+                    onChange={(e) => setSearch(e.target.value)}
                     placeholder="Tìm nhanh chữ Hán, Pinyin, nghĩa Việt hoặc tiếng Anh..."
                     className="sakura-input w-full h-10 pl-10 pr-4 text-[13.5px]"
                   />
                 </div>
-                <div className="inline-flex p-1 rounded-[11px] bg-[var(--surface-tinted)] border border-[var(--border-subtle)] shrink-0 self-start">
-                  <button
-                    onClick={() => setCardDisplayMode('list')}
-                    className={`px-3.5 py-1 rounded-[8px] text-[12px] font-semibold cursor-pointer ${
-                      cardDisplayMode === 'list'
-                        ? 'bg-[var(--surface)] text-[var(--sakura)] shadow-[var(--shadow-card)]'
-                        : 'text-[var(--ink-secondary)]'
-                    }`}
-                  >
-                    Chi tiết
-                  </button>
-                  <button
-                    onClick={() => {
-                      setCardDisplayMode('flip');
-                      setFlipIndex(0);
-                    }}
-                    className={`px-3.5 py-1 rounded-[8px] text-[12px] font-semibold cursor-pointer ${
-                      cardDisplayMode === 'flip'
-                        ? 'bg-[var(--surface)] text-[var(--sakura)] shadow-[var(--shadow-card)]'
-                        : 'text-[var(--ink-secondary)]'
-                    }`}
-                  >
-                    Lật thẻ
-                  </button>
-                </div>
+                <button
+                  onClick={() => setLessonMode('flashcards')}
+                  className="h-10 px-4 rounded-[11px] bg-[var(--surface-blush)] hover:bg-[var(--sakura)] hover:text-white text-[var(--sakura)] text-[13px] font-semibold inline-flex items-center justify-center gap-1.5 shrink-0 cursor-pointer"
+                >
+                  <Layers className="w-4 h-4" />
+                  <span>Học Flashcard (có xáo trộn)</span>
+                </button>
               </div>
 
               {/* Part 1 / Part 2 / Part 3 quick filter matching the 3 textbook sections */}
@@ -823,10 +888,7 @@ export const VocabView: React.FC<VocabViewProps> = ({
                     .map((item) => (
                       <button
                         key={item.p}
-                        onClick={() => {
-                          setUnitPartFilter(item.p);
-                          setFlipIndex(0);
-                        }}
+                        onClick={() => setUnitPartFilter(item.p)}
                         className={`h-8 px-3 rounded-full text-[12px] font-semibold cursor-pointer ${
                           unitPartFilter === item.p
                             ? 'bg-[var(--sakura)] text-white'
@@ -839,39 +901,9 @@ export const VocabView: React.FC<VocabViewProps> = ({
                 </div>
               )}
 
-              {cardDisplayMode === 'flip' && filteredUnitWords.length > 0 ? (
-                <div className="max-w-3xl mx-auto space-y-3">
-                  <div className="flex items-center justify-between text-[12.5px] text-[var(--ink-muted)] tabular-nums px-1">
-                    <span>
-                      Thẻ {Math.min(flipIndex + 1, filteredUnitWords.length)} / {filteredUnitWords.length}
-                    </span>
-                    <div className="flex gap-2">
-                      <button
-                        disabled={flipIndex <= 0}
-                        onClick={() => setFlipIndex((i) => Math.max(0, i - 1))}
-                        className="h-8 px-3 rounded-[9px] bg-[var(--surface)] shadow-[var(--shadow-card)] disabled:opacity-40 text-[12px] font-semibold text-[var(--ink-secondary)] cursor-pointer"
-                      >
-                        ← Từ trước
-                      </button>
-                      <button
-                        disabled={flipIndex >= filteredUnitWords.length - 1}
-                        onClick={() => setFlipIndex((i) => Math.min(filteredUnitWords.length - 1, i + 1))}
-                        className="h-8 px-3 rounded-[9px] bg-[var(--surface-blush)] disabled:opacity-40 text-[12px] font-semibold text-[var(--sakura)] cursor-pointer"
-                      >
-                        Từ tiếp →
-                      </button>
-                    </div>
-                  </div>
-                  {renderUnitWordCard(
-                    filteredUnitWords[Math.min(flipIndex, filteredUnitWords.length - 1)],
-                    true
-                  )}
-                </div>
-              ) : (
-                <div className="max-w-4xl mx-auto space-y-4">
-                  {filteredUnitWords.map((w) => renderUnitWordCard(w, false))}
-                </div>
-              )}
+              <div className="max-w-4xl mx-auto space-y-4">
+                {filteredUnitWords.map((w) => renderUnitWordCard(w))}
+              </div>
 
               {writingWord && (
                 <WritingPadModal
@@ -1012,20 +1044,20 @@ export const VocabView: React.FC<VocabViewProps> = ({
           </p>
         </div>
 
-        <div className="inline-flex p-1 rounded-[13px] bg-[var(--surface-tinted)] border border-[var(--border-subtle)] self-start">
+        <div className="inline-flex p-1 rounded-[13px] bg-[var(--surface-tinted)] border border-[var(--border-subtle)] self-start shrink-0 overflow-x-auto max-w-full">
           <button
             onClick={() => setSourceTab('topics')}
-            className={`px-4 py-2 rounded-[10px] text-[13px] font-semibold cursor-pointer ${
+            className={`px-3 py-2 rounded-[10px] text-[12.5px] font-semibold whitespace-nowrap cursor-pointer ${
               sourceTab === 'topics'
                 ? 'bg-[var(--surface)] text-[var(--sakura)] shadow-[var(--shadow-card)]'
                 : 'text-[var(--ink-secondary)]'
             }`}
           >
-            Từ vựng ăn điểm ({topics.length} bài)
+            Từ ăn điểm ({topics.length} bài)
           </button>
           <button
             onClick={() => setSourceTab('units')}
-            className={`px-4 py-2 rounded-[10px] text-[13px] font-semibold cursor-pointer ${
+            className={`px-3 py-2 rounded-[10px] text-[12.5px] font-semibold whitespace-nowrap cursor-pointer ${
               sourceTab === 'units'
                 ? 'bg-[var(--surface)] text-[var(--sakura)] shadow-[var(--shadow-card)]'
                 : 'text-[var(--ink-secondary)]'
@@ -1033,10 +1065,32 @@ export const VocabView: React.FC<VocabViewProps> = ({
           >
             Giáo trình Tập 1–2 ({unitIndex.length} Unit)
           </button>
+          <button
+            onClick={() => setSourceTab('srs')}
+            className={`px-3 py-2 rounded-[10px] text-[12.5px] font-semibold whitespace-nowrap inline-flex items-center gap-1.5 cursor-pointer ${
+              sourceTab === 'srs'
+                ? 'bg-[var(--surface)] text-[var(--sakura)] shadow-[var(--shadow-card)]'
+                : 'text-[var(--ink-secondary)]'
+            }`}
+          >
+            <Layers className="w-3.5 h-3.5" />
+            <span>Thẻ SRS ({flashcards.length})</span>
+          </button>
         </div>
       </div>
 
-      {sourceTab === 'topics' ? (
+      {sourceTab === 'srs' ? (
+        <FlashcardsView
+          embedded
+          cards={flashcards}
+          showPinyin={showPinyin}
+          cuteEffects={cuteEffects}
+          onTogglePinyin={onTogglePinyin}
+          onReviewCard={onReviewCard}
+          onAddCard={onCreateFlashcard}
+          onDeleteCard={onDeleteCard}
+        />
+      ) : sourceTab === 'topics' ? (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {topics.map((topic, idx) => {
             const doneCount = topic.words.filter((w) => masteredSet.has(w.id)).length;
@@ -1072,24 +1126,34 @@ export const VocabView: React.FC<VocabViewProps> = ({
                   <div className="h-1.5 rounded-full bg-[var(--surface-tinted)] overflow-hidden">
                     <div className="h-full bg-[var(--sakura)] rounded-full" style={{ width: `${pct}%` }} />
                   </div>
-                  <div className="grid grid-cols-2 gap-2">
+                  <div className="grid grid-cols-3 gap-1.5">
                     <button
                       onClick={() => {
                         setSelectedTopicId(topic.id);
                         setLessonMode('study');
                       }}
-                      className="h-9 rounded-[10px] bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] text-[var(--ink-primary)] text-[12.5px] font-semibold cursor-pointer"
+                      className="h-9 rounded-[10px] bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] text-[var(--ink-primary)] text-[12px] font-semibold cursor-pointer"
                     >
                       Học từ
                     </button>
                     <button
                       onClick={() => {
                         setSelectedTopicId(topic.id);
+                        setLessonMode('flashcards');
+                      }}
+                      className="h-9 rounded-[10px] bg-[var(--surface-blush)] hover:opacity-90 text-[var(--sakura)] text-[12px] font-semibold inline-flex items-center justify-center gap-1 cursor-pointer"
+                    >
+                      <Layers className="w-3.5 h-3.5" />
+                      <span>Flashcard</span>
+                    </button>
+                    <button
+                      onClick={() => {
+                        setSelectedTopicId(topic.id);
                         startTopicQuiz(topic, 'zh2vi');
                       }}
-                      className="h-9 rounded-[10px] bg-[var(--sakura)] hover:bg-[var(--sakura-hover)] text-white text-[12.5px] font-semibold cursor-pointer"
+                      className="h-9 rounded-[10px] bg-[var(--sakura)] hover:bg-[var(--sakura-hover)] text-white text-[12px] font-semibold cursor-pointer"
                     >
-                      Làm bài tập
+                      Bài tập
                     </button>
                   </div>
                 </div>
@@ -1229,21 +1293,29 @@ export const VocabView: React.FC<VocabViewProps> = ({
                     </div>
                   </div>
 
-                  <div className="grid grid-cols-2 gap-2">
+                  <div className="grid grid-cols-3 gap-1.5">
                     <button
                       disabled={isLoading}
                       onClick={() => openUnit(unit, 'study')}
-                      className="h-9 rounded-[10px] bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] text-[var(--ink-primary)] text-[12.5px] font-semibold inline-flex items-center justify-center gap-1.5 cursor-pointer disabled:opacity-60"
+                      className="h-9 rounded-[10px] bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] text-[var(--ink-primary)] text-[12px] font-semibold inline-flex items-center justify-center gap-1 cursor-pointer disabled:opacity-60"
                     >
                       {isLoading ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : null}
                       <span>Học từ</span>
                     </button>
                     <button
                       disabled={isLoading}
-                      onClick={() => openUnit(unit, 'practice')}
-                      className="h-9 rounded-[10px] bg-[var(--sakura)] hover:bg-[var(--sakura-hover)] text-white text-[12.5px] font-semibold cursor-pointer disabled:opacity-60"
+                      onClick={() => openUnit(unit, 'flashcards')}
+                      className="h-9 rounded-[10px] bg-[var(--surface-blush)] hover:opacity-90 text-[var(--sakura)] text-[12px] font-semibold inline-flex items-center justify-center gap-1 cursor-pointer disabled:opacity-60"
                     >
-                      Làm bài tập
+                      <Layers className="w-3.5 h-3.5" />
+                      <span>Flashcard</span>
+                    </button>
+                    <button
+                      disabled={isLoading}
+                      onClick={() => openUnit(unit, 'practice')}
+                      className="h-9 rounded-[10px] bg-[var(--sakura)] hover:bg-[var(--sakura-hover)] text-white text-[12px] font-semibold cursor-pointer disabled:opacity-60"
+                    >
+                      Bài tập
                     </button>
                   </div>
                 </div>

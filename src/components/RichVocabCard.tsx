@@ -38,6 +38,7 @@ interface RichVocabCardProps {
   savedFlashcard: boolean;
   noteText: string;
   flipMode?: boolean;
+  onFlipBack?: () => void;
   onToggleMastered: () => void;
   onSaveFlashcard: () => void;
   onSaveNote: (text: string) => void;
@@ -108,6 +109,7 @@ export const RichVocabCard: React.FC<RichVocabCardProps> = ({
   savedFlashcard,
   noteText,
   flipMode = false,
+  onFlipBack,
   onToggleMastered,
   onSaveFlashcard,
   onSaveNote,
@@ -459,10 +461,10 @@ export const RichVocabCard: React.FC<RichVocabCardProps> = ({
           </button>
         </div>
 
-        {flipMode && (
+        {(flipMode || onFlipBack) && (
           <button
             type="button"
-            onClick={() => setFlipped(false)}
+            onClick={() => (onFlipBack ? onFlipBack() : setFlipped(false))}
             className="text-[12.5px] font-medium text-[var(--ink-muted)] hover:text-[var(--sakura)] inline-flex items-center gap-1.5 cursor-pointer"
           >
             <span>Bấm để lật lại</span>
