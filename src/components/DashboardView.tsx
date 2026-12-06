@@ -137,7 +137,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                 Chào buổi học mới! Hôm nay luyện bài nào trước?
               </h1>
               <p className="text-[14px] text-[var(--ink-secondary)] leading-relaxed">
-                Sẵn sàng <strong className="text-[var(--sakura)] tabular-nums">{vocabTopicsCount} bài Từ vựng ăn điểm</strong>,{' '}
+                Sẵn sàng <strong className="text-[var(--sakura)] tabular-nums">{vocabUnitsCount} Unit Từ vựng Tập 1–2</strong>,{' '}
                 <strong className="text-[var(--ink-primary)] tabular-nums">{grammarPointsTotal} bài Ngữ pháp cao cấp</strong> kèm bài tập chấm điểm tức thì và{' '}
                 <strong className="text-[var(--ink-primary)] tabular-nums">{dueCards.length} thẻ SRS</strong>.
               </p>
@@ -172,7 +172,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
               <span>Từ vựng HSK 7–9 · Bóc tách từng bài</span>
             </div>
             <h2 className="text-[18px] font-bold text-[var(--ink-primary)]">
-              {vocabWordsTotal} từ ăn điểm ({vocabTopicsCount} chủ đề) + {vocabUnitsCount} Unit giáo trình
+              {vocabWordsTotal.toLocaleString('vi-VN')} từ HSK 7–9 ({vocabUnitsCount} Unit Tập 1–2 + {vocabTopicsCount} chủ đề)
             </h2>
             <p className="text-[13px] text-[var(--ink-secondary)] leading-relaxed">
               Học phát âm, nghĩa tiếng Việt và làm bài tập trắc nghiệm Hán↔Việt, nghe chọn từ, điền từ & chọn vị trí câu chuẩn sách.

@@ -41,9 +41,20 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,json,woff2}'],
-        globIgnores: ['**/pdfjs/**'],
+        globIgnores: ['**/pdfjs/**', '**/data/units/**', '**/data/vocab-search-index.json'],
         maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
         runtimeCaching: [
+          {
+            urlPattern: /\/data\/(units\/.*\.json|vocab-search-index\.json)$/i,
+            handler: 'StaleWhileRevalidate',
+            options: {
+              cacheName: 'hsk79-vocab-units',
+              expiration: {
+                maxEntries: 120,
+                maxAgeSeconds: 60 * 60 * 24 * 60,
+              },
+            },
+          },
           {
             urlPattern: /\/pdfjs\/.*/i,
             handler: 'CacheFirst',

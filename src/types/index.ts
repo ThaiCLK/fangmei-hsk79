@@ -199,9 +199,31 @@ export interface VocabBookUnit {
   bookId: 'hsk79-tap1' | 'hsk79-tap2';
   unitNumber: number;
   title: string;
+  wordRange?: string;
   pageStart: number;
   words: VocabUnitWord[];
   exercises: VocabExerciseMCQ[];
+}
+
+export interface VocabUnitIndexEntry {
+  id: string;
+  bookId: 'hsk79-tap1' | 'hsk79-tap2';
+  unitNumber: number;
+  title: string;
+  wordRange: string;
+  pageStart: number;
+  wordCount: number;
+  exerciseCount: number;
+  previewWords: string[];
+  file: string;
+}
+
+export interface VocabSearchItem {
+  u: number;
+  n: number;
+  h: string;
+  p: string;
+  v: string;
 }
 
 export interface GrammarExerciseItem {

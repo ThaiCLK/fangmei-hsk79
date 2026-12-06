@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useMemo, useRef, useState } from 'react';
 import {
   Volume2,
   CheckCircle2,
@@ -11,12 +11,15 @@ import {
   Headphones,
   FileText,
   Trophy,
+  Loader2,
 } from 'lucide-react';
 import type {
   BookProgressRecord,
   VocabBookUnit,
+  VocabSearchItem,
   VocabTopicLesson,
   VocabTopicWord,
+  VocabUnitIndexEntry,
 } from '../types';
 import { BOOKS_CATALOG } from '../data/catalog';
 import { PdfBookReader } from './PdfBookReader';
@@ -24,11 +27,11 @@ import { MochiMascot } from './MochiMascot';
 import { triggerBlossomShower } from './BlossomFX';
 import { RichVocabCard } from './RichVocabCard';
 import { WritingPadModal } from './WritingPadModal';
-import { speakChinese } from '../utils/study';
+import { assetUrl, speakChinese } from '../utils/study';
 
 interface VocabViewProps {
   topics: VocabTopicLesson[];
-  units: VocabBookUnit[];
+  unitIndex: VocabUnitIndexEntry[];
   masteredIds: string[];
   wordNotes: Record<string, string>;
   cuteEffects: boolean;
@@ -75,7 +78,7 @@ function buildTopicQuiz(lesson: VocabTopicLesson, allWords: VocabTopicWord[], co
 
 export const VocabView: React.FC<VocabViewProps> = ({
   topics,
-  units,
+  unitIndex,
   masteredIds,
   wordNotes,
   cuteEffects,
@@ -88,13 +91,20 @@ export const VocabView: React.FC<VocabViewProps> = ({
   const [sourceTab, setSourceTab] = useState<'topics' | 'units'>('topics');
   const [unitBookFilter, setUnitBookFilter] = useState<'hsk79-tap1' | 'hsk79-tap2'>('hsk79-tap1');
   const [selectedTopicId, setSelectedTopicId] = useState<string | null>(null);
-  const [selectedUnitId, setSelectedUnitId] = useState<string | null>(null);
+  const [activeUnit, setActiveUnit] = useState<VocabBookUnit | null>(null);
+  const [loadingUnitId, setLoadingUnitId] = useState<string | null>(null);
+  const [unitPartFilter, setUnitPartFilter] = useState<0 | 1 | 2 | 3>(0);
   const [lessonMode, setLessonMode] = useState<'study' | 'practice'>('study');
   const [cardDisplayMode, setCardDisplayMode] = useState<'list' | 'flip'>('list');
   const [flipIndex, setFlipIndex] = useState(0);
   const [writingWord, setWritingWord] = useState<{ hanzi: string; pinyin?: string; meaningVi?: string } | null>(null);
   const [search, setSearch] = useState('');
+  const [globalQuery, setGlobalQuery] = useState('');
+  const [searchIndex, setSearchIndex] = useState<VocabSearchItem[] | null>(null);
+  const [loadingSearch, setLoadingSearch] = useState(false);
   const [savedCardId, setSavedCardId] = useState<string | null>(null);
+
+  const unitCacheRef = useRef<Record<string, VocabBookUnit>>({});
 
   // PDF reader modal/subview when user clicks "Xem trang PDF gốc"
   const [pdfOverlay, setPdfOverlay] = useState<{ bookId: string; page: number } | null>(null);
@@ -118,10 +128,68 @@ export const VocabView: React.FC<VocabViewProps> = ({
     () => topics.find((t) => t.id === selectedTopicId) ?? null,
     [topics, selectedTopicId]
   );
-  const activeUnit = useMemo(
-    () => units.find((u) => u.id === selectedUnitId) ?? null,
-    [units, selectedUnitId]
-  );
+
+  const openUnit = async (
+    entry: VocabUnitIndexEntry,
+    mode: 'study' | 'practice',
+    initialSearch = ''
+  ) => {
+    setLessonMode(mode);
+    setUnitAnswers({});
+    setUnitSubmitted(false);
+    setSearch(initialSearch);
+    setFlipIndex(0);
+    setUnitPartFilter(0);
+
+    const cached = unitCacheRef.current[entry.id];
+    if (cached) {
+      setActiveUnit(cached);
+      return;
+    }
+
+    setLoadingUnitId(entry.id);
+    try {
+      const res = await fetch(assetUrl(entry.file));
+      if (res.ok) {
+        const data = (await res.json()) as VocabBookUnit;
+        unitCacheRef.current[entry.id] = data;
+        setActiveUnit(data);
+      }
+    } catch {
+      // ignore network error; user can retry
+    } finally {
+      setLoadingUnitId(null);
+    }
+  };
+
+  const handleGlobalSearchChange = (value: string) => {
+    setGlobalQuery(value);
+    if (value.trim() && searchIndex === null && !loadingSearch) {
+      setLoadingSearch(true);
+      fetch(assetUrl('data/vocab-search-index.json'))
+        .then((r) => (r.ok ? (r.json() as Promise<VocabSearchItem[]>) : []))
+        .then((items) => setSearchIndex(items))
+        .catch(() => setSearchIndex([]))
+        .finally(() => setLoadingSearch(false));
+    }
+  };
+
+  const globalHits = useMemo(() => {
+    const q = globalQuery.trim().toLowerCase();
+    if (!q || !searchIndex) return [];
+    const results: VocabSearchItem[] = [];
+    for (const item of searchIndex) {
+      if (
+        item.h.includes(q) ||
+        item.p.toLowerCase().includes(q) ||
+        item.v.toLowerCase().includes(q)
+      ) {
+        results.push(item);
+        if (results.length >= 12) break;
+      }
+    }
+    return results;
+  }, [globalQuery, searchIndex]);
 
   // Open original PDF page if requested
   if (pdfOverlay) {
@@ -584,12 +652,13 @@ export const VocabView: React.FC<VocabViewProps> = ({
           <div className="flex items-center gap-3 min-w-0">
             <button
               onClick={() => {
-                setSelectedUnitId(null);
+                setActiveUnit(null);
                 setLessonMode('study');
                 setUnitAnswers({});
                 setUnitSubmitted(false);
                 setSearch('');
                 setFlipIndex(0);
+                setUnitPartFilter(0);
               }}
               className="w-9 h-9 rounded-[10px] bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] flex items-center justify-center shrink-0 cursor-pointer"
             >
@@ -639,7 +708,12 @@ export const VocabView: React.FC<VocabViewProps> = ({
         </div>
 
         {lessonMode === 'study' ? (() => {
-          const filteredUnitWords = activeUnit.words.filter((w) => {
+          const partSliced =
+            unitPartFilter === 0 || search.trim()
+              ? activeUnit.words
+              : activeUnit.words.slice((unitPartFilter - 1) * 20, unitPartFilter * 20);
+
+          const filteredUnitWords = partSliced.filter((w) => {
             if (!search.trim()) return true;
             const q = search.toLowerCase();
             return (
@@ -735,6 +809,35 @@ export const VocabView: React.FC<VocabViewProps> = ({
                   </button>
                 </div>
               </div>
+
+              {/* Part 1 / Part 2 / Part 3 quick filter matching the 3 textbook sections */}
+              {activeUnit.words.length > 20 && !search.trim() && (
+                <div className="flex flex-wrap items-center gap-2 max-w-4xl mx-auto">
+                  {[
+                    { p: 0 as const, label: `Tất cả (${activeUnit.words.length})` },
+                    { p: 1 as const, label: 'Phần 1 · 20 từ đầu' },
+                    { p: 2 as const, label: 'Phần 2 · 20 từ giữa' },
+                    { p: 3 as const, label: `Phần 3 · ${Math.max(activeUnit.words.length - 40, 0)} từ cuối` },
+                  ]
+                    .filter((item) => item.p !== 3 || activeUnit.words.length > 40)
+                    .map((item) => (
+                      <button
+                        key={item.p}
+                        onClick={() => {
+                          setUnitPartFilter(item.p);
+                          setFlipIndex(0);
+                        }}
+                        className={`h-8 px-3 rounded-full text-[12px] font-semibold cursor-pointer ${
+                          unitPartFilter === item.p
+                            ? 'bg-[var(--sakura)] text-white'
+                            : 'bg-[var(--surface)] text-[var(--ink-secondary)] border border-[var(--border-subtle)] hover:text-[var(--sakura)]'
+                        }`}
+                      >
+                        {item.label}
+                      </button>
+                    ))}
+                </div>
+              )}
 
               {cardDisplayMode === 'flip' && filteredUnitWords.length > 0 ? (
                 <div className="max-w-3xl mx-auto space-y-3">
@@ -883,7 +986,19 @@ export const VocabView: React.FC<VocabViewProps> = ({
   }
 
   // ==================== MAIN VOCAB HUB ====================
-  const filteredUnits = units.filter((u) => u.bookId === unitBookFilter);
+  const tap1Count = unitIndex.filter((u) => u.bookId === 'hsk79-tap1').length;
+  const tap2Count = unitIndex.filter((u) => u.bookId === 'hsk79-tap2').length;
+  const filteredUnits = unitIndex.filter((u) => {
+    if (u.bookId !== unitBookFilter) return false;
+    const q = globalQuery.trim().toLowerCase();
+    if (!q) return true;
+    return (
+      u.title.toLowerCase().includes(q) ||
+      u.wordRange.toLowerCase().includes(q) ||
+      String(u.unitNumber) === q ||
+      `unit ${u.unitNumber}` === q
+    );
+  });
 
   return (
     <div className="space-y-6">
@@ -893,7 +1008,7 @@ export const VocabView: React.FC<VocabViewProps> = ({
             Từ Vựng HSK 7–9 · 词汇与速练
           </h1>
           <p className="text-[13.5px] text-[var(--ink-secondary)] mt-1">
-            Học bóc tách theo từng chủ đề & từng Unit giáo trình, kèm bài tập trắc nghiệm, điền từ và chọn vị trí trong câu.
+            Trọn bộ 5.636 từ giáo trình Tập 1–2 ({unitIndex.length} Unit) & 364 từ ăn điểm, kèm ví dụ, đồng nghĩa, trái nghĩa và bài tập luyện.
           </p>
         </div>
 
@@ -916,7 +1031,7 @@ export const VocabView: React.FC<VocabViewProps> = ({
                 : 'text-[var(--ink-secondary)]'
             }`}
           >
-            Giáo trình Tập 1–2 ({units.length} Unit)
+            Giáo trình Tập 1–2 ({unitIndex.length} Unit)
           </button>
         </div>
       </div>
@@ -985,10 +1100,10 @@ export const VocabView: React.FC<VocabViewProps> = ({
       ) : (
         <div className="space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <div className="flex gap-2">
+            <div className="flex flex-wrap gap-2">
               {[
-                { id: 'hsk79-tap1' as const, label: 'Tập 1 (上) · 词汇速记速练' },
-                { id: 'hsk79-tap2' as const, label: 'Tập 2 (下) · 词汇速记速练' },
+                { id: 'hsk79-tap1' as const, label: `Tập 1 (上) · Unit 1–47 (${tap1Count} Unit)` },
+                { id: 'hsk79-tap2' as const, label: `Tập 2 (下) · Unit 48–94 (${tap2Count} Unit)` },
               ].map((b) => (
                 <button
                   key={b.id}
@@ -1012,57 +1127,128 @@ export const VocabView: React.FC<VocabViewProps> = ({
             </button>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {filteredUnits.map((unit) => (
-              <div key={unit.id} className="sakura-card-lift p-5 flex flex-col justify-between gap-4">
-                <div className="space-y-2">
-                  <div className="flex items-center justify-between">
-                    <span className="px-2.5 py-0.5 rounded-full bg-[var(--surface-blush)] text-[var(--sakura)] text-[11px] font-bold">
-                      {unit.words.length} từ · {unit.exercises.length} bài tập
-                    </span>
-                    <span className="text-[11.5px] text-[var(--ink-muted)] tabular-nums">
-                      Tr. {unit.pageStart}
-                    </span>
-                  </div>
-                  <h3 className="font-bold text-[16px] text-[var(--ink-primary)]">{unit.title}</h3>
-                  <div className="flex flex-wrap gap-1 pt-0.5">
-                    {unit.words.slice(0, 6).map((w) => (
-                      <span
-                        key={w.no}
-                        className="hanzi text-[12px] px-2 py-0.5 rounded-[7px] bg-[var(--surface-tinted)] text-[var(--ink-secondary)]"
-                      >
-                        {w.hanzi}
-                      </span>
-                    ))}
-                  </div>
-                </div>
+          {/* Global quick search across all 5,636 words or Unit numbers */}
+          <div className="space-y-2">
+            <div className="relative">
+              <Search className="w-4 h-4 text-[var(--ink-muted)] absolute left-3.5 top-1/2 -translate-y-1/2" />
+              <input
+                type="text"
+                value={globalQuery}
+                onChange={(e) => handleGlobalSearchChange(e.target.value)}
+                placeholder="Tra nhanh bất kỳ từ nào trong 5.636 từ (chữ Hán, Pinyin, nghĩa Việt) hoặc nhập số Unit..."
+                className="sakura-input w-full h-10 pl-10 pr-4 text-[13.5px]"
+              />
+            </div>
 
-                <div className="grid grid-cols-2 gap-2">
+            {globalQuery.trim() && (
+              <div className="sakura-card p-3 space-y-2">
+                <div className="text-[11.5px] font-semibold text-[var(--ink-muted)] flex items-center justify-between">
+                  <span>
+                    {loadingSearch
+                      ? 'Đang tải mục lục tra nhanh 5.636 từ…'
+                      : `Kết quả tra cứu nhanh (${globalHits.length}${globalHits.length === 12 ? '+' : ''} từ)`}
+                  </span>
                   <button
-                    onClick={() => {
-                      setSelectedUnitId(unit.id);
-                      setLessonMode('study');
-                      setUnitAnswers({});
-                      setUnitSubmitted(false);
-                    }}
-                    className="h-9 rounded-[10px] bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] text-[12.5px] font-semibold cursor-pointer"
+                    type="button"
+                    onClick={() => setGlobalQuery('')}
+                    className="text-[var(--sakura)] hover:underline cursor-pointer"
                   >
-                    Học từ
-                  </button>
-                  <button
-                    onClick={() => {
-                      setSelectedUnitId(unit.id);
-                      setLessonMode('practice');
-                      setUnitAnswers({});
-                      setUnitSubmitted(false);
-                    }}
-                    className="h-9 rounded-[10px] bg-[var(--sakura)] hover:bg-[var(--sakura-hover)] text-white text-[12.5px] font-semibold cursor-pointer"
-                  >
-                    Làm bài tập
+                    Xóa tìm kiếm
                   </button>
                 </div>
+                {globalHits.length > 0 ? (
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
+                    {globalHits.map((hit) => {
+                      const targetUnit = unitIndex.find((u) => u.unitNumber === hit.u);
+                      return (
+                        <button
+                          key={hit.n}
+                          type="button"
+                          onClick={() => {
+                            if (targetUnit) {
+                              setGlobalQuery('');
+                              openUnit(targetUnit, 'study', hit.h);
+                            }
+                          }}
+                          className="p-2.5 rounded-[10px] bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] text-left flex items-center justify-between gap-2 cursor-pointer"
+                        >
+                          <div className="min-w-0">
+                            <div className="flex items-center gap-1.5">
+                              <span className="hanzi font-bold text-[15px] text-[var(--ink-primary)]">
+                                {hit.h}
+                              </span>
+                              <span className="text-[12px] text-[var(--correct)] truncate">{hit.p}</span>
+                            </div>
+                            <div className="text-[12px] text-[var(--ink-secondary)] truncate">{hit.v}</div>
+                          </div>
+                          <span className="px-2 py-0.5 rounded-[7px] bg-[var(--surface)] text-[11px] font-bold text-[var(--sakura)] shrink-0 tabular-nums">
+                            U{hit.u}
+                          </span>
+                        </button>
+                      );
+                    })}
+                  </div>
+                ) : !loadingSearch ? (
+                  <div className="text-[12.5px] text-[var(--ink-muted)] py-1">
+                    Không thấy từ trùng khớp — thử gõ chữ Hán, Pinyin không dấu hoặc số Unit (1–94).
+                  </div>
+                ) : null}
               </div>
-            ))}
+            )}
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {filteredUnits.map((unit) => {
+              const isLoading = loadingUnitId === unit.id;
+              return (
+                <div key={unit.id} className="sakura-card-lift p-5 flex flex-col justify-between gap-4">
+                  <div className="space-y-2">
+                    <div className="flex items-center justify-between">
+                      <span className="px-2.5 py-0.5 rounded-full bg-[var(--surface-blush)] text-[var(--sakura)] text-[11px] font-bold">
+                        {unit.wordCount} từ · {unit.exerciseCount} bài tập
+                      </span>
+                      <span className="text-[11.5px] text-[var(--ink-muted)] tabular-nums">
+                        Tr. {unit.pageStart}
+                      </span>
+                    </div>
+                    <div>
+                      <h3 className="font-bold text-[16px] text-[var(--ink-primary)]">{unit.title}</h3>
+                      <div className="hanzi text-[12.5px] text-[var(--sakura)] font-medium mt-0.5">
+                        {unit.wordRange}
+                      </div>
+                    </div>
+                    <div className="flex flex-wrap gap-1 pt-0.5">
+                      {unit.previewWords.slice(0, 6).map((w, i) => (
+                        <span
+                          key={i}
+                          className="hanzi text-[12px] px-2 py-0.5 rounded-[7px] bg-[var(--surface-tinted)] text-[var(--ink-secondary)]"
+                        >
+                          {w}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div className="grid grid-cols-2 gap-2">
+                    <button
+                      disabled={isLoading}
+                      onClick={() => openUnit(unit, 'study')}
+                      className="h-9 rounded-[10px] bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] text-[var(--ink-primary)] text-[12.5px] font-semibold inline-flex items-center justify-center gap-1.5 cursor-pointer disabled:opacity-60"
+                    >
+                      {isLoading ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : null}
+                      <span>Học từ</span>
+                    </button>
+                    <button
+                      disabled={isLoading}
+                      onClick={() => openUnit(unit, 'practice')}
+                      className="h-9 rounded-[10px] bg-[var(--sakura)] hover:bg-[var(--sakura-hover)] text-white text-[12.5px] font-semibold cursor-pointer disabled:opacity-60"
+                    >
+                      Làm bài tập
+                    </button>
+                  </div>
+                </div>
+              );
+            })}
           </div>
         </div>
       )}

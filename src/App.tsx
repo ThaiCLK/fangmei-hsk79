@@ -8,7 +8,7 @@ import type {
   BookProgressRecord,
   StudyPreferences,
   VocabTopicLesson,
-  VocabBookUnit,
+  VocabUnitIndexEntry,
   GrammarChapterGroup,
   GrammarLessonPoint,
 } from './types';
@@ -33,7 +33,7 @@ export function App() {
   const [prefs, setPrefs] = useState<StudyPreferences>(DEFAULT_PREFS);
   const [exams, setExams] = useState<MockExam[]>([]);
   const [vocabTopics, setVocabTopics] = useState<VocabTopicLesson[]>([]);
-  const [vocabUnits, setVocabUnits] = useState<VocabBookUnit[]>([]);
+  const [vocabUnitIndex, setVocabUnitIndex] = useState<VocabUnitIndexEntry[]>([]);
   const [grammarData, setGrammarData] = useState<GrammarDataset>({ chapters: [], points: [] });
 
   const [flashcards, setFlashcards] = useState<FlashcardItem[]>([]);
@@ -70,10 +70,10 @@ export function App() {
       reloadLocalData(),
       safeFetchJson<MockExam[]>('data/exams.json', []),
       safeFetchJson<VocabTopicLesson[]>('data/vocab-topics.json', []),
-      safeFetchJson<VocabBookUnit[]>('data/vocab-units.json', []),
+      safeFetchJson<VocabUnitIndexEntry[]>('data/vocab-units-index.json', []),
       safeFetchJson<GrammarDataset>('data/grammar-lessons.json', { chapters: [], points: [] }),
     ])
-      .then(([, loadedExams, loadedTopics, loadedUnits, loadedGrammar]) => {
+      .then(([, loadedExams, loadedTopics, loadedUnitIndex, loadedGrammar]) => {
         if (!mounted) return;
         const normalized = loadedExams.map((ex) => ({
           ...ex,
@@ -93,7 +93,7 @@ export function App() {
         }));
         setExams(normalized);
         setVocabTopics(loadedTopics);
-        setVocabUnits(loadedUnits);
+        setVocabUnitIndex(loadedUnitIndex);
         setGrammarData(loadedGrammar);
         setReady(true);
       })
@@ -230,8 +230,11 @@ export function App() {
             flashcards={flashcards}
             mistakes={mistakes}
             vocabTopicsCount={vocabTopics.length}
-            vocabWordsTotal={vocabTopics.reduce((acc, t) => acc + t.words.length, 0)}
-            vocabUnitsCount={vocabUnits.length}
+            vocabWordsTotal={
+              vocabTopics.reduce((acc, t) => acc + t.words.length, 0) +
+              vocabUnitIndex.reduce((acc, u) => acc + u.wordCount, 0)
+            }
+            vocabUnitsCount={vocabUnitIndex.length}
             grammarPointsTotal={grammarData.points.length}
             masteredIds={masteredIds}
             onNavigate={setActiveTab}
@@ -245,7 +248,7 @@ export function App() {
         {activeTab === 'vocab' && (
           <VocabView
             topics={vocabTopics}
-            units={vocabUnits}
+            unitIndex={vocabUnitIndex}
             masteredIds={masteredIds}
             wordNotes={prefs.wordNotes ?? {}}
             cuteEffects={prefs.cuteEffects}
