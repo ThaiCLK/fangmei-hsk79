@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from 'react';
+import React from 'react';
 import { assetUrl } from '../utils/study';
 
 export type MascotMood = 'happy' | 'cheering' | 'encouraging' | 'celebrate';
@@ -11,7 +11,9 @@ interface MochiMascotProps {
 }
 
 /**
- * Official animated Bubu & Dudu sticker clip (autoPlay + loop + muted + playsInline for iOS/Android/PC)
+ * Crisp Lanczos-antialiased Animated WebP (360×216 · exact 5:3 ratio) of Bubu & Dudu.
+ * Using <img> instead of <video> enables Skia high-quality mipmapped downscaling on
+ * desktop web (zero jagged outlines) and works seamlessly even under iOS Low Power Mode.
  */
 export const MochiMascot: React.FC<MochiMascotProps> = ({
   mood = 'happy',
@@ -19,18 +21,9 @@ export const MochiMascot: React.FC<MochiMascotProps> = ({
   size = 'md',
   className = '',
 }) => {
-  const videoRef = useRef<HTMLVideoElement | null>(null);
-
-  // Dimensions tuned to match the 888x562 (~1.58) Bubu & Dudu clip aspect ratio cleanly
-  const width = size === 'sm' ? 96 : size === 'lg' ? 148 : 116;
-  const height = Math.round(width / 1.56);
-
-  useEffect(() => {
-    const v = videoRef.current;
-    if (!v) return;
-    v.muted = true;
-    v.play().catch(() => {});
-  }, []);
+  // Exact integer/clean divisors of 360×216 (5:3): lg=180×108 (2×), md=120×72 (3×), sm=100×60
+  const width = size === 'sm' ? 100 : size === 'lg' ? 180 : 120;
+  const height = Math.round((width * 3) / 5);
 
   const badgeIcon =
     mood === 'celebrate' ? '🎉' : mood === 'cheering' ? '💖' : mood === 'encouraging' ? '💪' : null;
@@ -41,18 +34,15 @@ export const MochiMascot: React.FC<MochiMascotProps> = ({
         className="relative shrink-0 rounded-[18px] bg-white overflow-hidden ring-1 ring-[var(--border-subtle)] shadow-[var(--shadow-card)]"
         style={{ width, height }}
       >
-        <video
-          ref={videoRef}
-          src={assetUrl('media/mascot/bubu-dudu.mp4')}
-          poster={assetUrl('media/mascot/bubu-dudu-poster.jpg')}
-          autoPlay
-          loop
-          muted
-          playsInline
-          disablePictureInPicture
-          preload="auto"
-          aria-label="Cặp gấu Bubu và Dudu"
-          className="w-full h-full object-cover object-bottom pointer-events-none block"
+        <img
+          src={assetUrl('media/mascot/bubu-dudu.webp')}
+          alt="Cặp gấu Bubu và Dudu"
+          width={width}
+          height={height}
+          decoding="async"
+          loading="eager"
+          draggable={false}
+          className="w-full h-full object-contain block pointer-events-none"
         />
 
         {badgeIcon && (
