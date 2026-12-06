@@ -24,6 +24,7 @@ import { BOOKS_CATALOG } from '../data/catalog';
 import { PdfBookReader } from './PdfBookReader';
 import { MochiMascot } from './MochiMascot';
 import { triggerBlossomShower } from './BlossomFX';
+import { triggerAnswerReaction } from './AnswerReactionFX';
 import { speakChinese } from '../utils/study';
 
 interface GrammarViewProps {
@@ -198,17 +199,24 @@ export const GrammarView: React.FC<GrammarViewProps> = ({
                       { val: 'F', label: 'Câu sai ngữ pháp ✗' },
                     ].map((opt) => {
                       const sel = ua === opt.val;
+                      const revealed = Boolean(ua) || quizSubmitted;
                       let cls = 'bg-[var(--canvas)] border-[var(--border-subtle)] hover:border-[var(--sakura)]';
                       if (sel) cls = 'bg-[var(--surface-blush)] border-[var(--sakura)] text-[var(--sakura)]';
-                      if (quizSubmitted) {
+                      if (revealed) {
                         if (q.answer === opt.val) cls = 'bg-[var(--correct-bg)] border-[var(--correct)] text-[var(--correct)]';
                         else if (sel) cls = 'bg-[var(--wrong-bg)] border-[var(--wrong)] text-[var(--wrong)]';
+                        else cls = 'bg-[var(--canvas)] border-[var(--border-subtle)] opacity-60';
                       }
                       return (
                         <button
                           key={opt.val}
-                          onClick={() => !quizSubmitted && setQuizAnswers((p) => ({ ...p, [q.id]: opt.val }))}
-                          className={`h-11 px-3 rounded-[11px] border text-[13px] font-semibold cursor-pointer ${cls}`}
+                          disabled={revealed}
+                          onClick={() => {
+                            if (revealed) return;
+                            setQuizAnswers((p) => ({ ...p, [q.id]: opt.val }));
+                            triggerAnswerReaction(opt.val === q.answer ? 'correct' : 'wrong');
+                          }}
+                          className={`h-11 px-3 rounded-[11px] border text-[13px] font-semibold cursor-pointer disabled:cursor-default ${cls}`}
                         >
                           {opt.label}
                         </button>
@@ -219,17 +227,24 @@ export const GrammarView: React.FC<GrammarViewProps> = ({
                   <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
                     {(q.options || []).map((opt) => {
                       const sel = ua === opt;
+                      const revealed = Boolean(ua) || quizSubmitted;
                       let cls = 'bg-[var(--canvas)] border-[var(--border-subtle)] hover:border-[var(--sakura)]';
                       if (sel) cls = 'bg-[var(--surface-blush)] border-[var(--sakura)] text-[var(--sakura)]';
-                      if (quizSubmitted) {
+                      if (revealed) {
                         if (q.answer === opt) cls = 'bg-[var(--correct-bg)] border-[var(--correct)] text-[var(--correct)]';
                         else if (sel) cls = 'bg-[var(--wrong-bg)] border-[var(--wrong)] text-[var(--wrong)]';
+                        else cls = 'bg-[var(--canvas)] border-[var(--border-subtle)] opacity-60';
                       }
                       return (
                         <button
                           key={opt}
-                          onClick={() => !quizSubmitted && setQuizAnswers((p) => ({ ...p, [q.id]: opt }))}
-                          className={`px-3 py-2.5 rounded-[11px] border hanzi text-[15px] font-semibold text-center cursor-pointer ${cls}`}
+                          disabled={revealed}
+                          onClick={() => {
+                            if (revealed) return;
+                            setQuizAnswers((p) => ({ ...p, [q.id]: opt }));
+                            triggerAnswerReaction(opt === q.answer ? 'correct' : 'wrong');
+                          }}
+                          className={`px-3 py-2.5 rounded-[11px] border hanzi text-[15px] font-semibold text-center cursor-pointer disabled:cursor-default ${cls}`}
                         >
                           {opt}
                         </button>
@@ -238,7 +253,7 @@ export const GrammarView: React.FC<GrammarViewProps> = ({
                   </div>
                 )}
 
-                {quizSubmitted && (
+                {(Boolean(ua) || quizSubmitted) && (
                   <div className={`rounded-[11px] px-3.5 py-2.5 text-[13px] flex items-start gap-2 ${ok ? 'bg-[var(--correct-bg)] text-[var(--correct)]' : 'bg-[var(--wrong-bg)] text-[var(--wrong)]'}`}>
                     {ok ? <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5" /> : <XCircle className="w-4 h-4 shrink-0 mt-0.5" />}
                     <span className="text-[var(--ink-primary)]">
@@ -441,7 +456,7 @@ export const GrammarView: React.FC<GrammarViewProps> = ({
                 <Sparkles className="w-4 h-4" />
                 <span>Bài tập thực hành nhanh Bài {activePoint.id} ({activePoint.exercises.length} câu)</span>
               </div>
-              {quizSubmitted && (
+              {(quizSubmitted || Object.keys(quizAnswers).length > 0) && (
                 <button
                   onClick={() => {
                     setQuizAnswers({});
@@ -477,17 +492,24 @@ export const GrammarView: React.FC<GrammarViewProps> = ({
                           { val: 'F', label: 'Sai ngữ pháp ✗' },
                         ].map((opt) => {
                           const sel = ua === opt.val;
+                          const revealed = Boolean(ua) || quizSubmitted;
                           let cls = 'bg-[var(--surface)] border-[var(--border-subtle)] hover:border-[var(--sakura)]';
                           if (sel) cls = 'bg-[var(--surface-blush)] border-[var(--sakura)] text-[var(--sakura)]';
-                          if (quizSubmitted) {
+                          if (revealed) {
                             if (q.answer === opt.val) cls = 'bg-[var(--correct-bg)] border-[var(--correct)] text-[var(--correct)]';
                             else if (sel) cls = 'bg-[var(--wrong-bg)] border-[var(--wrong)] text-[var(--wrong)]';
+                            else cls = 'bg-[var(--surface)] border-[var(--border-subtle)] opacity-60';
                           }
                           return (
                             <button
                               key={opt.val}
-                              onClick={() => !quizSubmitted && setQuizAnswers((p) => ({ ...p, [q.id]: opt.val }))}
-                              className={`h-10 rounded-[10px] border text-[13px] font-semibold cursor-pointer ${cls}`}
+                              disabled={revealed}
+                              onClick={() => {
+                                if (revealed) return;
+                                setQuizAnswers((p) => ({ ...p, [q.id]: opt.val }));
+                                triggerAnswerReaction(opt.val === q.answer ? 'correct' : 'wrong');
+                              }}
+                              className={`h-10 rounded-[10px] border text-[13px] font-semibold cursor-pointer disabled:cursor-default ${cls}`}
                             >
                               {opt.label}
                             </button>
@@ -498,17 +520,24 @@ export const GrammarView: React.FC<GrammarViewProps> = ({
                       <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
                         {(q.options || []).map((opt) => {
                           const sel = ua === opt;
+                          const revealed = Boolean(ua) || quizSubmitted;
                           let cls = 'bg-[var(--surface)] border-[var(--border-subtle)] hover:border-[var(--sakura)]';
                           if (sel) cls = 'bg-[var(--surface-blush)] border-[var(--sakura)] text-[var(--sakura)]';
-                          if (quizSubmitted) {
+                          if (revealed) {
                             if (q.answer === opt) cls = 'bg-[var(--correct-bg)] border-[var(--correct)] text-[var(--correct)]';
                             else if (sel) cls = 'bg-[var(--wrong-bg)] border-[var(--wrong)] text-[var(--wrong)]';
+                            else cls = 'bg-[var(--surface)] border-[var(--border-subtle)] opacity-60';
                           }
                           return (
                             <button
                               key={opt}
-                              onClick={() => !quizSubmitted && setQuizAnswers((p) => ({ ...p, [q.id]: opt }))}
-                              className={`py-2 px-3 rounded-[10px] border hanzi text-[15px] font-semibold cursor-pointer ${cls}`}
+                              disabled={revealed}
+                              onClick={() => {
+                                if (revealed) return;
+                                setQuizAnswers((p) => ({ ...p, [q.id]: opt }));
+                                triggerAnswerReaction(opt === q.answer ? 'correct' : 'wrong');
+                              }}
+                              className={`py-2 px-3 rounded-[10px] border hanzi text-[15px] font-semibold cursor-pointer disabled:cursor-default ${cls}`}
                             >
                               {opt}
                             </button>
@@ -517,7 +546,7 @@ export const GrammarView: React.FC<GrammarViewProps> = ({
                       </div>
                     )}
 
-                    {quizSubmitted && (
+                    {(Boolean(ua) || quizSubmitted) && (
                       <div className={`text-[12.5px] font-medium flex items-start gap-1.5 ${ok ? 'text-[var(--correct)]' : 'text-[var(--wrong)]'}`}>
                         {ok ? <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5" /> : <XCircle className="w-4 h-4 shrink-0 mt-0.5" />}
                         <span className="text-[var(--ink-primary)]">{q.explanation}</span>

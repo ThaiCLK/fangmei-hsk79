@@ -21,6 +21,7 @@ import { GrammarView } from './components/GrammarView';
 import { ExamRoomView } from './components/ExamRoomView';
 import { SettingsView } from './components/SettingsView';
 import { BlossomFX } from './components/BlossomFX';
+import { AnswerReactionFX } from './components/AnswerReactionFX';
 
 interface GrammarDataset {
   chapters: GrammarChapterGroup[];
@@ -210,6 +211,7 @@ export function App() {
   return (
     <>
       <BlossomFX enabled={prefs.cuteEffects} />
+      <AnswerReactionFX enabled={prefs.cuteEffects} />
       <AppShell
         activeTab={activeTab === 'flashcards' ? 'vocab' : activeTab}
         onTabChange={(tab) => {

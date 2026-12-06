@@ -27,6 +27,7 @@ import { BOOKS_CATALOG } from '../data/catalog';
 import { PdfBookReader } from './PdfBookReader';
 import { MochiMascot } from './MochiMascot';
 import { triggerBlossomShower } from './BlossomFX';
+import { triggerAnswerReaction } from './AnswerReactionFX';
 import { RichVocabCard } from './RichVocabCard';
 import { LessonFlashcardDeck } from './LessonFlashcardDeck';
 import { FlashcardsView } from './FlashcardsView';
@@ -574,6 +575,7 @@ export const VocabView: React.FC<VocabViewProps> = ({
                             disabled={Boolean(quizPicked)}
                             onClick={() => {
                               setQuizPicked(opt.hanzi);
+                              triggerAnswerReaction(isRight ? 'correct' : 'wrong');
                               if (isRight) {
                                 setQuizScore((s) => s + 1);
                                 if (!masteredSet.has(cur.word.id)) onToggleMastered(cur.word.id);
@@ -916,33 +918,46 @@ export const VocabView: React.FC<VocabViewProps> = ({
             </div>
           );
         })() : (
-          /* Interactive Unit Quick Practice (速练) */
+          /* Interactive Unit Quick Practice (速练) with instant grading & reaction GIFs */
           <div className="space-y-4">
-            {unitSubmitted && (
-              <div className="sakura-card p-4 bg-[var(--correct-bg)] border border-[var(--correct)]/25 flex flex-wrap items-center justify-between gap-3">
-                <div className="flex items-center gap-3">
-                  {cuteEffects && <MochiMascot mood="celebrate" size="sm" />}
-                  <div className="text-[13.5px] font-semibold text-[var(--correct)]">
-                    {unitGradable > 0
-                      ? `Kết quả bài luyện ${activeUnit.title}: Đúng ${unitCorrect} / ${unitGradable} câu!`
-                      : 'Đã hoàn thành lượt luyện tập!'}
+            {(() => {
+              const answeredCount = activeUnit.exercises.filter((ex) => Boolean(unitAnswers[ex.id])).length;
+              const allDone = unitGradable > 0 && answeredCount >= unitGradable;
+              return (
+                <div className="sakura-card p-4 bg-[var(--surface)] border border-[var(--border-subtle)] flex flex-wrap items-center justify-between gap-3">
+                  <div className="flex items-center gap-3">
+                    {(unitSubmitted || allDone) && cuteEffects && <MochiMascot mood="celebrate" size="sm" />}
+                    <div className="text-[13.5px] font-semibold text-[var(--ink-primary)] tabular-nums">
+                      Đã trả lời <span className="text-[var(--sakura)]">{answeredCount}</span> / {activeUnit.exercises.length} câu
+                      {answeredCount > 0 && unitGradable > 0 && (
+                        <>
+                          {' · '}
+                          <span className="text-[var(--correct)]">Đúng {unitCorrect} câu</span>
+                        </>
+                      )}
+                    </div>
                   </div>
+                  {answeredCount > 0 && (
+                    <button
+                      onClick={() => {
+                        setUnitAnswers({});
+                        setUnitSubmitted(false);
+                      }}
+                      className="h-9 px-3.5 rounded-[10px] bg-[var(--surface-blush)] text-[var(--sakura)] text-[12.5px] font-semibold inline-flex items-center gap-1.5 cursor-pointer"
+                    >
+                      <RotateCcw className="w-3.5 h-3.5" />
+                      <span>Làm lại bài</span>
+                    </button>
+                  )}
                 </div>
-                <button
-                  onClick={() => {
-                    setUnitAnswers({});
-                    setUnitSubmitted(false);
-                  }}
-                  className="h-9 px-3.5 rounded-[10px] bg-[var(--surface)] text-[var(--sakura)] text-[12.5px] font-semibold cursor-pointer"
-                >
-                  Làm lại bài
-                </button>
-              </div>
-            )}
+              );
+            })()}
 
             <div className="space-y-3.5">
               {activeUnit.exercises.map((ex, idx) => {
                 const ua = unitAnswers[ex.id] || '';
+                const hasAnswered = Boolean(ua);
+                const revealed = (hasAnswered && Boolean(ex.answer)) || unitSubmitted;
                 const typeLabel =
                   ex.type === 'wordbank'
                     ? '选词填空 · Chọn từ điền câu'
@@ -967,19 +982,27 @@ export const VocabView: React.FC<VocabViewProps> = ({
                     <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
                       {Object.entries(ex.options).map(([letter, text]) => {
                         const selected = ua === letter;
-                        const isRight = ex.answer === letter;
+                        const isRight = ex.answer?.toUpperCase() === letter.toUpperCase();
                         let style =
                           'bg-[var(--canvas)] border-[var(--border-subtle)] hover:border-[var(--sakura)]';
                         if (selected) style = 'bg-[var(--surface-blush)] border-[var(--sakura)] text-[var(--sakura)]';
-                        if (unitSubmitted && ex.answer) {
+                        if (revealed && ex.answer) {
                           if (isRight) style = 'bg-[var(--correct-bg)] border-[var(--correct)] text-[var(--correct)]';
                           else if (selected) style = 'bg-[var(--wrong-bg)] border-[var(--wrong)] text-[var(--wrong)]';
+                          else style = 'bg-[var(--canvas)] border-[var(--border-subtle)] opacity-60';
                         }
                         return (
                           <button
                             key={letter}
-                            onClick={() => setUnitAnswers((prev) => ({ ...prev, [ex.id]: letter }))}
-                            className={`px-3 py-2.5 rounded-[11px] border text-left text-[13.5px] flex items-center gap-2 cursor-pointer ${style}`}
+                            disabled={hasAnswered && Boolean(ex.answer)}
+                            onClick={() => {
+                              if (hasAnswered && ex.answer) return;
+                              setUnitAnswers((prev) => ({ ...prev, [ex.id]: letter }));
+                              if (ex.answer) {
+                                triggerAnswerReaction(isRight ? 'correct' : 'wrong');
+                              }
+                            }}
+                            className={`px-3 py-2.5 rounded-[11px] border text-left text-[13.5px] flex items-center gap-2 cursor-pointer disabled:cursor-default ${style}`}
                           >
                             <span className="font-bold shrink-0">{letter}.</span>
                             <span className="hanzi">{text}</span>
@@ -988,29 +1011,32 @@ export const VocabView: React.FC<VocabViewProps> = ({
                       })}
                     </div>
 
-                    {unitSubmitted && ex.explanation && (
-                      <div className="text-[12.5px] text-[var(--ink-secondary)] bg-[var(--surface-tinted)] rounded-[10px] px-3 py-2">
-                        <strong>Giải thích:</strong> {ex.explanation}
+                    {revealed && ex.explanation && (
+                      <div
+                        className={`text-[12.5px] rounded-[10px] px-3 py-2 flex items-start gap-2 ${
+                          ex.answer && ua.toUpperCase() === ex.answer.toUpperCase()
+                            ? 'bg-[var(--correct-bg)] text-[var(--correct)]'
+                            : hasAnswered && ex.answer
+                            ? 'bg-[var(--wrong-bg)] text-[var(--wrong)]'
+                            : 'bg-[var(--surface-tinted)] text-[var(--ink-secondary)]'
+                        }`}
+                      >
+                        {hasAnswered && ex.answer && (
+                          ua.toUpperCase() === ex.answer.toUpperCase() ? (
+                            <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5" />
+                          ) : (
+                            <XCircle className="w-4 h-4 shrink-0 mt-0.5" />
+                          )
+                        )}
+                        <span className="text-[var(--ink-primary)]">
+                          <strong>Giải thích:</strong> {ex.explanation}
+                        </span>
                       </div>
                     )}
                   </div>
                 );
               })}
             </div>
-
-            {!unitSubmitted && activeUnit.exercises.length > 0 && (
-              <div className="flex justify-end">
-                <button
-                  onClick={() => {
-                    setUnitSubmitted(true);
-                    if (cuteEffects) triggerBlossomShower(24);
-                  }}
-                  className="h-11 px-6 rounded-[12px] bg-[var(--sakura)] hover:bg-[var(--sakura-hover)] text-white text-[14px] font-semibold cursor-pointer"
-                >
-                  Nộp bài & Chấm điểm ngay
-                </button>
-              </div>
-            )}
           </div>
         )}
       </div>
