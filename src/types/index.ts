@@ -124,12 +124,41 @@ export interface BookItem {
   quickJumps: { label: string; page: number }[];
 }
 
+export interface VocabCollocation {
+  zh: string;
+  vi?: string;
+}
+
+export interface VocabExample {
+  zh: string;
+  vi?: string;
+}
+
+export interface VocabSynonym {
+  hanzi: string;
+  pinyin: string;
+  level?: string;
+  diff: string;
+}
+
+export interface VocabAntonym {
+  hanzi: string;
+  pinyin: string;
+  meaningVi: string;
+}
+
 export interface VocabTopicWord {
   id: string;
   hanzi: string;
   pinyin: string;
+  pos?: string;
   meaningVi: string;
+  meaningEn?: string;
   polarity?: 'positive' | 'negative';
+  collocations?: VocabCollocation[];
+  examples?: VocabExample[];
+  synonyms?: VocabSynonym[];
+  antonyms?: VocabAntonym[];
 }
 
 export interface VocabTopicLesson {
@@ -146,6 +175,10 @@ export interface VocabUnitWord {
   pos: string;
   meaning: string;
   collocations: string;
+  collocationList?: VocabCollocation[];
+  examples?: VocabExample[];
+  synonyms?: VocabSynonym[];
+  antonyms?: VocabAntonym[];
 }
 
 export interface VocabExerciseMCQ {
@@ -276,4 +309,5 @@ export interface StudyPreferences {
   syncCode: string;
   lastSyncedAt?: number;
   masteredIds?: string[];
+  wordNotes?: Record<string, string>;
 }

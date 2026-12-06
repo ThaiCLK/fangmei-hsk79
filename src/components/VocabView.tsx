@@ -1,14 +1,12 @@
 import React, { useMemo, useState } from 'react';
 import {
   Volume2,
-  Plus,
   CheckCircle2,
   XCircle,
   Sparkles,
   BookOpen,
   ChevronLeft,
   RotateCcw,
-  Check,
   Search,
   Headphones,
   FileText,
@@ -24,15 +22,19 @@ import { BOOKS_CATALOG } from '../data/catalog';
 import { PdfBookReader } from './PdfBookReader';
 import { MochiMascot } from './MochiMascot';
 import { triggerBlossomShower } from './BlossomFX';
+import { RichVocabCard } from './RichVocabCard';
+import { WritingPadModal } from './WritingPadModal';
 import { speakChinese } from '../utils/study';
 
 interface VocabViewProps {
   topics: VocabTopicLesson[];
   units: VocabBookUnit[];
   masteredIds: string[];
+  wordNotes: Record<string, string>;
   cuteEffects: boolean;
   bookProgressList: BookProgressRecord[];
   onToggleMastered: (id: string) => void;
+  onSaveWordNote: (wordId: string, note: string) => void;
   onSaveBookProgress: (next: BookProgressRecord) => Promise<void>;
   onCreateFlashcard: (data: {
     hanzi: string;
@@ -75,9 +77,11 @@ export const VocabView: React.FC<VocabViewProps> = ({
   topics,
   units,
   masteredIds,
+  wordNotes,
   cuteEffects,
   bookProgressList,
   onToggleMastered,
+  onSaveWordNote,
   onSaveBookProgress,
   onCreateFlashcard,
 }) => {
@@ -86,6 +90,9 @@ export const VocabView: React.FC<VocabViewProps> = ({
   const [selectedTopicId, setSelectedTopicId] = useState<string | null>(null);
   const [selectedUnitId, setSelectedUnitId] = useState<string | null>(null);
   const [lessonMode, setLessonMode] = useState<'study' | 'practice'>('study');
+  const [cardDisplayMode, setCardDisplayMode] = useState<'list' | 'flip'>('list');
+  const [flipIndex, setFlipIndex] = useState(0);
+  const [writingWord, setWritingWord] = useState<{ hanzi: string; pinyin?: string; meaningVi?: string } | null>(null);
   const [search, setSearch] = useState('');
   const [savedCardId, setSavedCardId] = useState<string | null>(null);
 
@@ -218,99 +225,145 @@ export const VocabView: React.FC<VocabViewProps> = ({
 
         {lessonMode === 'study' ? (
           <div className="space-y-4">
-            <div className="flex flex-col sm:flex-row gap-3">
+            <div className="flex flex-col sm:flex-row gap-2.5">
               <div className="relative flex-1">
                 <Search className="w-4 h-4 text-[var(--ink-muted)] absolute left-3.5 top-1/2 -translate-y-1/2" />
                 <input
                   type="text"
                   value={search}
-                  onChange={(e) => setSearch(e.target.value)}
+                  onChange={(e) => {
+                    setSearch(e.target.value);
+                    setFlipIndex(0);
+                  }}
                   placeholder="Tìm nhanh chữ Hán, Pinyin hoặc nghĩa tiếng Việt trong bài..."
                   className="sakura-input w-full h-10 pl-10 pr-4 text-[13.5px]"
                 />
               </div>
-              <button
-                onClick={() => startTopicQuiz(activeTopic, 'zh2vi')}
-                className="h-10 px-4 rounded-[11px] bg-[var(--sakura)] hover:bg-[var(--sakura-hover)] text-white text-[13px] font-semibold inline-flex items-center justify-center gap-1.5 cursor-pointer shrink-0"
-              >
-                <Sparkles className="w-4 h-4" />
-                <span>Luyện trắc nghiệm bài này</span>
-              </button>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
-              {filteredWords.map((w) => {
-                const known = masteredSet.has(w.id);
-                return (
-                  <div
-                    key={w.id}
-                    className={`sakura-card p-4 flex flex-col justify-between gap-3 ${
-                      known ? 'ring-1 ring-[var(--correct)]/35 bg-[var(--correct-bg)]/25' : ''
+              <div className="flex items-center gap-2 shrink-0">
+                <div className="inline-flex p-1 rounded-[11px] bg-[var(--surface-tinted)] border border-[var(--border-subtle)]">
+                  <button
+                    onClick={() => setCardDisplayMode('list')}
+                    className={`px-3 py-1 rounded-[8px] text-[12px] font-semibold cursor-pointer ${
+                      cardDisplayMode === 'list'
+                        ? 'bg-[var(--surface)] text-[var(--sakura)] shadow-[var(--shadow-card)]'
+                        : 'text-[var(--ink-secondary)]'
                     }`}
                   >
-                    <div className="flex items-start justify-between gap-2">
-                      <div className="space-y-1 min-w-0">
-                        <div className="flex items-center gap-2 flex-wrap">
-                          <span className="font-serif font-bold text-[20px] text-[var(--ink-primary)]">
-                            {w.hanzi}
-                          </span>
-                          <span className="text-[13px] font-medium text-[var(--sakura)]">
-                            {w.pinyin}
-                          </span>
-                          {w.polarity === 'negative' && (
-                            <span className="text-[10.5px] px-2 py-0.5 rounded-full bg-[var(--wrong-bg)] text-[var(--wrong)] font-semibold">
-                              Nghĩa tiêu cực
-                            </span>
-                          )}
-                        </div>
-                        <p className="text-[13.5px] text-[var(--ink-secondary)] leading-relaxed">
-                          {w.meaningVi}
-                        </p>
-                      </div>
-
-                      <button
-                        onClick={() => speakChinese(w.hanzi)}
-                        aria-label={`Phát âm ${w.hanzi}`}
-                        className="w-9 h-9 rounded-full bg-[var(--surface-tinted)] hover:bg-[var(--surface-blush)] text-[var(--sakura)] flex items-center justify-center shrink-0 cursor-pointer"
-                      >
-                        <Volume2 className="w-4 h-4" />
-                      </button>
-                    </div>
-
-                    <div className="flex items-center justify-between gap-2 pt-2 border-t border-[var(--border-subtle)]">
-                      <button
-                        onClick={() => onToggleMastered(w.id)}
-                        className={`h-8 px-3 rounded-[9px] text-[12px] font-semibold inline-flex items-center gap-1 cursor-pointer ${
-                          known
-                            ? 'bg-[var(--correct-bg)] text-[var(--correct)]'
-                            : 'bg-[var(--surface-tinted)] text-[var(--ink-secondary)] hover:text-[var(--sakura)]'
-                        }`}
-                      >
-                        <Check className="w-3.5 h-3.5" />
-                        <span>{known ? 'Đã nhớ' : 'Đánh dấu nhớ'}</span>
-                      </button>
-
-                      <button
-                        onClick={async () => {
-                          await onCreateFlashcard({
-                            hanzi: w.hanzi,
-                            pinyin: w.pinyin,
-                            meaningVi: w.meaningVi,
-                            deck: activeTopic.titleVi,
-                          });
-                          setSavedCardId(w.id);
-                          window.setTimeout(() => setSavedCardId(null), 1800);
-                        }}
-                        className="h-8 px-3 rounded-[9px] bg-[var(--surface-blush)] text-[var(--sakura)] text-[12px] font-semibold inline-flex items-center gap-1 cursor-pointer"
-                      >
-                        <Plus className="w-3.5 h-3.5" />
-                        <span>{savedCardId === w.id ? 'Đã lưu ✓' : 'Flashcard'}</span>
-                      </button>
-                    </div>
-                  </div>
-                );
-              })}
+                    Chi tiết
+                  </button>
+                  <button
+                    onClick={() => {
+                      setCardDisplayMode('flip');
+                      setFlipIndex(0);
+                    }}
+                    className={`px-3 py-1 rounded-[8px] text-[12px] font-semibold cursor-pointer ${
+                      cardDisplayMode === 'flip'
+                        ? 'bg-[var(--surface)] text-[var(--sakura)] shadow-[var(--shadow-card)]'
+                        : 'text-[var(--ink-secondary)]'
+                    }`}
+                  >
+                    Lật thẻ
+                  </button>
+                </div>
+                <button
+                  onClick={() => startTopicQuiz(activeTopic, 'zh2vi')}
+                  className="h-10 px-4 rounded-[11px] bg-[var(--sakura)] hover:bg-[var(--sakura-hover)] text-white text-[13px] font-semibold inline-flex items-center justify-center gap-1.5 cursor-pointer"
+                >
+                  <Sparkles className="w-4 h-4" />
+                  <span>Luyện bài tập</span>
+                </button>
+              </div>
             </div>
+
+            {cardDisplayMode === 'flip' && filteredWords.length > 0 ? (
+              <div className="max-w-2xl mx-auto space-y-3">
+                <div className="flex items-center justify-between text-[12.5px] text-[var(--ink-muted)] tabular-nums px-1">
+                  <span>Thẻ {Math.min(flipIndex + 1, filteredWords.length)} / {filteredWords.length}</span>
+                  <div className="flex gap-2">
+                    <button
+                      disabled={flipIndex <= 0}
+                      onClick={() => setFlipIndex((i) => Math.max(0, i - 1))}
+                      className="h-8 px-3 rounded-[9px] bg-[var(--surface)] shadow-[var(--shadow-card)] disabled:opacity-40 text-[12px] font-semibold text-[var(--ink-secondary)] cursor-pointer"
+                    >
+                      ← Từ trước
+                    </button>
+                    <button
+                      disabled={flipIndex >= filteredWords.length - 1}
+                      onClick={() => setFlipIndex((i) => Math.min(filteredWords.length - 1, i + 1))}
+                      className="h-8 px-3 rounded-[9px] bg-[var(--surface-blush)] disabled:opacity-40 text-[12px] font-semibold text-[var(--sakura)] cursor-pointer"
+                    >
+                      Từ tiếp →
+                    </button>
+                  </div>
+                </div>
+                {(() => {
+                  const w = filteredWords[Math.min(flipIndex, filteredWords.length - 1)];
+                  return (
+                    <RichVocabCard
+                      key={w.id}
+                      word={w}
+                      flipMode
+                      isMastered={masteredSet.has(w.id)}
+                      savedFlashcard={savedCardId === w.id}
+                      noteText={wordNotes[w.id] || ''}
+                      onToggleMastered={() => onToggleMastered(w.id)}
+                      onSaveNote={(txt) => onSaveWordNote(w.id, txt)}
+                      onOpenWritingPad={() =>
+                        setWritingWord({ hanzi: w.hanzi, pinyin: w.pinyin, meaningVi: w.meaningVi })
+                      }
+                      onSaveFlashcard={async () => {
+                        await onCreateFlashcard({
+                          hanzi: w.hanzi,
+                          pinyin: w.pinyin,
+                          meaningVi: w.meaningVi,
+                          exampleZh: w.examples?.[0]?.zh || '',
+                          deck: activeTopic.titleVi,
+                        });
+                        setSavedCardId(w.id);
+                        window.setTimeout(() => setSavedCardId(null), 1800);
+                      }}
+                    />
+                  );
+                })()}
+              </div>
+            ) : (
+              <div className="grid grid-cols-1 xl:grid-cols-2 gap-4">
+                {filteredWords.map((w) => (
+                  <RichVocabCard
+                    key={w.id}
+                    word={w}
+                    isMastered={masteredSet.has(w.id)}
+                    savedFlashcard={savedCardId === w.id}
+                    noteText={wordNotes[w.id] || ''}
+                    onToggleMastered={() => onToggleMastered(w.id)}
+                    onSaveNote={(txt) => onSaveWordNote(w.id, txt)}
+                    onOpenWritingPad={() =>
+                      setWritingWord({ hanzi: w.hanzi, pinyin: w.pinyin, meaningVi: w.meaningVi })
+                    }
+                    onSaveFlashcard={async () => {
+                      await onCreateFlashcard({
+                        hanzi: w.hanzi,
+                        pinyin: w.pinyin,
+                        meaningVi: w.meaningVi,
+                        exampleZh: w.examples?.[0]?.zh || '',
+                        deck: activeTopic.titleVi,
+                      });
+                      setSavedCardId(w.id);
+                      window.setTimeout(() => setSavedCardId(null), 1800);
+                    }}
+                  />
+                ))}
+              </div>
+            )}
+
+            {writingWord && (
+              <WritingPadModal
+                hanzi={writingWord.hanzi}
+                pinyin={writingWord.pinyin}
+                meaningVi={writingWord.meaningVi}
+                onClose={() => setWritingWord(null)}
+              />
+            )}
           </div>
         ) : (
           /* Interactive 3-Mode Topic Quiz */
@@ -584,74 +637,56 @@ export const VocabView: React.FC<VocabViewProps> = ({
         </div>
 
         {lessonMode === 'study' ? (
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-            {activeUnit.words.map((w) => {
-              const wid = `${activeUnit.id}-w${w.no}`;
-              const known = masteredSet.has(wid);
-              return (
-                <div key={wid} className="sakura-card p-4 space-y-2">
-                  <div className="flex items-start justify-between gap-2">
-                    <div>
-                      <div className="flex items-center gap-2 flex-wrap">
-                        <span className="text-[11px] font-bold px-1.5 py-0.5 rounded bg-[var(--surface-tinted)] text-[var(--ink-muted)] tabular-nums">
-                          #{w.no}
-                        </span>
-                        <span className="font-serif font-bold text-[19px] text-[var(--ink-primary)]">
-                          {w.hanzi}
-                        </span>
-                        <span className="text-[12.5px] text-[var(--sakura)] font-medium">{w.pinyin}</span>
-                        {w.pos && (
-                          <span className="text-[11px] italic text-[var(--ink-muted)]">{w.pos}</span>
-                        )}
-                      </div>
-                      <p className="text-[13px] text-[var(--ink-secondary)] mt-1">{w.meaning}</p>
-                      {w.collocations && (
-                        <p className="hanzi text-[13.5px] text-[var(--ink-primary)] bg-[var(--surface-tinted)]/70 rounded-[9px] px-2.5 py-1.5 mt-2">
-                          {w.collocations}
-                        </p>
-                      )}
-                    </div>
-
-                    <button
-                      onClick={() => speakChinese(w.hanzi)}
-                      className="w-8 h-8 rounded-full bg-[var(--surface-tinted)] text-[var(--sakura)] flex items-center justify-center shrink-0 cursor-pointer"
-                    >
-                      <Volume2 className="w-4 h-4" />
-                    </button>
-                  </div>
-
-                  <div className="flex items-center justify-between pt-1.5 border-t border-[var(--border-subtle)]">
-                    <button
-                      onClick={() => onToggleMastered(wid)}
-                      className={`h-7 px-2.5 rounded-[8px] text-[11.5px] font-semibold inline-flex items-center gap-1 cursor-pointer ${
-                        known ? 'bg-[var(--correct-bg)] text-[var(--correct)]' : 'bg-[var(--surface-tinted)] text-[var(--ink-secondary)]'
-                      }`}
-                    >
-                      <Check className="w-3 h-3" />
-                      <span>{known ? 'Đã thuộc' : 'Đánh dấu thuộc'}</span>
-                    </button>
-                    <button
-                      onClick={async () => {
-                        await onCreateFlashcard({
-                          hanzi: w.hanzi,
-                          pinyin: w.pinyin,
-                          meaningVi: w.meaning,
-                          exampleZh: w.collocations,
-                          deck: activeUnit.title,
-                        });
-                        setSavedCardId(wid);
-                        window.setTimeout(() => setSavedCardId(null), 1600);
-                      }}
-                      className="h-7 px-2.5 rounded-[8px] bg-[var(--surface-blush)] text-[var(--sakura)] text-[11.5px] font-semibold inline-flex items-center gap-1 cursor-pointer"
-                    >
-                      <Plus className="w-3 h-3" />
-                      <span>{savedCardId === wid ? 'Đã lưu ✓' : 'Flashcard'}</span>
-                    </button>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
+          <>
+            <div className="grid grid-cols-1 xl:grid-cols-2 gap-4">
+              {activeUnit.words.map((w) => {
+                const wid = `${activeUnit.id}-w${w.no}`;
+                return (
+                  <RichVocabCard
+                    key={wid}
+                    word={{
+                      id: wid,
+                      hanzi: w.hanzi,
+                      pinyin: w.pinyin,
+                      pos: w.pos,
+                      meaningVi: w.meaning,
+                      collocations: w.collocationList,
+                      examples: w.examples,
+                      synonyms: w.synonyms,
+                      antonyms: w.antonyms,
+                    }}
+                    isMastered={masteredSet.has(wid)}
+                    savedFlashcard={savedCardId === wid}
+                    noteText={wordNotes[wid] || ''}
+                    onToggleMastered={() => onToggleMastered(wid)}
+                    onSaveNote={(txt) => onSaveWordNote(wid, txt)}
+                    onOpenWritingPad={() =>
+                      setWritingWord({ hanzi: w.hanzi, pinyin: w.pinyin, meaningVi: w.meaning })
+                    }
+                    onSaveFlashcard={async () => {
+                      await onCreateFlashcard({
+                        hanzi: w.hanzi,
+                        pinyin: w.pinyin,
+                        meaningVi: w.meaning,
+                        exampleZh: w.examples?.[0]?.zh || w.collocations,
+                        deck: activeUnit.title,
+                      });
+                      setSavedCardId(wid);
+                      window.setTimeout(() => setSavedCardId(null), 1600);
+                    }}
+                  />
+                );
+              })}
+            </div>
+            {writingWord && (
+              <WritingPadModal
+                hanzi={writingWord.hanzi}
+                pinyin={writingWord.pinyin}
+                meaningVi={writingWord.meaningVi}
+                onClose={() => setWritingWord(null)}
+              />
+            )}
+          </>
         ) : (
           /* Interactive Unit Quick Practice (速练) */
           <div className="space-y-4">

@@ -126,6 +126,13 @@ export function App() {
     await handleUpdatePrefs({ masteredIds: nextIds });
   };
 
+  const handleSaveWordNote = async (wordId: string, note: string) => {
+    const nextNotes = { ...(prefs.wordNotes ?? {}) };
+    if (note.trim()) nextNotes[wordId] = note.trim();
+    else delete nextNotes[wordId];
+    await handleUpdatePrefs({ wordNotes: nextNotes });
+  };
+
   const handleSaveAttempt = async (attempt: ExamAttemptRecord) => {
     await db.examAttempts.put(attempt);
     setAttempts(await db.examAttempts.toArray());
@@ -240,9 +247,11 @@ export function App() {
             topics={vocabTopics}
             units={vocabUnits}
             masteredIds={masteredIds}
+            wordNotes={prefs.wordNotes ?? {}}
             cuteEffects={prefs.cuteEffects}
             bookProgressList={bookProgress}
             onToggleMastered={handleToggleMastered}
+            onSaveWordNote={handleSaveWordNote}
             onSaveBookProgress={handleSaveBookProgress}
             onCreateFlashcard={handleCreateFlashcard}
           />
